@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" font-family="DejaVu Sans Mono, Liberation Mono, monospace">
+  <rect width="1200" height="1200" fill="#ffffff"/>
+
+  <!-- the wave: one neutral line, one positive crest, one negative trough, back to neutral -->
+  <path d="M 140 330 C 240 330 250 140 370 140 C 490 140 500 330 600 330 C 700 330 710 520 830 520 C 950 520 960 330 1060 330"
+        fill="none" stroke="#000000" stroke-width="18" stroke-linecap="round"/>
+
+  <!-- labels -->
+  <text x="40" y="150" font-size="46" font-weight="bold" fill="#000000">This one</text>
+  <path d="M 150 170 Q 130 230 165 270" fill="none" stroke="#000000" stroke-width="5" stroke-linecap="round"/>
+  <text x="860" y="150" font-size="46" font-weight="bold" fill="#000000">is this one</text>
+  <path d="M 1040 170 Q 1075 210 1045 245" fill="none" stroke="#000000" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- hexagon dots: green neutral x3, blue peak, red trough. Last one is hollow: same point as the start -->
+  <polygon points="192,330 166,285 114,285 88,330 114,375 166,375" fill="#26c22c"/>
+  <polygon points="422,140 396,95 344,95 318,140 344,185 396,185" fill="#1e90f5"/>
+  <polygon points="652,330 626,285 574,285 548,330 574,375 626,375" fill="#26c22c"/>
+  <polygon points="882,520 856,475 804,475 778,520 804,565 856,565" fill="#e8321e"/>
+  <polygon points="1112,330 1086,285 1034,285 1008,330 1034,375 1086,375" fill="#ffffff" stroke="#26c22c" stroke-width="16" stroke-linejoin="round"/>
+
+  <!-- the three shares -->
+  <polygon points="150,630 220,568 1090,568 1160,630 1090,692 220,692" fill="#26c22c"/>
+  <text x="655" y="668" font-size="104" font-weight="bold" fill="#000000" text-anchor="middle">50% Neutral</text>
+
+  <polygon points="150,800 220,738 1090,738 1160,800 1090,862 220,862" fill="#1e90f5"/>
+  <text x="655" y="838" font-size="104" font-weight="bold" fill="#000000" text-anchor="middle">25% Positive</text>
+
+  <polygon points="150,970 220,908 1090,908 1160,970 1090,1032 220,1032" fill="#e8321e"/>
+  <text x="655" y="1008" font-size="104" font-weight="bold" fill="#000000" text-anchor="middle">25% Negative</text>
+</svg>
