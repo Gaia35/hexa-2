@@ -18,12 +18,14 @@
 - In a "KNOWS 2" clip, both people know 2. Both give small chunks. Both can ask checking questions, in either direction. Listener replies are clear questions. A yes returns to neutral.
 - People who stop at 1 speak in commands (imperative). They push for actions to match their words. They treat disagreement as an argument or a fight.
 
-## Camera rule (Gaia, updated 2026-12-23)
+## Camera rule (Gaia, updated 2026-12-23 18:14)
 
-- Only 2 zoom ins per video. No more.
+- For a 45 second video: 3 zoom ins. No more.
+- For a 30 second video: 2 zoom ins. No more.
 - The first zoom in comes briefly after the video starts.
 - The second zoom in comes after the half point.
-- Every other shot stays a steady wide shot. A mostly steady shot is good. The 2 zoom ins are there to mix things up.
+- In a 45 second video, the third zoom in comes in the last third (about 33 to 39 s), on a later beat.
+- Every other shot stays a steady wide shot. A mostly steady shot is good. The zoom ins are there to mix things up.
 - Each zoom in goes to what a line is about, a part of the scene, or a portrait of a figure with that clip's badge above her head. Then back to the steady shot.
 - Do not add a zoom in, cut-in or portrait for every line.
 
