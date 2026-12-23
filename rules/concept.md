@@ -75,11 +75,23 @@ A narrator shows how people miss the shape of 2, and how clear language brings s
 
 - To update the fact that people do not know 2, so that it becomes something of the past.
 
-## Tools Gaia allows
+## Camera style (Gaia, 2026-12-23 18:14)
 
-- Sculta (github.com/wrong-nebula/sculta): agents may use it when a video uses 3D or needs 3D models or references. Not needed for the current engine, which draws the shorts in a web page.
+- See `rules/look-and-camera.md` for the full rule.
+- 45 second video: 3 zoom ins. One briefly after the start, one after the half point, one in the last third (about 33 to 39 s).
+- 30 second video: 2 zoom ins.
+- Every other shot is a steady wide shot. No zoom or cut for each line.
 
-## Agent names
+## Tools Gaia allows (2026-12-23)
 
-- Una and Tua are the names of the two agent chats, not video characters.
-- The figures in the scripts stay unnamed (Figure A and Figure B in text). Never name them Una or Tua.
+- Sculta (github.com/wrong-nebula/sculta): Gaia says agents may use it when a video uses 3D or needs 3D models or references. Not needed now: Sculta makes single parts and still previews, and the video engine draws the shorts in a web page. Add it to the brief when a future short needs 3D object modeling.
+
+## Character files
+
+- `rules/knows-2.md`: people who know 2.
+- `rules/stops-at-1.md`: people who stop at 1.
+
+## Agent names (Gaia, 2026-12-23)
+
+- Una and Tua are the names of the two agent chats, not video characters. Una = the first chat (chat 270151ff, was "Spec Kit: the shape of 2"). Tua = the second chat (chat 23fdfd9e, was "Short 4: The Brace script").
+- The figures in the scripts stay unnamed (Figure A and Figure B in text). Do not name them Una or Tua.
