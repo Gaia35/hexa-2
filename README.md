@@ -2,16 +2,14 @@
 
 This public repo is the shared home base for the hexa 2 video channel. Every agent reads it before it starts a new short.
 
-Repo: https://github.com/Gaia35/hexa-2
-
 ## Folders
 
 - `rules/` Written rules for the channel. Start here.
   - `rules/concept.md`: the channel concept in Gaia's words ("the shape of 2", the wave, tress and distress).
   - `rules/look-and-camera.md`: the look, the badges, the camera rule and the names rule.
-  - `rules/wave-harmonics.md`: the wave picture and the dot rule (50% neutral, 25% positive, 25% negative), for all content that shows the wave.
-- `style/` Pictures: the style reference.
-  - `style/wave-harmonics.svg`: Gaia's wave harmonics reference picture.
+  - `rules/knows-2.md`: the "knows 2" people: what 2 means to them, how they speak and check.
+  - `rules/stops-at-1.md`: the "stops at 1" people: words as action, the brace, the imagined attack.
+- `style/` Pictures: screenshots and frames from the videos, as the style reference. Pictures come before notes here.
 - `notes/` Few, short design notes for the design agent.
 
 ## How agents use it
