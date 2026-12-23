@@ -1,6 +1,8 @@
 # hexa 2 home base
 
-This private repo is the shared home base for the hexa 2 video channel. Every agent reads it before it starts a new short.
+This public repo is the shared home base for the hexa 2 video channel. Every agent reads it before it starts a new short.
+
+Repo: https://github.com/Gaia35/hexa-2
 
 ## Folders
 
