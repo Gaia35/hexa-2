@@ -13,9 +13,18 @@ One of two character files. The other is `rules/knows-2.md`. Read both before wr
 - For them, language is action. Speech is a task event: something physical is going on and they must act.
 - They speak in commands (imperative), wishes, promises, and reports of what happened. They push for your actions to match their words.
 - If your action does not match, they treat it as an argument or a fight.
-- They narrate their whole idea in one breath and expect the listener to nod along. They assume the listener pictures what they say.
+- They present one detail and stop. As soon as the listener nods, they go on to the next detail. They expect the listener to nod along. They assume the listener pictures what they say.
+- To a knows-2 listener this feels like one breath, because nothing gets properly confirmed before the speaker is on to the next thing.
 - Their words carry momentum. Pitch and intonation swing. They perform how the words feel.
 - They ignore neutral and cast good and bad as 50/50. They label any two things "one thing, one more thing."
+
+## The reflexive nod (Gaia, 2026-12-23 18:44)
+
+- The listener reflexively and energetically nods, or says yes, as soon as a detail is given.
+- The nod is not agreement. There was no check. The listener's picture can be clearly a different thing, and the viewer sees the speech bubble and the thought bubble do not match.
+- As soon as the listener nods, the speaker gives the next detail and gets another reflexive, enthusiastic nod.
+- So misunderstandings stack up, and each one is passed off as agreement. The misunderstanding keeps growing.
+- This fits a person who stops at 1 as speaker and a person who knows 2 as listener in the same scene. Nobody checks. The nod is only a reflex.
 
 ## What a checking question does to them
 
@@ -26,7 +35,7 @@ One of two character files. The other is `rules/knows-2.md`. Read both before wr
 - So a question about something that looks unrelated, something that is just talking, is read as you trying to derail them. That is the imagined battle. That is where their imagined harm comes from.
 - They act as if they are in the middle of giving their time and focus to be mindful of you. Now you hand them more work, and always off topic work. In truth you hand them no work. You just use language.
 - They read your kindness, smugness or entitlement as an imperative to load more work and block their progress.
-- Timing: by the time a knows-2 person gets to part 2, a stop-at-1 person is already busy with another task in time. Your words make them feel disoriented, like "this again!?" They feel outsmarted, like they are playing a sport with a scoreboard.
+- Timing: by the time a knows-2 person gets to part 2, a stop-at-1 person is already busy with another task in time. Your words make them feel disoriented, like "this again!?" They feel outsmarted, like they are playing a sports game with a scoreboard.
 - So they answer fast and clever, in a sporty, outsmarting way. The answer is about the words you said, not about what you meant.
 - They keep moving, solving their way through space and time. Every step they solve takes them further from agreement. So any time you ask, you are many steps behind, and your question reads as the thing that stops them.
 - The result is a scrambled, broken future, like a data mosh. That stands against the quiet hexagon reality, atoms packing into the most harmonious shape, before all the broken fractals.
