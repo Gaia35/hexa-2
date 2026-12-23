@@ -13,6 +13,8 @@ One of two character files. The other is `rules/stops-at-1.md`. Read both before
 ## How they speak and act
 
 - They give small chunks, one idea at a time.
+- They say each chunk, then check it, and wait for a real yes before the next chunk. Nothing is passed off as agreement.
+- When they listen to someone who stops at 1, they see the pictures do not match. A fast, energetic nod from a listener does not confirm anything. It only feels like one breath to them, because the speaker is on to the next detail at once.
 - They show pictures: speech and thought bubbles with pictures.
 - They ask clear checking questions, in either direction: "Is that what you mean?" "The red cup on the right?"
 - A yes returns both people to the steady, neutral state. Then either side may bring the next chunk or a new thought.
