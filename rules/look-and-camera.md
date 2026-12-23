@@ -18,15 +18,23 @@
 - In a "KNOWS 2" clip, both people know 2. Both give small chunks. Both can ask checking questions, in either direction. Listener replies are clear questions. A yes returns to neutral.
 - People who stop at 1 speak in commands (imperative). They push for actions to match their words. They treat disagreement as an argument or a fight.
 
-## Camera rule (Gaia)
+## Camera rule (Gaia, updated 2026-12-23)
 
-- When a voice says its line, the camera zooms or cuts in on what the line is about, or a part of the scene, for a couple of seconds, then comes back to the wide shot.
-- Sometimes a portrait shot of one character, with that clip's badge above her head.
+- Only 2 zoom ins per video. No more.
+- The first zoom in comes briefly after the video starts.
+- The second zoom in comes after the half point.
+- Every other shot stays a steady wide shot. A mostly steady shot is good. The 2 zoom ins are there to mix things up.
+- Each zoom in goes to what a line is about, a part of the scene, or a portrait of a figure with that clip's badge above her head. Then back to the steady shot.
+- Do not add a zoom in, cut-in or portrait for every line.
 
 ## Names rule
 
 - The video figures stay unnamed: Figure A and Figure B in text. Both take "her".
 - Una and Tua are the names of the two agent chats. Never use them as character names.
+
+## Wave rule
+
+- See `rules/wave-harmonics.md` and `style/wave-harmonics.svg`: a dot travels the sine path, +1 neutral three times, +1 positive at the top, +1 negative at the bottom = 50% neutral, 25% positive, 25% negative.
 
 ## Checks before any final render
 
