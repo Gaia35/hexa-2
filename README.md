@@ -9,7 +9,9 @@ Repo: https://github.com/Gaia35/hexa-2
 - `rules/` Written rules for the channel. Start here.
   - `rules/concept.md`: the channel concept in Gaia's words ("the shape of 2", the wave, tress and distress).
   - `rules/look-and-camera.md`: the look, the badges, the camera rule and the names rule.
-- `style/` Pictures: screenshots and frames from the videos, as the style reference. Pictures come before notes here.
+  - `rules/wave-harmonics.md`: the wave picture and the dot rule (50% neutral, 25% positive, 25% negative), for all content that shows the wave.
+- `style/` Pictures: the style reference.
+  - `style/wave-harmonics.svg`: Gaia's wave harmonics reference picture.
 - `notes/` Few, short design notes for the design agent.
 
 ## How agents use it
