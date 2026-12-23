@@ -29,6 +29,13 @@
 - Each zoom in goes to what a line is about, a part of the scene, or a portrait of a figure with that clip's badge above her head. Then back to the steady shot.
 - Do not add a zoom in, cut-in or portrait for every line.
 
+## Atom zoom (Gaia, 2026-12-23 18:58)
+
+- When atoms are mentioned, not every time, the camera can do a quick zoom into the character, or an object, or the room, and show a hexagonal packed array of balls.
+- One single hexagon gets highlighted.
+- Then the camera zooms back out to the main frame.
+- This is an optional extra move. It does not replace the zoom ins of the camera rule.
+
 ## Names rule
 
 - The video figures stay unnamed: Figure A and Figure B in text. Both take "her".
