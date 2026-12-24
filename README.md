@@ -1,6 +1,6 @@
 # hexa 2 home base
 
-This public repo is the shared home base for the hexa 2 video channel. Every agent reads it before it starts a new short.
+This private repo is the shared home base for the hexa 2 video channel. Every agent reads it before it starts a new short.
 
 ## Folders
 
@@ -18,6 +18,7 @@ This public repo is the shared home base for the hexa 2 video channel. Every age
 2. Before building: look at `style/` again so the scene matches.
 3. Do not invent new character names. The video figures stay unnamed (Figure A and Figure B in text).
 4. "Una" and "Tua" are the names of the two agent chats, never video characters.
+5. See all your work from the knows-2 view, in every moment. Hexagons are the second dimension, so the view applies to every placement, story and reason. It should slow you down and make your work more intentional. (Gaia, 2026-12-24 16:06)
 
 ## Who adds what
 
