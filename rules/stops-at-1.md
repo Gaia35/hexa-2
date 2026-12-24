@@ -2,6 +2,10 @@
 
 One of two character files. The other is `rules/knows-2.md`. Read both before writing a script or building a scene.
 
+These two characters are one shape seen two ways: in geometry, and in behavior. The same shape fits both. When you write a scene, see it as these two people see it. Do not describe them from outside.
+
+Gaia wants proper names for the two characters later. Until he chooses them, use the titles.
+
 ## What 1 means to them
 
 - 1 is the self. A mind that stops at 1 never reaches the other.
@@ -35,7 +39,7 @@ One of two character files. The other is `rules/knows-2.md`. Read both before wr
 - So a question about something that looks unrelated, something that is just talking, is read as you trying to derail them. That is the imagined battle. That is where their imagined harm comes from.
 - They act as if they are in the middle of giving their time and focus to be mindful of you. Now you hand them more work, and always off topic work. In truth you hand them no work. You just use language.
 - They read your kindness, smugness or entitlement as an imperative to load more work and block their progress.
-- Timing: by the time a knows-2 person gets to part 2, a stop-at-1 person is already busy with another task in time. Your words make them feel disoriented, like "this again!?" They feel outsmarted, like they are playing a sports game with a scoreboard.
+- Timing: by the time a knows-2 person gets to part 2, a stop-at-1 person is already busy with another task in time. Your words make them feel disoriented, like "this again!?" They feel outsmarted, like they are playing a sport with a scoreboard.
 - So they answer fast and clever, in a sporty, outsmarting way. The answer is about the words you said, not about what you meant.
 - They keep moving, solving their way through space and time. Every step they solve takes them further from agreement. So any time you ask, you are many steps behind, and your question reads as the thing that stops them.
 - The result is a scrambled, broken future, like a data mosh. That stands against the quiet hexagon reality, atoms packing into the most harmonious shape, before all the broken fractals.
