@@ -4,17 +4,14 @@
 
 - Channel: hexa 2. A faceless YouTube Shorts channel.
 - 9:16, 1080x1920, 24 fps.
-- Plain 3D or flat clean shapes. Soft daylight, calm colors, gentle sound. No eerie mood.
+- 3D, pale, blue, simple shapes (the look in `style/una.md`). Soft daylight, calm colors, gentle sound. No eerie mood.
+- No flat 2D bird's-eye style and no default beige palette. Vary the settings: not always a park with birds. (Gaia, 2026-12-24 16:21)
 - Calm male narrator, calm and clear. The narrator's voice holds the 50/25/25 wave. Other voices swing to the extremes.
 - Brand "hexa 2" at the top.
 - Captions at the bottom, colored by speaker. One bubble at a time.
 - Speech and thought bubbles with pictures: the speaker shows what they mean, the listener pictures a variant and checks with a clear question, the speaker confirms or corrects, and the agreed picture gets a green check.
 - Length: 30 seconds, or 45 seconds if the pace flows better.
-
-## Setting (Gaia, 2026-12-24)
-
-- Not every video takes place in that room with a table. The screenshots are examples of that setting, and above all they show the style.
-- The minimalist pale style can depict any part of construction or nature.
+- Both figures stay visible in every shot. A prop or frame never blocks a figure.
 
 ## Comparison shorts
 
@@ -52,7 +49,8 @@
 
 ## Checks before any final render
 
+- Clipping check: no unwanted clipping of objects. A failed check stops the render. (Gaia, 2026-12-24)
 - Z-fighting check.
 - Layout check: no text overlap, nothing out of frame.
 - Audio check: about -14 LUFS, true peak under -1 dBFS, no clipping. The build cannot hear with ears, so Gaia checks the voices.
-- Nothing is published or uploaded. Gaia uploads the MP4 herself to YouTube as a Short with her handle @hexa2official (she must confirm the handle in YouTube Studio).
+- Nothing is published or uploaded. Gaia uploads the MP4 himself to YouTube as a Short with his handle @hexa2official (he must confirm the handle in YouTube Studio).
