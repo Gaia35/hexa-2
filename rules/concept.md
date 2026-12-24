@@ -11,6 +11,7 @@ A narrator shows how people miss the shape of 2, and how clear language brings s
 - Ask what shape goes with 2, and everyone gives a different answer. People leave the hexagon out.
 - Bend a flat plane and it gains no thickness. No thickness shows 2D. No curvature defines 2D. The hexagon's angles stop curvature.
 - Many people reach adulthood with no basic shape for 2. The gap fills with personal, invented meanings.
+- The hexagon is the fact: the shape of 2. No fake proof.
 
 ## Self and other
 
@@ -18,12 +19,37 @@ A narrator shows how people miss the shape of 2, and how clear language brings s
 - A mind that stops at 1 never reaches the other.
 - The numbers go on forever.
 
-## What people do with speech
+## What 2 means to a person who knows 2 (added 2026-12-23)
 
-- People who stop at 1 narrate action: commands, wishes, promises, and reports of what happened.
-- Their words carry momentum. Pitch and intonation swing. They perform how the words feel.
-- For them, disagreement becomes arguing or fighting.
-- Used well, disagreement is only words. It is one more chance to check meaning and reach clarity and agreement.
+- 2 = 6 sides of the hexagon, like 7 particles (or 6). Atoms stack in hexagons and vibrate in resonance, so 2 means 6 or 7 slots of information.
+- When the other speaks, a knows-2 listener knows that 6 or 7 slots of shared back and forth interaction moves are at play. The listener has many things to address and cannot confirm them all in one breath.
+- A yes is a small shared fact. A check is only a check. Both people are heard.
+- Full detail: `rules/knows-2.md`.
+
+## What happens with a person who stops at 1 (added 2026-12-23)
+
+- For them, other means other-one. The other says something, and the game is on. Defend your existence and your lineage.
+- They present one detail and stop. The listener reflexively and energetically nods yes, though the speech bubble and the thought bubble clearly do not match. As soon as the listener nods, the speaker gives the next detail for another reflexive nod. Misunderstandings stack up, passed off as agreement. "One breath" is only how it feels to a knows-2 listener.
+- They are already under load, moving step by step. A question that looks unrelated, something that is just talking, is read as an attempt to derail them and as more work handed to them. In truth the knows-2 person hands no work. They just use language.
+- A check arrives as "so you are telling me I am wrong?". They brace and push. Calming down would show the brace was needless.
+- They feel outsmarted, like playing a sport with a scoreboard. They answer fast and clever, about the words, not about what was meant.
+- Each step they solve takes them further from agreement. The future scrambles like a data mosh. Full detail: `rules/stops-at-1.md`.
+
+## Progress and room (added 2026-12-23)
+
+- Room left for the other is what lets progress move.
+- Traffic: leave 6 to 8 car lengths between cars and there is always space to go around. On the highway you can easily roll 5 to 7 car lengths a second, so 6 to 8 car lengths is about one second of road, enough for one car to pass safely at any time.
+
+## Parents and teaching (added 2026-12-23)
+
+- Parents should know what shape goes with 2, so they can teach their young.
+- Not knowing what shape goes with 2 is like not knowing that 3 goes with the triangle.
+- When you know 2, you can show your child the honeycomb: the shape of flatness, the second dimension in space, the foundation to 3D, where we live. A shared moment of beauty about the foundation of reality.
+- A parent who stops at 1 can only guess: "A shape? With 2? Uh... a circle. No, a line." Then the child grows up with the same gap.
+
+## Loops (added 2026-12-23)
+
+- Some shorts loop: the last line leads straight into the first line. Sometimes as simple as ending on "So," so the video restarts as one sentence.
 
 ## Words are pictures
 
@@ -81,6 +107,7 @@ A narrator shows how people miss the shape of 2, and how clear language brings s
 - 45 second video: 3 zoom ins. One briefly after the start, one after the half point, one in the last third (about 33 to 39 s).
 - 30 second video: 2 zoom ins.
 - Every other shot is a steady wide shot. No zoom or cut for each line.
+- Atom zoom: when atoms are mentioned, not every time, a quick zoom shows a hexagonal packed array of balls, one hexagon highlighted, then back out.
 
 ## Tools Gaia allows (2026-12-23)
 
