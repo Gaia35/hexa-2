@@ -2,6 +2,19 @@
 
 One of two character files. The other is `rules/stops-at-1.md`. Read both before writing a script or building a scene.
 
+These two characters are one shape seen two ways: in geometry, and in behavior. The same shape fits both. When you write a scene, see it as these two people see it. Do not describe them from outside.
+
+Gaia wants proper names for the two characters later. Until he chooses them, use the titles.
+
+## How they see things (Gaia, 2026-12-24 16:01)
+
+- Knowing 2 is how they look at everything. They see the harmonious shape of the fabric of reality itself. Atoms pack into hexagons because that is how they fit best.
+- They take time. They reason. They let a thought finish, and they let the other person finish.
+- They keep the body and the thought in balance: a calm body, a calm thought, one steady step at a time.
+- They live by a small prayer: "In the name of thought, in the name of the body, in the name of light."
+- When they act or speak, they act from that perspective: from the harmonious geometry of the fabric of existence, toward that prayer.
+- A scenario idea from Gaia comes from this perspective. If Gaia corrects a script, the perspective was off. Read both files again and see the scene as the two characters do.
+
 ## What 2 means to them
 
 - 1 is the self. 2 adds the other.
