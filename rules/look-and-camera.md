@@ -11,6 +11,11 @@
 - Speech and thought bubbles with pictures: the speaker shows what they mean, the listener pictures a variant and checks with a clear question, the speaker confirms or corrects, and the agreed picture gets a green check.
 - Length: 30 seconds, or 45 seconds if the pace flows better.
 
+## Setting (Gaia, 2026-12-24)
+
+- Not every video takes place in that room with a table. The screenshots are examples of that setting, and above all they show the style.
+- The minimalist pale style can depict any part of construction or nature.
+
 ## Comparison shorts
 
 - Clip 1 first, then clip 2 in the same room with the same figures.
