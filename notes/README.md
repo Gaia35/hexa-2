@@ -10,6 +10,7 @@ Short design notes for the design agent. Few notes, plain words.
 - `story-seeds.md`: what a story seed is, and how Gaia builds three of them into stories.
 - `story-scaffold.md`: the while gate. "[Something happened] while [something else was happening]." The scaffold of a seed.
 - `story-dilemma.md`: the dilemma the address story shows: action before clarity, the count to three, the wave of not success.
+- `agent-shock.md`: how agents should see a belligerent stops-at-1 character next to clear talk. Be shocked: this person cannot name a shape past 1.
 
 ## Header rule for every note
 
