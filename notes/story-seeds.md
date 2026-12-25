@@ -2,6 +2,8 @@
 
 **Read if:** you need a seed to start a know-2 story, or want to see how a small event becomes a story. **Skip if:** the story is already agreed and written.
 
+When Gaia asks for "story ideas for videos", he means these seeds: the short one-line events below, not full plots. (Gaia, 2026-12-25 01:11)
+
 ## What a seed is
 
 - A seed is short, broad, vague, past tense, and names a real event. No placeholders like "what happened" or "the thing". It says what happened, then when. Example shape: "The shelf got stuck on the stair rail when I helped my neighbor carry it upstairs."
