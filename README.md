@@ -19,10 +19,11 @@ This private repo is the shared home base for the hexa 2 video channel. Every ag
 
 1. Before writing a script: read `rules/` and look at `style/` for the look only.
 2. Write the script from `rules/scripts.md`, with the picture line, and save it in `scripts/short-0NN.md`.
-3. Before building: read the script from `scripts/short-0NN.md` and look at `style/` again, for the look and colours. The set comes from the script, never from a style picture. If the script does not need characters, do not generate figures.
-4. The names rule is in `rules/look-and-camera.md`.
-5. See all your work from the knows-2 view, in every moment. Hexagons are the second dimension, so the view applies to every placement, story and reason. It should slow you down and make your work more intentional. (Gaia, 2026-12-24 16:06)
-6. When you tell yourself a story, zoom out of it and observe it. That observation becomes a story; zoom out of that too. At every scale, look for the hexagon. (Gaia, 2026-12-24 23:44)
+3. One yes per short: when Gaia has already said yes to the idea, build straight away after the fresh read. Do not stop to ask him to approve the lines.
+4. Before building: read the script from `scripts/short-0NN.md` and look at `style/` again, for the look and colours. The set comes from the script, never from a style picture. If the script does not need characters, do not generate figures.
+5. The names rule is in `rules/look-and-camera.md`.
+6. See all your work from the knows-2 view, in every moment. Hexagons are the second dimension, so the view applies to every placement, story and reason. It should slow you down and make your work more intentional. (Gaia, 2026-12-24 16:06)
+7. When you tell yourself a story, zoom out of it and observe it. That observation becomes a story; zoom out of that too. At every scale, look for the hexagon. (Gaia, 2026-12-24 23:44)
 
 ## Who adds what
 
