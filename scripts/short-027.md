@@ -31,12 +31,12 @@ The pale room with the table by the open wall. Figure A sits at the left of the 
 - **Line 7 (Narrator):** "The logic of three splits a day into fractions." **Wide.** Nothing on screen changes: B's three task cards stay in her arms, the seven-ball ring stays on the table.
 - **Line 8 (Narrator):** "Effort on fractions of many things is not better." **Wide.** Nothing moves: both stay still at the table.
 - **Line 9 (Narrator):** "A day of finished things big or small beats a day of pieces of many things." **Wide.** The seven-ball ring stays closed on the table; both figures stay calm.
-- **Line 10 (Narrator):** "Do not carry three into a simple morning." **Wide, then ZOOM 2 in about 28.25–28.95 s** (Zoom 2 holds from 28.95 to 32.55 s, then moves out; after the half point, the camera moves in on B at the car door and her leaning stack, with A at the table at the left side of the frame). On "Do not carry three" (about 27.2 s) B rises with her stack and walks out through the open wall; by 28.25 s, when Zoom 2 moves in, she is at the car door beside the third stone. Her stack leans, and the top task card slides off and lands on the stone beside her. A stays at the table, calm.
+- **Line 10 (Narrator):** "Do not carry three into a simple morning." **Wide, then ZOOM 2 in about 29.35–30.05 s** (Zoom 2 holds from 30.05 to 33.55 s, then moves out; after the half point, the camera moves in on B at the car door and her leaning stack, with A at the table at the left side of the frame). On "Do not carry three" (at 28.57 s) B rises with her stack and walks out through the open wall; by 29.35 s, when Zoom 2 moves in, she is at the car door beside the third stone. Her stack leans, and the top task card slides off and lands on the stone beside her. A stays at the table, calm.
 - **Line 11 (Narrator):** "She asks for the address." **Zoom 2 holds.** B stands at the car door, one hand on the handle, and calls back over her shoulder toward the table. The leaning stack and the slid card stay as they are.
-- **Line 12 (Narrator):** "She gets the address on the way to the car." **Zoom 2 holds.** A lifts the pale address card from the table and holds it up. The card glides across the yard to B at the car door and is in B's free hand by the end of the line, while her other hand stays on the door handle and her eyes stay on the door. B is at the car door, not yet in the car; the address reaches her there, before she gets in. She gets the address on the way to the car. **ZOOM 2 out about 32.55–33.25 s, ending before line 13 starts. Wide.**
+- **Line 12 (Narrator):** "She gets the address on the way to the car." **Zoom 2 holds.** A lifts the pale address card from the table and holds it up. The card glides across the yard to B at the car door and is in B's free hand by the end of the line, while her other hand stays on the door handle and her eyes stay on the door. B is at the car door, not yet in the car; the address reaches her there, before she gets in. She gets the address on the way to the car. **ZOOM 2 out about 33.55–34.25 s, ending before line 13 starts. Wide.**
 - **Line 13 (Narrator):** "Self and other. One thing at a time." **Wide.** A rises from the table and walks out through the open wall along the stones. At the third stone B turns from the car door, gathers the slid task card, and steps in beside her. The two walk on together from there to the low rise, one stone at a time: each stone is met and left before the next one starts. From the third stone to the rise lie three more stones, and B has three cards left; the cards close one by one as they walk, one card on each stone, until the stack lies flat and shut at the rise.
-- **Line 14 (Narrator):** "Every finished step is a scratch on a temple buried in a mountain." **Wide, then ZOOM 3 in about 36.95–37.65 s** (Zoom 3 moves in after line 13 ends and as line 14 starts; it goes in and holds to the end. In the last third, on a later beat, the camera moves in on the mountain in the sky beyond the rise, with the top of the temple barely uncovered and the two figures small on the stones at the foot of the frame). A small pale scratch appears on the mountain's face with each card that closed; the finished steps are scratches on the temple buried in the mountain.
-- **Line 15 (Narrator):** "Their logic holds at one. At two it breaks." **Zoom 3 holds, and the short closes on the mountain.** Nothing on screen changes on line 15: the line does the work. Line 15 picks up lines 1 and 5: "their logic" is the rule of two things plus self (the address, the car, and me). At one thing the rule still adds up; at two it breaks, because two things plus self is three, and two already carries the hexagon. The mountain holds still with the temple top barely uncovered. Calm end hold on this steady frame (about 42.67 to 45.00 s): the mountain and the temple top, no caption.
+- **Line 14 (Narrator):** "Every finished step is a scratch on a temple buried in a mountain." **Wide, then ZOOM 3 in about 36.55–37.25 s** (Zoom 3 moves in after line 13 ends and as line 14 starts; it goes in and holds to the end. In the last third, on a later beat, the camera moves in on the mountain in the sky beyond the rise, with the top of the temple barely uncovered and the two figures small on the stones at the foot of the frame). A small pale scratch appears on the mountain's face with each card that closed; the finished steps are scratches on the temple buried in the mountain.
+- **Line 15 (Narrator):** "Their logic holds at one. At two it breaks." **Zoom 3 holds, and the short closes on the mountain.** Nothing on screen changes on line 15: the line does the work. Line 15 picks up lines 1 and 5: "their logic" is the rule of two things plus self (the address, the car, and me). At one thing the rule still adds up; at two it breaks, because two things plus self is three, and two already carries the hexagon. The mountain holds still with the temple top barely uncovered. Calm end hold on this steady frame (about 42.18 to 45.00 s): the mountain and the temple top, no caption.
 
 Three zoom ins: Zoom 1 shortly after the start, Zoom 2 after the half point, Zoom 3 in the last third. Zoom 3 stays on the mountain to the end so the short closes on the temple image, as Gaia's ending asks; every other shot is a steady wide shot. If the real voice and cuts land well under 45 seconds (for example at 30 s), use the camera rule for that length: keep Zoom 1 and Zoom 2 and drop Zoom 3; the mountain and the temple top still show in the wide end hold.
 
@@ -66,22 +66,22 @@ The video's first spoken line is line 1, exactly: "Two things at once makes thre
 
 | Line | Planned (s) | Shot |
 | :--- | :--- | :--- |
-| — | 0.00–0.35 | wide: opening, both figures still at the table |
-| 1 | 0.35–5.05 | **Zoom 1 in** 1.20–1.90; B taps the address card, the car card, then her chest; **Zoom 1 out** 4.30–5.00 |
-| 2 | 5.18–6.73 | wide: "Do not do two things at once."; both still at the table |
-| 3 | 6.86–10.21 | wide: A sets seven balls from the bowl; six close into a hexagon |
-| 4 | 10.34–12.19 | wide: teal hexagon line closes through the six outer centres; plain teal "2" beside the ring |
-| 5 | 12.32–15.87 | wide: "Three is even more complex. Two things plus self is the logic of three."; B's hand rests on the stack |
-| 6 | 16.00–17.85 | wide: "People do not know two to begin with."; the teal hexagon line and "2" fade out |
-| 7 | 17.98–20.53 | wide: "The logic of three splits a day into fractions." |
-| 8 | 20.66–23.21 | wide: "Effort on fractions of many things is not better." |
-| 9 | 23.34–27.04 | wide: "A day of finished things big or small beats a day of pieces of many things." |
-| 10 | 27.17–29.32 | wide, then **Zoom 2 in** 28.25–28.95; B walks to the car door, stack leans, top card slides |
-| 11 | 29.45–30.70 | Zoom 2: "She asks for the address."; B at the car door |
-| 12 | 30.83–33.23 | Zoom 2: A lifts the address card; the card glides to B's free hand at the car door; **Zoom 2 out** 32.55–33.25 |
-| 13 | 33.36–36.91 | wide: A walks out along the stones; at the third stone B turns from the car door, gathers the slid card and steps in beside her; both walk on to the rise, one stone at a time; one card closes on each of the three stones |
-| 14 | 37.04–40.19 | wide, then **Zoom 3 in** 36.95–37.65; the mountain and the temple top; a scratch for each closed card |
-| 15 | 40.32–42.67 | Zoom 3 holds to the end: "Their logic holds at one. At two it breaks."; calm end hold on the mountain 42.67–45.00 |
+| — | 0.00–0.25 | wide: opening, both figures still at the table |
+| 1 | 0.25–4.72 | **Zoom 1 in** 1.20–1.90; B taps the address card, the car card, then her chest; **Zoom 1 out** 4.30–5.00 |
+| 2 | 4.88–6.33 | wide: "Do not do two things at once."; both still at the table |
+| 3 | 6.49–10.55 | wide: A sets seven balls from the bowl (arrivals 6.59–8.29); six close into a hexagon (chime 8.69) |
+| 4 | 10.71–12.36 | wide: teal hexagon line closes through the six outer centres (pop 10.69); plain teal "2" beside the ring |
+| 5 | 12.52–16.42 | wide: "Three is even more complex. Two things plus self is the logic of three."; B's hand rests on the stack |
+| 6 | 16.58–18.20 | wide: "People do not know two to begin with."; the teal hexagon line and "2" fade out (17.68–18.18) |
+| 7 | 18.36–20.96 | wide: "The logic of three splits a day into fractions." |
+| 8 | 21.12–23.90 | wide: "Effort on fractions of many things is not better." |
+| 9 | 24.06–28.41 | wide: "A day of finished things big or small beats a day of pieces of many things." |
+| 10 | 28.57–30.60 | wide, then **Zoom 2 in** 29.35–30.05; B walks to the car door (28.57–29.52), stack leans and the top card slides to the third stone (29.59–30.24) |
+| 11 | 30.76–32.25 | Zoom 2: "She asks for the address."; B at the car door |
+| 12 | 32.41–34.51 | Zoom 2: A lifts the address card (32.66); the card glides to B's free hand at the car door (32.66–34.33); **Zoom 2 out** 33.55–34.25 |
+| 13 | 34.67–36.48 | wide: A walks out along the stones (34.67–35.29); at the third stone B turns from the car door and gathers the slid card (34.97–35.25); both walk on to the rise (35.29–36.42), one stone at a time; the three cards close one by one (35.55–36.36) and the stack rests flat at the rise (36.46) |
+| 14 | 36.64–39.79 | wide, then **Zoom 3 in** 36.55–37.25; the mountain and the temple top; a scratch for each closed card (37.24, 38.14, 39.04) |
+| 15 | 39.95–42.18 | Zoom 3 holds to the end: "Their logic holds at one. At two it breaks."; calm end hold on the mountain 42.18–45.00 |
 
 ## Notes
 
@@ -98,7 +98,7 @@ The video's first spoken line is line 1, exactly: "Two things at once makes thre
 - **The seven balls**: one at the centre and six around it, all the same size; the six close the ring with no gap and no overlap; the hexagon shows through the six outer centres. This is the same picture as Short 25. No atom zoom. Line 4 adds a plain teal hexagon line through the six outer centres and a plain teal "2" beside the ring; both fade out by the end of line 6.
 - **Bubbles**: none in this short. The Narrator speaks every line; captions at the bottom carry the words in narrator ink. The pictures sit in the scene: the three task cards, the seven-ball hexagon, the sliding card, the address card, the closing cards and the scratches on the mountain.
 - **Look**: pale room in soft daylight, pale blue and cool white, pale wood table with a wide open wall, a simple morning outside, pale blue sky, soft green yard, pale step stones, a distant blue-gray mountain with a pale temple top barely uncovered. Brand "hexa 2" at the top; captions at the bottom in narrator ink; badge "KNOWS 2" in the top pill. No beige.
-- **Sound**: calm minimal pad. No bubble pops (no bubbles). A soft step on each stone. Quiet card ticks as the cards close one by one. A tiny tick for the card slide; one soft pop for the teal hexagon line and the "2" (line 4). A soft chime on the closed hexagon (line 3) and a soft low chord when Zoom 3 reaches the mountain. No green-check chime, because there is no green check. About 12 gentle events, all low. Master about −14 LUFS, true peak under −1 dBFS.
+- **Sound**: calm minimal pad. No bubble pops (no bubbles). A soft step on each stone. Quiet card ticks as the cards close one by one. A tiny tick for the card slide; one soft pop for the teal hexagon line and the "2" (line 4). A soft chime on the closed hexagon (line 3) and a soft low chord when Zoom 3 reaches the mountain. No green-check chime, because there is no green check. 24 gentle events, all low. Master about −14 LUFS, true peak under −1 dBFS.
 - **Checks before render** (at build): clipping check (no unwanted clipping; a failed check stops the render), z-fighting check (balls, cards, table, bowl, teal line, "2" and window decals clear of each other; polygonOffset on flat decals), layout check (no text overlap, nothing out of frame, captions readable), audio check (about −14 LUFS, true peak under −1 dBFS, no clipping), stills from the final MP4. Library rule: one card, "Short 27: The Third Number (45 s)", no "v2" label; nothing uploaded anywhere.
 - **Not checked by ear**: voices are measured by level and stems only; Gaia checks the voice. Word-level timing inside a line (the card slide, the card closures, the scratches on the mountain) is set from line times at build.
 
@@ -108,4 +108,4 @@ One read of this all-Narrator revision: a reader with no channel background read
 1. **The table wording**: the table is clear except for the pale address card by A's hand (and the bowl beside A); line 2 says the clear table top, not the empty table top.
 2. **Line 13 timing**: the planned line is 3.55 s so the walk, the steps and the card closures have room; the timing table matches the beats.
 
-The line list, beats, notes and timing table agree: 15 lines, all Narrator, no bubbles, 3 zoom ins, planned time 45.00 s (lines run 0.35 to 42.67 s, end hold 42.67 to 45.00 s).
+The line list, beats, notes and timing table agree: 15 lines, all Narrator, no bubbles, 3 zoom ins, real voice time 45.00 s (lines run 0.25 to 42.18 s, end hold 42.18 to 45.00 s).
