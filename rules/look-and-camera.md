@@ -6,12 +6,12 @@
 - 9:16, 1080x1920, 24 fps.
 - 3D, pale, blue, simple shapes (the look in `style/una.md`). Soft daylight, calm colors, gentle sound. No eerie mood.
 - No flat 2D bird's-eye style and no default beige palette. Vary the settings: not always a park with birds. (Gaia, 2026-12-24 16:21)
-- Calm male narrator, calm and clear. The narrator's voice holds the 50/25/25 wave. Other voices swing to the extremes.
+- Calm male narrator, calm and clear. Other voices swing to the extremes. The wave: `rules/wave-harmonics.md`.
 - Brand "hexa 2" at the top.
 - Captions at the bottom, colored by speaker. One bubble at a time.
 - Speech and thought bubbles with pictures: the speaker shows what they mean, the listener pictures a variant and checks with a clear question, the speaker confirms or corrects, and the agreed picture gets a green check.
-- Length: 30 seconds, or 45 seconds if the pace flows better.
-- Both figures stay visible in every shot. A prop or frame never blocks a figure. (This applies when the video has figures; see "Style pictures and characters" below.)
+- Length: up to 45 seconds. It can be shorter if there is not enough information or the cuts run too slow. (Gaia, 2026-12-25 02:59)
+- When the video has figures, both figures stay visible in every shot. A prop or frame never blocks a figure.
 
 ## Comparison shorts
 
@@ -24,7 +24,6 @@
 
 - A picture in `style/` is style inspiration only: colours, light, materials, shape language. It is not the set. The video does not have to take place in the place shown in a reference picture, and does not copy its props, its layout or its set pieces.
 - If a video does not need characters, do not generate the figures again. No figures standing in a scene that only needs balls, shapes or objects. Add characters only when the story or the idea needs them.
-- When a video has figures, they stay visible in every shot, as the Format section says.
 
 ## Camera rule (Gaia, updated 2026-12-23 18:14)
 
@@ -48,10 +47,6 @@
 
 - The video figures stay unnamed: Figure A and Figure B in text. Both take "her".
 - Una and Tua are the names of the two agent chats. Never use them as character names.
-
-## Wave rule
-
-- See `rules/wave-harmonics.md` and `style/wave-harmonics.svg`: a dot travels the sine path, +1 neutral three times, +1 positive at the top, +1 negative at the bottom = 50% neutral, 25% positive, 25% negative.
 
 ## Checks before any final render
 

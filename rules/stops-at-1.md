@@ -1,10 +1,6 @@
 # People who stop at 1
 
-One of two character files. The other is `rules/knows-2.md`. Read both before writing a script or building a scene.
-
-These two characters are one shape seen two ways: in geometry, and in behavior. The same shape fits both. When you write a scene, see it as these two people see it. Do not describe them from outside.
-
-Gaia wants proper names for the two characters later. Until he chooses them, use the titles.
+One of two character files. Read `rules/knows-2.md` first: the shared view of the two characters and how to write them is there. Read both before writing a script or building a scene.
 
 ## What 1 means to them
 
@@ -46,7 +42,6 @@ Gaia wants proper names for the two characters later. Until he chooses them, use
 
 ## How they appear in clips
 
-- In a comparison clip, the badge "STOPS AT ONE / SELF" sits in the top pill above them.
 - They command. They push with their palms and their actions to make the scene match their words.
 - A clean checking "?" turns into a red X in their mind. No green check is given, because they never agree.
 - Their bubble is a command or a picture they push, in a sharp color. No calm back and forth.
