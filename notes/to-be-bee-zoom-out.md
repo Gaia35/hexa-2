@@ -34,14 +34,3 @@ So two is the hexagon, B is the bee, and "to be" carries both.
 
 - Echoed back only what Gaia explained, in his words, and waited for "that's correct".
 - Told him to keep his repeats: they cost nothing and are where the step is caught. No apologies needed.
-
-## The repetition pass and the echo (Gaia, 2026-12-25 00:14)
-
-Part of the method: how an idea is found and checked together.
-
-- When there is repetition, question why. The natural, reflexive reason cannot be the listener: what they said, their education, their skin color. Unless there is danger or crime. So the "cannot" wording is why.
-- When Gaia repeats himself, he is checking his own words. Clean the repeats out and keep the idea as it was first said. A repeat or a wording slip never changes the meaning.
-- An interaction is not about the other person. Gaia cannot talk about Buffy; he presents Buffy something, and what Buffy perceives is what matters.
-- Interpreting what somebody is saying is wrong by default, because the interpretation is always a variant of what the speaker actually means.
-- This ties mental imagery, communication and language: imagery is pictures and symbols, like the hexagons. Geometry, the hexagon, the definition of 2D, the foundation of the third dimension.
-- So Buffy echoes back only what Gaia explained, in his words, and waits for "that's correct", before going on.
