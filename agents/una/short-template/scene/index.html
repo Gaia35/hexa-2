@@ -249,7 +249,7 @@ const atomG = new THREE.Group(); topG.add(atomG);
 }
 reg("plateTop", topG);
 
-// ----- figures: capsule body, round head, two short arms -----
+// ----- figures: capsule body, round head, two small dark eyes, two short arms -----
 function makeFigure(color) {
   const m = mat(color, 0.72);
   const g = new THREE.Group();
@@ -613,7 +613,7 @@ function picAngles(cx, cy) {
   }
   c.save();
   c.beginPath(); c.arc(rx, ry, 7, 0, TAU); c.fillStyle = "#D2694A"; c.fill();
-  c.strokeStyle = "#D2694A"; c.lineWidth = 5; c.strokeStyle = "#D2694A"; c.strokeStyle = "#D2694A"; c.beginPath(); c.arc(rx, ry, 19, 0.3, 0.3 + TAU * 0.86); c.stroke();
+  c.strokeStyle = "#D2694A"; c.lineWidth = 5; c.beginPath(); c.arc(rx, ry, 19, 0.3, 0.3 + TAU * 0.86); c.stroke();
   c.restore();
   num(lx, cy + 70, "120°", 60, "#B25E10");
   num(rx, cy + 70, "360°", 60, "#B25E10");
@@ -633,8 +633,6 @@ function picAtoms(cx, cy) {
     c.fillStyle = on ? GOLD : "#EFE2C4"; c.fill();
     c.strokeStyle = on ? GOLD_EDGE : "#D3BD92"; c.lineWidth = 3; c.stroke();
   }
-  c.beginPath(); c.arc(cx, cy, rb, 0, TAU);
-  c.fillStyle = GOLD; c.fill(); c.strokeStyle = GOLD_EDGE; c.lineWidth = 4; c.stroke();
   hexPath(cx, cy, Math.sqrt(3) * R, Math.PI / 6);
   c.save(); c.lineJoin = "round"; c.strokeStyle = "#C9781A"; c.lineWidth = 6; c.stroke(); c.restore();
 }
