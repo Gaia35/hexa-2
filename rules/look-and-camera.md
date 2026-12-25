@@ -11,7 +11,6 @@
 - Captions at the bottom, colored by speaker. One bubble at a time.
 - Speech and thought bubbles with pictures: the speaker shows what they mean, the listener pictures a variant and checks with a clear question, the speaker confirms or corrects, and the agreed picture gets a green check.
 - Length: up to 45 seconds. It can be shorter if there is not enough information or the cuts run too slow. (Gaia, 2026-12-25 02:59)
-- When the video has figures, both figures stay visible in every shot. A prop or frame never blocks a figure.
 
 ## Comparison shorts
 
@@ -24,6 +23,7 @@
 
 - A picture in `style/` is style inspiration only: colours, light, materials, shape language. It is not the set. The video does not have to take place in the place shown in a reference picture, and does not copy its props, its layout or its set pieces.
 - If a video does not need characters, do not generate the figures again. No figures standing in a scene that only needs balls, shapes or objects. Add characters only when the story or the idea needs them.
+- How many figures are on screen is up to the script. One figure, two figures, or none. A figure is shown when the script needs her in that shot, and a prop or frame does not block her. There is no rule that both characters are visible in every shot. (Gaia, 2026-12-25 10:19)
 
 ## Camera rule (Gaia, updated 2026-12-23 18:14)
 

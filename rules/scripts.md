@@ -9,7 +9,7 @@
 ## The fixed shape of a script
 
 1. Header: title, short number, length (up to 45 s), badge for each clip.
-2. **Picture line.** One short paragraph: where each figure stands, where each prop sits, and who stays visible in frame. Follow `rules/look-and-camera.md`: both figures stay visible when the short has figures; a short without characters says "no figures" and has none; a `style/` picture is inspiration for the look only, never the set.
+2. **Picture line.** One short paragraph: where each figure stands, where each prop sits, and who is in frame in each shot. Follow `rules/look-and-camera.md`: one figure, two figures or none, as the script needs; a short without characters says "no figures" and has none; a `style/` picture is inspiration for the look only, never the set.
 3. Beats: clip 1 and clip 2, step by step, with the zoom ins marked, as the camera rule asks.
 4. Line list: every line, who says it, and the badge.
 5. Notes: voices, sound, checks.
