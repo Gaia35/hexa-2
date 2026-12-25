@@ -6,7 +6,8 @@ When Gaia asks for "story ideas for videos", he means these seeds: the short one
 
 ## What a seed is
 
-- A seed is short, broad, vague, past tense, and names a real event. No placeholders like "what happened" or "the thing". It says what happened, then when. Example shape: "The shelf got stuck on the stair rail when I helped my neighbor carry it upstairs."
+- A seed is short, broad, vague, past tense, and names a real event. No placeholders like "what happened" or "the thing". It says what happened, then when.
+- The shape is the while gate: "[Something happened] while [something else was happening]." More seeds and the gate rule: notes/story-scaffold.md.
 - The seed is small and ordinary. It leaves room for Gaia to add to it.
 - Gaia and Buffy flesh the story out back and forth from the seed. Only then does it go to an agent, so the agent builds production without inventing the story. (Gaia, 2026-12-25 00:51)
 - The knows-2 or stops-at-1 dynamic grows out of the ordinary moment.

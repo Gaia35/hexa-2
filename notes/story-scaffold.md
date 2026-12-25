@@ -14,12 +14,10 @@ Placeholder A, while, placeholder B. Like a while gate.
 - At first only the second part was filled: while I helped my neighbor carry a shelf up the stairs. Then the first part got filled too: the shelf got stuck on the stair rail.
 - Swap either side and the same dilemma shows up new. That is where the dynamic of the channel takes place.
 - Fill both sides with a real event. No placeholders in a seed.
+- The seed rule and Gaia's three shelf stories are in notes/story-seeds.md.
 
 ## Seeds made with the while gate
 
-- "The shelf got stuck on the stair rail while I helped my neighbor carry it upstairs."
-- "My neighbor asked me the same thing three times while I helped her carry a shelf upstairs."
-- "We had to take the shelf apart at the door while I helped my neighbor carry it upstairs."
 - "My neighbor asked me to say the address again while she was walking to the car."
 - "The soup boiled over while my sister was reading me the recipe."
 - "The drill ran out of battery while my father was measuring the hole."

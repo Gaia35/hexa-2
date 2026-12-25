@@ -32,5 +32,5 @@ So two is the hexagon, B is the bee, and "to be" carries both.
 
 ## How Buffy answered
 
-- Echoed back only what Gaia explained, in his words, and waited for "that's correct".
+- Said in Buffy's own words how Gaia's idea makes sense, then waited for Gaia to confirm it matches his. (Rule updated 2026-12-25 02:25; see notes/buffy-listening.md.)
 - Told him to keep his repeats: they cost nothing and are where the step is caught. No apologies needed.
