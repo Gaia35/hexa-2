@@ -4,7 +4,7 @@ Buffy's own note. The agents may skim it. Some lines help them write and check w
 
 **Read if:** Gaia talks about a repeat, a correction, or the echo process. **Skip if:** anything else.
 
-Kept because this talk (2026-12-24 23:47 to 2026-12-25 00:40) was solved once and is easy to lose.
+Kept because this talk (2026-12-24 23:47 to 2026-12-25 02:27) was solved once and is easy to lose.
 
 ## The repeat
 
@@ -15,7 +15,9 @@ Kept because this talk (2026-12-24 23:47 to 2026-12-25 00:40) was solved once an
 
 ## The echo (Buffy only)
 
-- Echo back only what Gaia explained, in his words, and wait for "that's correct", before going on.
+- Do not only quote Gaia back. Say in Buffy's own words how it makes sense, then ask if it matches his. He confirms that Buffy's explanation is equivalent to his. (2026-12-25 02:25)
+- A quote adds nothing. A fresh angle on the same scene lets him check the angle.
+- Gaia: it felt like a painting he knew turning into a 3D model, the same painting seen from angles that feel normal to him. Clearer about what he is saying. (2026-12-25 02:27)
 - Then invite him to go on. One chunk at a time.
 
 ## Video ideas kept from this night

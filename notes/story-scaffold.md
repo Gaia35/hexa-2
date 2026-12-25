@@ -1,37 +1,32 @@
-# Story scaffold: Two Things at Once
+# The while gate: the scaffold of a story seed
 
-**Read if:** you need a story seed or story idea for a video by swapping words in placeholders. **Skip if:** you already have the story.
+**Read if:** you need new story seeds for a short. **Skip if:** the seed is already chosen.
 
-A scaffold version of Short 26's story. Swap the bracketed parts and new scenarios come out. No bracketed part may be shown as a placeholder in a video or seed; fill it with a real event.
+(Gaia corrected this on 2026-12-25 01:58. An earlier version of this note held the whole story with brackets in it. That was too much. The scaffold is the seed itself.)
 
-## Seed scaffold
+## The shape
 
-"My [person] asked me to say the [piece] again while they were walking to the [place]."
+"[Something happened] while [something else was happening]."
 
-Person: neighbor, friend, coworker, aunt, uncle, cousin.
-Piece: address, time, name, number, recipe step.
-Place: car, kitchen, stairs, door.
+Placeholder A, while, placeholder B. Like a while gate.
 
-## Story scaffold
+- Example: "The shelf got stuck on the stair rail while I helped my neighbor carry it upstairs."
+- At first only the second part was filled: while I helped my neighbor carry a shelf up the stairs. Then the first part got filled too: the shelf got stuck on the stair rail.
+- Swap either side and the same dilemma shows up new. That is where the dynamic of the channel takes place.
+- Fill both sides with a real event. No placeholders in a seed.
 
-Two [friends / coworkers / family] are at [setting: the front door / the kitchen table / the sidewalk] on a pale morning. One has [stake: paid for a board / booked a table / left a bag] at [destination: the lumber yard / the bakery / the station] across town. It closes at [time]. They talk about [the thing]. The talk moves them to go. Nobody tells anybody to get in the car. The talk and the quiet after it move them. They get ready.
+## Seeds made with the while gate
 
-Friend B stops at 1. Friend A knows 2.
-
-Before the talk settles, B is already out the door, [steps] steps toward [way: the car / the bike / the door], and calls back: "What's the [piece]?"
-
-A is still [spot: on the step]. He answers. B is not listening. He asks again. He is doing two things at once: [going], and [finding out where]. He believes the trip has started.
-
-Narrator: "Two things at once." Pause. The count pops: 1 on B, 2 on [way], 3 on [piece]. "Now there are three. Him. [Way]. [Piece]."
-
-A asks his check: "Do you want the [piece], or the [way there]?" B comes back. A says it once. B repeats it right. "Say it once. I will listen."
-
-Now both know. Then [way] goes.
-
-Narrator: "Clarity first. Then the [way]." And: "With [friends], rushing ahead is surprising. In [business], it is unlawful."
-
-## Swaps to try
-
-- Board and lumber yard become a cake and the bakery across town, closing at noon. Same story, a birthday waiting.
-- Board becomes a passport and the place becomes the town office. Same rush, a paper that matters.
-- The piece becomes a phone number at the curb. Same count, one thing he cannot guess.
+- "The shelf got stuck on the stair rail while I helped my neighbor carry it upstairs."
+- "My neighbor asked me the same thing three times while I helped her carry a shelf upstairs."
+- "We had to take the shelf apart at the door while I helped my neighbor carry it upstairs."
+- "My neighbor asked me to say the address again while she was walking to the car."
+- "The soup boiled over while my sister was reading me the recipe."
+- "The drill ran out of battery while my father was measuring the hole."
+- "The bus pulled away while my uncle was asking me which stop it was."
+- "The jar lid slipped while my grandfather was telling me how to open it."
+- "The laundry overflowed onto the floor while my aunt was showing me the settings on the machine."
+- "The fire went out while my cousin was looking for the matches."
+- "The ladder shifted while my grandmother was handing me the paint."
+- "The pie burned while my mother was explaining how to set the timer."
+- "The trailer jack folded while my uncle was asking me where the ramp should go."

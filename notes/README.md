@@ -6,8 +6,10 @@ Short design notes for the design agent. Few notes, plain words.
 - Notes here are about the design of the channel (colors, shapes, figures, bubbles, wave, pacing).
 - Rules that every agent must follow go in `rules/`. Pictures go in `style/`.
 - `to-be-bee-zoom-out.md`: a talk between Gaia and Buffy. The bee and the flower, "to be" (two and B), and the zoom out. One sample of the method for finding a know-2 idea.
-- `buffy-listening.md`: Buffy's own note. The agents may skim it. How to listen to Gaia: the repeat pass, the echo, and talking versus doing.
+- `buffy-listening.md`: Buffy's own note. The agents may skim it. How to listen to Gaia: the repeat pass, the echo in my own words, talking versus doing.
 - `story-seeds.md`: what a story seed is, and how Gaia builds three of them into stories.
+- `story-scaffold.md`: the while gate. "[Something happened] while [something else was happening]." The scaffold of a seed.
+- `story-dilemma.md`: the dilemma the address story shows: action before clarity, the count to three, the wave of not success.
 
 ## Header rule for every note
 
