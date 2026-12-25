@@ -1,0 +1,374 @@
+{
+ "duration": 45.0,
+ "lines": [
+  {
+   "id": "n01",
+   "speaker": "narrator",
+   "voice": "en-US-AndrewNeural",
+   "rate": "+10%",
+   "text": "There are not that many unique shapes.",
+   "start": 0.25,
+   "dur": 1.59,
+   "end": 1.84,
+   "segs": [
+    [
+     0.27,
+     1.8
+    ]
+   ]
+  },
+  {
+   "id": "n02",
+   "speaker": "narrator",
+   "voice": "en-US-AndrewNeural",
+   "rate": "+10%",
+   "text": "Three sides. Four. Five. Six.",
+   "start": 2.02,
+   "dur": 2.019,
+   "end": 4.039,
+   "segs": [
+    [
+     2.02,
+     2.67
+    ],
+    [
+     2.76,
+     3.04
+    ],
+    [
+     3.13,
+     3.48
+    ],
+    [
+     3.57,
+     4.0
+    ]
+   ]
+  },
+  {
+   "id": "n03",
+   "speaker": "narrator",
+   "voice": "en-US-AndrewNeural",
+   "rate": "+10%",
+   "text": "More sides, and more, until it looks like a circle.",
+   "start": 4.219,
+   "dur": 2.426,
+   "end": 6.645,
+   "segs": [
+    [
+     4.239,
+     4.879
+    ],
+    [
+     4.969,
+     5.389
+    ],
+    [
+     5.479,
+     6.609
+    ]
+   ]
+  },
+  {
+   "id": "n04",
+   "speaker": "narrator",
+   "voice": "en-US-AndrewNeural",
+   "rate": "+10%",
+   "text": "Not many unique shapes before they are all circles.",
+   "start": 6.825,
+   "dur": 2.342,
+   "end": 9.167,
+   "segs": [
+    [
+     6.845,
+     9.125
+    ]
+   ]
+  },
+  {
+   "id": "a01",
+   "speaker": "aSharp",
+   "voice": "en-US-GuyNeural",
+   "rate": "+28%",
+   "text": "Shapes are tied to numbers. One is a line. Fine. A line is a shape.",
+   "start": 9.347,
+   "dur": 3.239,
+   "end": 12.586,
+   "segs": [
+    [
+     9.367,
+     10.497
+    ],
+    [
+     10.587,
+     11.287
+    ],
+    [
+     11.377,
+     11.697
+    ],
+    [
+     11.787,
+     12.537
+    ]
+   ]
+  },
+  {
+   "id": "a02",
+   "speaker": "aSharp",
+   "voice": "en-US-GuyNeural",
+   "rate": "+28%",
+   "text": "Two is round. Two is a circle.",
+   "start": 12.766,
+   "dur": 1.538,
+   "end": 14.305,
+   "segs": [
+    [
+     12.786,
+     13.456
+    ],
+    [
+     13.546,
+     14.266
+    ]
+   ]
+  },
+  {
+   "id": "n05",
+   "speaker": "narrator",
+   "voice": "en-US-AndrewNeural",
+   "rate": "+10%",
+   "text": "For her, number two has no shape. So a circle fills the gap.",
+   "start": 14.485,
+   "dur": 3.149,
+   "end": 17.634,
+   "segs": [
+    [
+     14.495,
+     14.895
+    ],
+    [
+     14.985,
+     16.055
+    ],
+    [
+     16.225,
+     17.585
+    ]
+   ]
+  },
+  {
+   "id": "n06",
+   "speaker": "narrator",
+   "voice": "en-US-AndrewNeural",
+   "rate": "+10%",
+   "text": "Same shapes. Same numbers. Now both know 2.",
+   "start": 18.214,
+   "dur": 2.507,
+   "end": 20.72,
+   "segs": [
+    [
+     18.224,
+     18.894
+    ],
+    [
+     18.984,
+     19.724
+    ],
+    [
+     19.814,
+     20.694
+    ]
+   ]
+  },
+  {
+   "id": "b01",
+   "speaker": "b",
+   "voice": "en-US-EmmaNeural",
+   "rate": "+16%",
+   "text": "Shapes are tied to numbers. One gets an exception. A line is called a shape.",
+   "start": 20.9,
+   "dur": 3.505,
+   "end": 24.405,
+   "segs": [
+    [
+     20.92,
+     22.09
+    ],
+    [
+     22.18,
+     23.16
+    ],
+    [
+     23.25,
+     24.28
+    ]
+   ]
+  },
+  {
+   "id": "b02",
+   "speaker": "b",
+   "voice": "en-US-EmmaNeural",
+   "rate": "+16%",
+   "text": "Two is tied to flatness.",
+   "start": 24.585,
+   "dur": 1.201,
+   "end": 25.786,
+   "segs": [
+    [
+     24.605,
+     25.745
+    ]
+   ]
+  },
+  {
+   "id": "b03",
+   "speaker": "b",
+   "voice": "en-US-EmmaNeural",
+   "rate": "+16%",
+   "text": "Flatness is defined by the angles of the hexagon.",
+   "start": 25.966,
+   "dur": 2.323,
+   "end": 28.288,
+   "segs": [
+    [
+     25.976,
+     28.256
+    ]
+   ]
+  },
+  {
+   "id": "n07",
+   "speaker": "narrator",
+   "voice": "en-US-AndrewNeural",
+   "rate": "+10%",
+   "text": "A flat plane, covered with hexagons. No gaps.",
+   "start": 28.468,
+   "dur": 2.478,
+   "end": 30.947,
+   "segs": [
+    [
+     28.488,
+     28.798
+    ],
+    [
+     28.868,
+     29.168
+    ],
+    [
+     29.258,
+     30.218
+    ],
+    [
+     30.308,
+     30.898
+    ]
+   ]
+  },
+  {
+   "id": "b04",
+   "speaker": "b",
+   "voice": "en-US-EmmaNeural",
+   "rate": "+16%",
+   "text": "Atoms stack as hexagons. It is how they fit most harmoniously.",
+   "start": 31.127,
+   "dur": 3.149,
+   "end": 34.276,
+   "segs": [
+    [
+     31.147,
+     32.457
+    ],
+    [
+     32.547,
+     34.227
+    ]
+   ]
+  },
+  {
+   "id": "b05",
+   "speaker": "b",
+   "voice": "en-US-EmmaNeural",
+   "rate": "+16%",
+   "text": "Do you see the hexagon? One ball, six around it.",
+   "start": 34.456,
+   "dur": 2.271,
+   "end": 36.728,
+   "segs": [
+    [
+     34.476,
+     35.436
+    ],
+    [
+     35.526,
+     36.596
+    ]
+   ]
+  },
+  {
+   "id": "a03",
+   "speaker": "aCalm",
+   "voice": "en-US-BrianNeural",
+   "rate": "-2%",
+   "text": "Yes. Six around one.",
+   "start": 36.908,
+   "dur": 1.459,
+   "end": 38.367,
+   "segs": [
+    [
+     36.928,
+     37.358
+    ],
+    [
+     37.448,
+     38.318
+    ]
+   ]
+  },
+  {
+   "id": "n08",
+   "speaker": "narrator",
+   "voice": "en-US-AndrewNeural",
+   "rate": "+10%",
+   "text": "One line for one. One hexagon for two.",
+   "start": 38.547,
+   "dur": 1.934,
+   "end": 40.481,
+   "segs": [
+    [
+     38.567,
+     39.377
+    ],
+    [
+     39.467,
+     40.447
+    ]
+   ]
+  },
+  {
+   "id": "n09",
+   "speaker": "narrator",
+   "voice": "en-US-AndrewNeural",
+   "rate": "+10%",
+   "text": "Same shapes. Same numbers. One shared picture.",
+   "start": 40.661,
+   "dur": 2.473,
+   "end": 43.134,
+   "segs": [
+    [
+     40.671,
+     41.341
+    ],
+    [
+     41.431,
+     42.171
+    ],
+    [
+     42.261,
+     43.101
+    ]
+   ]
+  }
+ ],
+ "speech_end": 43.134
+}
