@@ -1,7 +1,7 @@
 # Short 25: Why Six?
 
 **Short number**: 25 (library card: "Short 25: Why Six?")
-**Length**: 45 seconds, 9:16, 1080x1920, 24 fps.
+**Length**: up to 45 seconds, 9:16, 1080x1920, 24 fps. It can be shorter if there is not enough information or if the cuts end up too slow. It does not have to be the full 45 seconds. (Gaia, 2026-12-25 02:59)
 **Format**: One clip. No comparison, no fade. Narrator only. The two figures stay calm on the platform and do not speak.
 **Badges**: "KNOWS 2" for the whole video.
 **Figures**: unnamed, take "her" in text. A on the left, B on the right, both in frame in every shot.
@@ -42,4 +42,4 @@ First spoken line, exactly: "How many same-size balls fit around one ball?"
 
 ## Timing (planned, set from the real voice at build)
 
-The line timings and the pause are set at build from the real voice. Target 45 s.
+Set at build from the real voice. Up to 45 s; shorter is fine. If the cuts run slow, tighten them rather than stretch to 45 s. If the short runs under 45 s, use the zoom rule for its length: one zoom in shortly after the start, one after the half point, and the third only if the video is a full 45 s and the last third fits it.
