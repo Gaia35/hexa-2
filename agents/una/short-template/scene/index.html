@@ -1,0 +1,794 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hexa 2 — Before It's All Circles</title>
+<style>
+@font-face { font-family: 'Inter'; font-weight: 500; font-style: normal; font-display: block; src: url('./fonts/inter-500.woff2') format('woff2'); }
+@font-face { font-family: 'Inter'; font-weight: 700; font-style: normal; font-display: block; src: url('./fonts/inter-700.woff2') format('woff2'); }
+@font-face { font-family: 'Inter'; font-weight: 800; font-style: normal; font-display: block; src: url('./fonts/inter-800.woff2') format('woff2'); }
+</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script>
+</head>
+<body>
+<script type="module">
+import * as THREE from "three";
+import { ExplainerStage } from "/core/runtime/stage.js";
+import { clamp, lerp, smoothstep, TAU } from "/core/runtime/motion.js";
+
+const qs = new URLSearchParams(location.search);
+const zfightMode = qs.get("zfight") === "1";
+let frozenT = null;
+let camJitter = 0;
+
+const timeline = await (await fetch("./timeline.json")).json();
+const LINES = timeline.lines;
+const DUR = timeline.duration;
+const lineOf = (id) => LINES.find((l) => l.id === id);
+const at = (id, edge = "start", off = 0) => lineOf(id)[edge] + off;
+const seg = (id, i) => lineOf(id).segs[Math.min(i, lineOf(id).segs.length - 1)];
+const events = await (await fetch("./events.json")).json();
+
+// ---------- scene anchors (world units) ----------
+const PY = 0.46;                                   // platform top
+const PLAT = { x: 0.0, z: -0.57, r: 1.03, h: PY }; // low round platform
+const SX = -0.42, SZ = -0.80, SR = 0.60, SD = 0.20; // big shape: circumradius 0.60, depth 0.20, standing on the platform
+const PLX = 0.61, PLZ = -0.58, PLR = 0.37, PLH = 0.06; // low flat plate, right of the big shape
+const RT = 0.076;                                  // tiling cell circumradius
+const R_BALL = Math.sqrt(3) * RT / 2;              // packed ball radius: neighbours touch
+const AX = -0.88, BX = 0.88, FZ = 0.90;            // figures: clip 1 A left / B right; clip 2 B left / A right
+const CHILD_S = 0.86;
+
+// flat-layer depth table: keep gaps >= 0.010 (checked by zfight-check.mjs)
+const DEPTH = {
+  floorTopY: 0.0,
+  plateBottomY: PY, plateTopY: PY + PLH,
+  planeBottomY: PY + PLH + 0.010, planeTopY: PY + PLH + 0.030,
+  tilesBottomY: PY + PLH + 0.040, tileH: 0.045,
+  ballBottomY: PY + PLH + 0.040,
+  camNear: 0.5, camFar: 45,
+};
+const PLANE_Y = (DEPTH.planeBottomY + DEPTH.planeTopY) / 2;
+const TILE_Y = DEPTH.tilesBottomY;
+const BALL_Y = DEPTH.ballBottomY + R_BALL;
+window.__DEPTH_TABLE__ = DEPTH;
+
+const st = new ExplainerStage({
+  id: "hexa2-before-its-all-circles", title: document.title, duration: DUR, fps: 24, bg: "#E9F0F7", events,
+});
+st.meta.bgm = "minimal_pad";
+st.meta.narration = LINES.map((l) => l.text).join(" ");
+
+const FONT = 'Inter, "DejaVu Sans", Arial, sans-serif';
+const INK = "#1C2A3A";
+const BG2D = "#EDF3FA";
+const C = {
+  bg: 0xE9F0F7, floor: 0xE2E9F1, plat: 0xC7DBEC, platSide: 0xBDD3E6,
+  shape: 0xF7F3E8, edge: 0x8FB4D4,
+  plate: 0xD6E3EF, plane: 0xEFE6D2,
+  tile: 0xFADFA0, tileGlow: 0xFFB53C, tileCream: 0xF6E7BE, tileEdge: 0xC9A96B,
+  ball: 0xF3E6C8, ballLit: 0xF6C257, goldGlow: 0xFF9A1E,
+  figA: 0xE9A23B, figB: 0x2FA595, eye: 0x33404E,
+};
+const SPEAKER = {
+  narrator: { css: INK },
+  aSharp: { css: "#8A4B0A" },
+  aCalm: { css: "#8A4B0A" },
+  b: { css: "#14655C" },
+};
+
+// ---------- clip timing ----------
+const FLASH_IN = at("n05", "end") + 0.02;
+const SWITCH = (at("n05", "end") + at("n06")) / 2;      // hidden under the white flash
+const FLASH_OUT = at("n06") - 0.10;
+const whiteFlash = (t) => smoothstep(FLASH_IN, SWITCH, t) * (1 - smoothstep(SWITCH, FLASH_OUT, t));
+const cmAt = (t) => smoothstep(SWITCH - 0.22, SWITCH + 0.22, t);
+
+// key beats from the real voice timeline (keep in sync with build_events3.py)
+const T_FLIP = seg("n05", 1)[0] + 0.65 * (seg("n05", 1)[1] - seg("n05", 1)[0]);      // "no shape": "?" -> red X
+const T_EXC = seg("b01", 1)[0] + 0.62 * (seg("b01", 1)[1] - seg("b01", 1)[0]);       // "exception": green check on the line
+const T_ATOM = at("b05") + 0.64;                                                      // atom zoom in (line 14, "One ball, six around it.")
+const T_CHK1 = at("a03") + 0.06;                                                      // green check on "Yes. Six around one."
+const T_CHK2 = at("n08") + 0.14;                                                      // green check on "1 line / 2 hexagon"
+const T_SETTLE = at("n04") + 0.12;                                                    // near-circle settles into a plain circle
+const T_PLANE = at("b02");                                                            // plane + flat hexagon appear on the plate
+const T_TILE = at("b03") - 0.22;                                                      // hexagons cover the plane
+const T_GLOW = at("n07") - 0.05;                                                      // the tiling glows softly
+const T_BALLS = at("b04") - 0.02;                                                     // tiles become packed balls
+const T_CALM = at("n09") + 0.45;                                                      // back to the calm tiling for the end hold
+
+// shape schedule: line 2 counts (segments of the voice), then line 3 faster and faster to a circle
+function shapeTicks() {
+  const n02 = lineOf("n02"), n03 = lineOf("n03"), n04 = lineOf("n04");
+  const ct = n02.segs.length === 4 ? n02.segs.map((s) => s[0]) : [0, 1, 2, 3].map((k) => n02.start + n02.dur * k / 4);
+  const out = [{ t: ct[0], n: 3 }];
+  [4, 5, 6].forEach((n, i) => out.push({ t: ct[i + 1] - 0.04, n }));
+  const seq = [7, 8, 9, 10, 11, 12, 14, 17, 21, 27, 36];
+  const t0 = n03.segs[0][0], t1 = n03.end - 0.12, T = t1 - t0;
+  const w = seq.map((_, i) => Math.pow(0.78, i));
+  const sum = w.reduce((a, b) => a + b, 0);
+  let acc = 0;
+  const raw = seq.map((n, i) => { acc += w[i]; return { t: t0 + T * acc / sum - 0.04, n }; });
+  for (let i = raw.length - 2; i >= 0; i--) if (raw[i + 1].t - raw[i].t < 0.075) raw[i].t = raw[i + 1].t - 0.075;
+  out.push(...raw);
+  out.push({ t: n04.start + 0.12, n: 0 });       // plain circle
+  return out.sort((a, b) => a.t - b.t);
+}
+const TICKS = shapeTicks();
+
+// ---------- 3D scene ----------
+const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(1);
+renderer.setClearColor(0x000000, 0);
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(C.bg);
+const camera = new THREE.PerspectiveCamera(42, st.W / st.H, DEPTH.camNear, DEPTH.camFar);
+
+scene.add(new THREE.HemisphereLight(0xffffff, 0xe6edf5, 1.5));
+scene.add(new THREE.AmbientLight(0xffffff, 0.28));
+const key = new THREE.DirectionalLight(0xfff6ea, 1.35);
+key.position.set(-3.4, 6.4, 5.0);
+key.castShadow = true;
+key.shadow.mapSize.set(1024, 1024);
+Object.assign(key.shadow.camera, { left: -4.5, right: 4.5, top: 5.5, bottom: -2.5, near: 0.5, far: 20 });
+key.shadow.camera.updateProjectionMatrix();
+key.shadow.bias = -0.0006;
+key.shadow.normalBias = 0.02;
+scene.add(key);
+const fill = new THREE.DirectionalLight(0xdbe8ff, 0.45);
+fill.position.set(4.2, 3.0, 3.2);
+scene.add(fill);
+
+const mat = (color, rough = 0.85, extra = {}) => new THREE.MeshStandardMaterial({ color, roughness: rough, metalness: 0, ...extra });
+function addMesh(geo, material, x, y, z, opts = {}) {
+  const m = new THREE.Mesh(geo, material); m.position.set(x, y, z);
+  if (opts.rotX) m.rotation.x = opts.rotX;
+  if (opts.rotY) m.rotation.y = opts.rotY;
+  if (opts.rotZ) m.rotation.z = opts.rotZ;
+  m.castShadow = opts.cast !== false;
+  m.receiveShadow = opts.receive !== false;
+  (opts.parent || scene).add(m);
+  return m;
+}
+
+// ----- studio floor -----
+addMesh(new THREE.BoxGeometry(400, 0.22, 400), mat(C.floor, 0.95), 0, -0.11, 0, { cast: false });
+const clipFloor = new THREE.Box3(new THREE.Vector3(-4.0, -0.22, -3.2), new THREE.Vector3(4.0, DEPTH.floorTopY, 3.2));
+
+// ----- low round pale-blue platform -----
+const platform = addMesh(new THREE.CylinderGeometry(PLAT.r, PLAT.r + 0.03, PLAT.h, 64), mat(C.plat, 0.88), PLAT.x, PLAT.h / 2, PLAT.z, { cast: false });
+const platTop = new THREE.Mesh(new THREE.CircleGeometry(PLAT.r - 0.005, 64), mat(C.plat, 0.86));
+platTop.rotation.x = -Math.PI / 2; platTop.position.set(PLAT.x, PLAT.h + 0.004, PLAT.z); platTop.receiveShadow = true; platTop.castShadow = false; scene.add(platTop);
+
+// objects that take part in the clipping check
+const CLIP_OBJS = [];
+const reg = (name, obj) => { CLIP_OBJS.push([name, obj]); return obj; };
+reg("platform", platform);
+
+// ----- big shape: cream prism with a pale blue edge; one mesh per side count, only one shows -----
+const shapesG = new THREE.Group(); scene.add(shapesG);
+const shapeMat = mat(C.shape, 0.62);
+const edgeMat = new THREE.LineBasicMaterial({ color: C.edge });
+const SHAPE_N = [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 17, 21, 27, 36, 0];   // 0 = plain circle
+const shapeMeshes = {};
+function prismGeo(n, R, depth) {
+  const isC = n === 0;
+  const m = isC ? 64 : n;
+  const start = (m % 2 === 1) ? Math.PI / 2 : Math.PI / 2 + Math.PI / m;
+  const sh = new THREE.Shape();
+  for (let k = 0; k < m; k++) {
+    const a = start + k * TAU / m;
+    const px = Math.cos(a) * R, py = Math.sin(a) * R;
+    k ? sh.lineTo(px, py) : sh.moveTo(px, py);
+  }
+  sh.closePath();
+  const geo = new THREE.ExtrudeGeometry(sh, { depth, bevelEnabled: false, curveSegments: 1 });
+  geo.translate(0, 0, -depth / 2);
+  geo.translate(0, R * Math.cos(Math.PI / m), 0);      // bottom on y = 0
+  return geo;
+}
+for (const n of SHAPE_N) {
+  const geo = prismGeo(n, SR, SD);
+  const g = new THREE.Group();
+  const mesh = new THREE.Mesh(geo, shapeMat); mesh.castShadow = true; mesh.receiveShadow = true; g.add(mesh);
+  const ed = new THREE.LineSegments(new THREE.EdgesGeometry(geo, 1), edgeMat); g.add(ed);
+  g.position.set(SX, PY, SZ);
+  g.visible = false;
+  shapesG.add(g);
+  shapeMeshes[n] = g;
+}
+// pad the group's box to the circle (all shapes share the same circumradius; the box stays constant)
+reg("shape", shapesG);
+
+// ----- low flat plate, right of the big shape (clip 2 only) -----
+const plateG = new THREE.Group(); scene.add(plateG);
+addMesh(new THREE.CylinderGeometry(PLR, PLR + 0.015, PLH, 56), mat(C.plate, 0.88), PLX, PY + PLH / 2, PLZ, { parent: plateG });
+const planeMat = mat(C.plane, 0.9, { emissive: 0xFFB53C, emissiveIntensity: 0 });
+const plane = addMesh(new THREE.CylinderGeometry(PLR - 0.025, PLR - 0.025, DEPTH.planeTopY - DEPTH.planeBottomY, 48), planeMat, PLX, PLANE_Y, PLZ, { parent: plateG, cast: false });
+reg("plate", plateG);
+
+// ----- what sits on the plane: 19 hexagon tiles, then 19 packed balls on the same positions, one hexagon outline -----
+const topG = new THREE.Group(); scene.add(topG);
+const S3 = Math.sqrt(3);
+const CLUSTER = [];
+for (let q = -2; q <= 2; q++) for (let r = -2; r <= 2; r++) {
+  const ring = Math.max(Math.abs(q), Math.abs(r), Math.abs(q + r));
+  if (ring <= 2) CLUSTER.push({ q, r, ring, cx: 1.5 * RT * q, cz: S3 * RT * (r + q / 2) });
+}
+const tiles = [], balls = [];
+const tileGeo = new THREE.CylinderGeometry(RT - 0.0015, RT - 0.0015, DEPTH.tileH, 6);
+tileGeo.rotateY(Math.PI / 6);                       // centre lattice: neighbours at sqrt(3)*RT, vertices at 30+60k
+for (const c of CLUSTER) {
+  const tm = mat(c.ring <= 1 ? C.tile : C.tileCream, 0.75, { emissive: C.tileGlow, emissiveIntensity: 0 });
+  const mesh = addMesh(tileGeo, tm, PLX + c.cx, TILE_Y + DEPTH.tileH / 2, PLZ + c.cz, { parent: topG, cast: false });
+  tiles.push({ mesh, ring: c.ring });
+}
+const ballGeo = new THREE.SphereGeometry(R_BALL, 20, 14);
+for (const c of CLUSTER) {
+  const bm = mat(C.ball, 0.62, { emissive: C.goldGlow, emissiveIntensity: 0 });
+  const mesh = addMesh(ballGeo, bm, PLX + c.cx, BALL_Y, PLZ + c.cz, { parent: topG, cast: false });
+  balls.push({ mesh, ring: c.ring });
+}
+// the lit hexagon outline through the six neighbour centres (horizontal, on top of the balls)
+const atomG = new THREE.Group(); topG.add(atomG);
+{
+  const Rh = S3 * RT, edge = Rh;
+  const oMat = new THREE.MeshBasicMaterial({ color: 0xB25E10, transparent: true, opacity: 0 });
+  const yO = BALL_Y + R_BALL + 0.012;
+  for (let k = 0; k < 6; k++) {
+    const a = k * Math.PI / 3 + Math.PI / 6;         // edge midpoints between neighbour centres
+    const e = new THREE.Mesh(new THREE.BoxGeometry(edge + 0.016, 0.012, 0.016), oMat);
+    e.position.set(PLX + Math.cos(a) * Rh * Math.cos(Math.PI / 6), yO, PLZ + Math.sin(a) * Rh * Math.cos(Math.PI / 6));
+    e.rotation.y = -a + Math.PI / 2;
+    atomG.add(e);
+  }
+}
+reg("plateTop", topG);
+
+// ----- figures: capsule body, round head, two short arms -----
+function makeFigure(color) {
+  const m = mat(color, 0.72);
+  const g = new THREE.Group();
+  const body = addMesh(new THREE.CapsuleGeometry(0.24, 0.46, 8, 24), m, 0, 0.47, 0, { parent: g });
+  const head = addMesh(new THREE.SphereGeometry(0.20, 28, 20), m, 0, 1.12, 0, { parent: g });
+  const eyeMat = mat(C.eye, 0.5);
+  const eyeL = addMesh(new THREE.SphereGeometry(0.024, 14, 10), eyeMat, 0.065, 1.15, 0.181, { parent: g, cast: false });
+  const eyeR = addMesh(new THREE.SphereGeometry(0.024, 14, 10), eyeMat, -0.065, 1.15, 0.181, { parent: g, cast: false });
+  const aL = new THREE.Group(); aL.position.set(0.27, 0.70, 0.02); g.add(aL);
+  const armL = addMesh(new THREE.CapsuleGeometry(0.055, 0.15, 6, 14), m, 0, -0.12, 0, { parent: aL });
+  const aR = new THREE.Group(); aR.position.set(-0.27, 0.70, 0.02); g.add(aR);
+  const armR = addMesh(new THREE.CapsuleGeometry(0.055, 0.15, 6, 14), m, 0, -0.12, 0, { parent: aR });
+  return { g, aL, aR, body, head, eyeL, eyeR, armL, armR };
+}
+const figA = makeFigure(C.figA); scene.add(figA.g);
+const figB = makeFigure(C.figB); scene.add(figB.g);
+figB.g.scale.setScalar(CHILD_S);
+reg("bodyA", figA.body); reg("headA", figA.head); reg("eyeAL", figA.eyeL); reg("eyeAR", figA.eyeR); reg("armAL", figA.armL); reg("armAR", figA.armR);
+reg("bodyB", figB.body); reg("headB", figB.head); reg("eyeBL", figB.eyeL); reg("eyeBR", figB.eyeR); reg("armBL", figB.armL); reg("armBR", figB.armR);
+
+// ---------- timing helpers ----------
+const pulse = (t, a, b, edge = 0.12) => smoothstep(a, a + edge, t) * (1 - smoothstep(b - edge, b, t));
+const activeLine = (t) => LINES.find((l) => t >= l.start - 0.03 && t <= l.end + 0.08) || null;
+const lerp3 = (a, b, k) => [lerp(a[0], b[0], k), lerp(a[1], b[1], k), lerp(a[2], b[2], k)];
+const popScale = (u) => { const k = clamp(u, 0, 1); return smoothstep(0, 0.55, k) * (1 + 0.10 * Math.sin(Math.PI * Math.min(1, k))); };
+const ease = (a, b, t) => smoothstep(a, b, t);
+
+// ---------- camera: steady wide; 3 zoom ins (Zoom 1 early, Zoom 2 after the half point, Zoom 3 in the last third) + the atom zoom inside Zoom 3 ----------
+const Z1 = { p: [0.02, 2.80, 6.35], l: [-0.06, 0.98, -0.50] };     // zoom 1: the platform and the changing shape (both figures at the sides)
+const Z2 = { p: [0.0, 3.25, 6.05], l: [0.06, 0.86, -0.52] };      // zoom 2: the plate and the big hexagon (both figures at the sides)
+const Z3 = { p: [-0.02, 3.15, 6.00], l: [0.08, 0.84, -0.52] };      // zoom 3: the six-walls check, the atom picture, the shared picture
+const ZA = { p: [0.0, 2.70, 5.92], l: [0.18, 0.80, -0.56] };      // atom zoom: closer on the plate, BOTH figures stay in frame
+function widePose(t) {
+  const k = 0.5 - 0.5 * Math.cos(TAU * clamp(t / DUR, 0, 1));
+  return { p: [0.08, 2.95, 7.45 - 0.20 * k], l: [-0.02, 0.98, -0.32] };
+}
+function camK(t) {
+  const k1 = smoothstep(1.88, 2.50, t) * (1 - smoothstep(8.45, 9.08, t));
+  const k2 = smoothstep(24.40, 25.05, t) * (1 - smoothstep(30.85, 31.50, t));
+  const k3 = smoothstep(34.25, 34.90, t) * (1 - smoothstep(39.95, 40.60, t));
+  const ka = smoothstep(T_ATOM, T_ATOM + 0.55, t) * (1 - smoothstep(T_ATOM + 1.25, T_ATOM + 1.70, t));
+  return { k1, k2, k3, ka };
+}
+function camPose(t) {
+  const w = widePose(t);
+  const { k1, k2, k3, ka } = camK(t);
+  let p = w.p, l = w.l;
+  if (k1 > 0.001) { p = lerp3(p, Z1.p, k1); l = lerp3(l, Z1.l, k1); }
+  if (k2 > 0.001) { p = lerp3(p, Z2.p, k2); l = lerp3(l, Z2.l, k2); }
+  if (k3 > 0.001) { p = lerp3(p, Z3.p, k3); l = lerp3(l, Z3.l, k3); }
+  if (ka > 0.001) { p = lerp3(p, ZA.p, ka); l = lerp3(l, ZA.l, ka); }
+  return { p, l };
+}
+
+// ---------- figure poses ----------
+const REST_Y = 0.0255;
+function setFigureState(t) {
+  const clip2 = t >= SWITCH;
+  // clip 1: A left, B right; clip 2: B left, A right
+  const ax = clip2 ? BX : AX, bx = clip2 ? -BX : -AX;
+  const ayaw0 = clip2 ? -0.20 : 0.20, byaw0 = clip2 ? 0.20 : -0.20;
+  let atilt = -0.05, btilt = -0.06, aRoll = 0, bRoll = 0;
+  let aLx = 0, aRx = 0, aLz = 0.07, aRz = -0.07, bLx = 0, bRx = 0, bLz = 0.07, bRz = -0.07;
+  // small calm breathing bob
+  const abob = 0.006 * Math.sin(TAU * 0.45 * t), bbob = 0.006 * Math.sin(TAU * 0.45 * t + 1.1);
+  if (!clip2) {
+    // Figure A (sharp): pushes her words on a01 / a02 with both hands
+    const pushA = Math.max(pulse(t, at("a01") - 0.05, at("a01", "end") + 0.08, 0.16), pulse(t, at("a02") - 0.05, at("a02", "end") + 0.08, 0.16));
+    aLx = -0.55 * pushA; aRx = -0.55 * pushA; aLz = 0.07 + 0.20 * pushA; aRz = -0.07 - 0.20 * pushA;
+    atilt = -0.05 - 0.06 * pushA;
+    // Figure B: a small look up at the shape during the counting (lines 2-4)
+    const look = pulse(t, at("n02") - 0.1, at("n04", "end") + 0.1, 0.3);
+    btilt = -0.06 - 0.10 * look;
+    bLz = 0.07 + 0.10 * pulse(t, at("n02"), at("n04", "end"), 0.3); bRz = -bLz;
+  } else {
+    // Figure B (left): gives her chunks with a small open-hand gesture
+    const speakB = Math.max(0, ...["b01", "b02", "b03", "b04", "b05"].map((id) => pulse(t, at(id) - 0.04, at(id, "end") + 0.06, 0.16)));
+    bLx = -0.50 * speakB; bRx = -0.50 * speakB; bLz = 0.07 + 0.16 * speakB; bRz = -0.07 - 0.16 * speakB;
+    btilt = -0.06 - 0.05 * speakB;
+    // Figure A (right): a small nod and a light gesture on her real yes
+    const yesA = pulse(t, at("a03") - 0.05, at("a03", "end") + 0.20, 0.14);
+    atilt = -0.05 + 0.09 * pulse(t, at("a03") - 0.03, at("a03") + 0.45, 0.12);
+    aLx = -0.40 * yesA; aRx = -0.40 * yesA; aLz = 0.07 + 0.12 * yesA; aRz = -0.07 - 0.12 * yesA;
+    // both look slightly up when the atom picture lights on the plate
+    const lit = pulse(t, T_ATOM + 0.3, at("n09") + 0.2, 0.4);
+    btilt -= 0.05 * lit; atilt -= 0.05 * lit;
+  }
+  figA.g.position.set(ax, REST_Y + abob, FZ);
+  figA.g.rotation.set(atilt, ayaw0, aRoll);
+  figA.aL.rotation.set(aLx, 0, aLz);
+  figA.aR.rotation.set(aRx, 0, aRz);
+  figB.g.position.set(bx, REST_Y + bbob, FZ);
+  figB.g.rotation.set(btilt, byaw0, bRoll);
+  figB.aL.rotation.set(bLx, 0, bLz);
+  figB.aR.rotation.set(bRx, 0, bRz);
+
+  // ----- big shape on the platform -----
+  let n = 6, lastTick = null, prevTick = null;
+  if (!clip2) {
+    for (const k of TICKS) { if (k.t <= t) { prevTick = lastTick; lastTick = k; } else break; }
+    n = lastTick ? lastTick.n : 3;
+    if (lastTick && lastTick.n === 3) lastTick = null;       // the triangle just holds
+  }
+  for (const key of SHAPE_N) shapeMeshes[key].visible = (key === n);
+  const g = shapeMeshes[n];
+  let sc = 1, tw = 0;
+  if (!clip2 && lastTick) {
+    const u = (t - lastTick.t) / 0.24;
+    sc = 1 - 0.10 * (1 - smoothstep(0, 1, u));
+    tw = 0.22 * (1 - smoothstep(0, 1.25, u));
+  }
+  if (!clip2 && n === 0) {                                   // the near-circle settles into a plain circle
+    const u = (t - T_SETTLE) / 0.55;
+    sc *= 1 + 0.05 * (1 - smoothstep(0, 1, u));
+  }
+  g.scale.setScalar(sc);
+  g.rotation.y = tw;
+
+  // ----- plate and plate top (clip 2 only) -----
+  const showPlate = clip2;
+  plateG.visible = showPlate; topG.visible = showPlate;
+  if (showPlate) {
+    const pApp = smoothstep(T_PLANE - 0.02, T_PLANE + 0.38, t) * (1 - smoothstep(T_CALM + 0.55, at("n09", "end") + 0.50, t));
+    plane.visible = pApp > 0.02;
+    plane.scale.setScalar(0.35 + 0.65 * pApp);
+    planeMat.emissiveIntensity = 0.0;
+
+    const glowT = smoothstep(T_GLOW, T_GLOW + 0.55, t) * (1 - smoothstep(T_BALLS - 0.30, T_BALLS + 0.05, t));
+    const aK0 = smoothstep(T_BALLS, T_BALLS + 0.50, t);
+    const calmK = smoothstep(T_CALM, at("n09", "end") + 0.45, t);
+    const aK = aK0 * (1 - calmK);
+    const lit = smoothstep(T_ATOM, T_ATOM + 0.45, t) * (1 - calmK) * (t < at("n09") + 0.6 ? 1 : 0);
+    const litEff = (t < at("n09") + 0.9 ? lit : lit * (1 - smoothstep(at("n09") + 0.3, at("n09") + 0.9, t)));
+    const showTiles = aK < 0.65;
+    for (let i = 0; i < tiles.length; i++) {
+      const tl = tiles[i];
+      tl.mesh.visible = showTiles;
+      if (!showTiles) continue;
+      let s = 1;
+      // the first tile comes with the plane (line 10); the others cover the plane at line 11
+      if (i === 0) s = popScale((t - (T_PLANE + 0.05)) / 0.40);
+      else s = popScale((t - (T_TILE + (i - 1) * 0.028)) / 0.30);
+      if (calmK > 0.01) s = Math.max(s, popScale(calmK * 1.2));
+      tl.mesh.scale.setScalar(Math.max(0.001, s));
+      const gl = glowT * (tl.ring <= 1 ? 0.75 : 0.55) + 0.55 * litEff * (tl.ring <= 1 ? 1 : 0.75);
+      tl.mesh.material.emissiveIntensity = Math.max(0.0, gl);
+    }
+    planeMat.emissiveIntensity = 0.25 * glowT;
+    const showBalls = aK > 0.02;
+    for (const b of balls) {
+      b.mesh.visible = showBalls;
+      if (!showBalls) continue;
+      b.mesh.scale.setScalar(0.55 + 0.45 * aK);
+      const on = b.ring <= 1;
+      b.mesh.material.emissiveIntensity = on ? 0.80 * litEff : 0.0;
+    }
+    atomG.visible = showBalls && litEff > 0.02;
+    if (atomG.visible) atomG.children.forEach((e) => { e.material.opacity = litEff; });
+  }
+}
+
+function update3D(t) {
+  const tt = frozenT !== null ? frozenT : t;
+  setFigureState(tt);
+  scene.updateMatrixWorld(true);
+  const pose = camPose(tt);
+  camera.position.set(pose.p[0] + camJitter, pose.p[1], pose.p[2]);
+  camera.lookAt(pose.l[0], pose.l[1], pose.l[2]);
+  scene.updateMatrixWorld(true);
+}
+
+// ---------- clipping-check hook ----------
+function clipBoxes() {
+  scene.updateMatrixWorld(true);
+  const out = [
+    { name: "floor", min: clipFloor.min.toArray(), max: clipFloor.max.toArray() },
+  ];
+  for (const [name, obj] of CLIP_OBJS) {
+    const b = new THREE.Box3().setFromObject(obj);
+    out.push({ name, min: b.min.toArray(), max: b.max.toArray() });
+  }
+  return out;
+}
+
+// ---------- 2D overlay ----------
+const c = st.ctx;
+function roundRect(x, y, w, h, r, fill, stroke, lw = 3) {
+  c.beginPath(); c.roundRect(x, y, w, h, r);
+  if (fill) { c.fillStyle = fill; c.fill(); }
+  if (stroke) { c.strokeStyle = stroke; c.lineWidth = lw; c.stroke(); }
+}
+function wrapWords(text, maxW, size, weight) {
+  c.save(); c.font = `${weight} ${size}px ${FONT}`;
+  const out = []; let cur = "";
+  for (const w of text.split(" ")) {
+    const cand = cur ? cur + " " + w : w;
+    if (c.measureText(cand).width > maxW && cur) { out.push(cur); cur = w; } else cur = cand;
+  }
+  if (cur) out.push(cur);
+  c.restore();
+  return out;
+}
+function drawBrand() {
+  const txt = "hexa 2";
+  c.save(); c.font = `800 34px ${FONT}`;
+  const tw = c.measureText(txt).width; c.restore();
+  const total = tw + 48; const x0 = st.W / 2 - total / 2;
+  c.save();
+  c.strokeStyle = INK; c.lineWidth = 3.2; c.globalAlpha = 0.85;
+  c.beginPath();
+  for (let i = 0; i < 6; i++) {
+    const a = Math.PI / 6 + i * Math.PI / 3;
+    const px = x0 + 16 + Math.cos(a) * 17, py = 103 + Math.sin(a) * 17;
+    i ? c.lineTo(px, py) : c.moveTo(px, py);
+  }
+  c.closePath(); c.stroke(); c.restore();
+  st.drawText(txt, x0 + 46, 106, { size: 34, weight: 800, family: FONT, color: INK, align: "left", baseline: "middle", alpha: 0.92, role: "brand" });
+}
+function drawPill(label, cx, cy, bg, fg, size = 26) {
+  c.save(); c.font = `800 ${size}px ${FONT}`;
+  if ("letterSpacing" in c) c.letterSpacing = "2px";
+  const tw = c.measureText(label).width; c.restore();
+  const w = tw + 68, h = size * 2 + 2;
+  roundRect(cx - w / 2, cy - h / 2, w, h, h / 2, bg);
+  st.drawText(label, cx, cy + 1, { size, weight: 800, family: FONT, color: fg, align: "center", baseline: "middle", letterSpacing: 2, role: "badge" });
+}
+function drawBadges(t) {
+  const cm = cmAt(t);
+  const a1 = 1 - cm, a2 = cm;
+  if (a1 > 0.01) { c.save(); c.globalAlpha *= a1; drawPill("STOPS AT ONE / SELF", 540, 198, "#F6E2C4", "#8A4B0A", 26); c.restore(); }
+  if (a2 > 0.01) { c.save(); c.globalAlpha *= a2; drawPill("KNOWS 2", 540, 198, "#CFE9E4", "#14655C", 26); c.restore(); }
+}
+
+// ----- bubbles -----
+const BW = 396, BH = 248, BTOP = 292;
+const LB = { x0: 92, y0: BTOP, w: BW, h: BH };
+const RB = { x0: 592, y0: BTOP, w: BW, h: BH };
+function badgeQ(x, y, bg, fg, s = 1) {
+  c.save(); c.translate(x, y); c.scale(s, s);
+  c.beginPath(); c.arc(0, 0, 21, 0, TAU); c.fillStyle = bg; c.fill(); c.strokeStyle = "#FFFFFF"; c.lineWidth = 3; c.stroke();
+  st.drawText("?", 0, 1, { size: 28, weight: 800, family: FONT, color: fg, align: "center", baseline: "middle", role: "badge" });
+  c.restore();
+}
+function badgeBang(x, y, s = 1) {
+  c.save(); c.translate(x, y); c.scale(s, s);
+  c.beginPath(); c.arc(0, 0, 21, 0, TAU); c.fillStyle = "#D2694A"; c.fill(); c.strokeStyle = "#FFFFFF"; c.lineWidth = 3; c.stroke();
+  st.drawText("!", 0, 1, { size: 30, weight: 800, family: FONT, color: "#FFFFFF", align: "center", baseline: "middle", role: "badge" });
+  c.restore();
+}
+function badgeX(x, y, s = 1) {
+  c.save(); c.translate(x, y); c.scale(s, s);
+  c.beginPath(); c.arc(0, 0, 22, 0, TAU); c.fillStyle = "#D9584A"; c.fill(); c.strokeStyle = "#FFFFFF"; c.lineWidth = 3; c.stroke();
+  c.strokeStyle = "#FFFFFF"; c.lineWidth = 5.5; c.lineCap = "round";
+  c.beginPath(); c.moveTo(-8, -8); c.lineTo(8, 8); c.moveTo(8, -8); c.lineTo(-8, 8); c.stroke();
+  c.restore();
+}
+function badgeCheck(x, y, s = 1) {
+  c.save(); c.translate(x, y); c.scale(s, s);
+  c.beginPath(); c.arc(0, 0, 22, 0, TAU); c.fillStyle = "#3D9A62"; c.fill(); c.strokeStyle = "#FFFFFF"; c.lineWidth = 3; c.stroke();
+  c.strokeStyle = "#FFFFFF"; c.lineWidth = 5; c.lineCap = "round"; c.lineJoin = "round";
+  c.beginPath(); c.moveTo(-9, 1); c.lineTo(-2, 8); c.lineTo(10, -7); c.stroke();
+  c.restore();
+}
+function bubble(B, kind, alpha, s, border, contentFn, badgeFn) {
+  if (alpha <= 0.01) return;
+  const x0 = B.x0, y0 = B.y0, w = B.w, h = B.h, cx = x0 + w / 2, cy = y0 + h / 2;
+  c.save(); c.globalAlpha *= alpha;
+  c.translate(cx, cy); c.scale(s, s); c.translate(-cx, -cy);
+  if (kind === "speech") {
+    c.beginPath(); c.moveTo(cx - 26, y0 + h - 8); c.lineTo(cx + 26, y0 + h - 8); c.lineTo(cx, y0 + h + 62); c.closePath();
+    c.fillStyle = "rgba(255,255,255,0.98)"; c.fill(); c.strokeStyle = border; c.lineWidth = 4; c.lineJoin = "round"; c.stroke();
+  } else {
+    for (const [dx, dy, r] of [[cx - 22, y0 + h + 26, 12], [cx - 4, y0 + h + 52, 7]]) {
+      c.beginPath(); c.arc(dx, dy, r, 0, TAU); c.fillStyle = "rgba(255,255,255,0.98)"; c.fill(); c.strokeStyle = border; c.lineWidth = 4; c.stroke();
+    }
+  }
+  c.save();
+  if (kind === "thought") c.setLineDash([13, 9]);
+  roundRect(x0, y0, w, h, 34, "rgba(255,255,255,0.98)", border, 4);
+  c.restore();
+  contentFn(cx, cy);
+  if (badgeFn) badgeFn(x0 + w - 22, y0 + 22);
+  c.restore();
+}
+
+// ----- pictures (flat 2D drawings inside the bubbles) -----
+const LINE = "#2E3D4D", NUM = "#8A4B0A", GOLD = "#F6C257", GOLD_EDGE = "#E19A28", CELL = "#F5E7C6", CELL_EDGE = "#C9AE7E";
+const HEX_CLUSTER = [];
+for (let q = -2; q <= 2; q++) for (let r = -2; r <= 2; r++) {
+  const ring = Math.max(Math.abs(q), Math.abs(r), Math.abs(q + r));
+  if (ring <= 2) HEX_CLUSTER.push({ q, r, ring });
+}
+function hexPath(x, y, R, off = 0) {
+  c.beginPath();
+  for (let i = 0; i < 6; i++) {
+    const a = off + i * Math.PI / 3;
+    const px = x + Math.cos(a) * R, py = y + Math.sin(a) * R;
+    i ? c.lineTo(px, py) : c.moveTo(px, py);
+  }
+  c.closePath();
+}
+function hexFill(x, y, R, fill, stroke, lw, off = 0) {
+  hexPath(x, y, R, off); c.fillStyle = fill; c.fill();
+  if (stroke) { c.strokeStyle = stroke; c.lineWidth = lw; c.lineJoin = "round"; c.stroke(); }
+}
+const hx = (h, R) => [1.5 * R * h.q, Math.sqrt(3) * R * (h.r + h.q / 2)];
+// 19-cell cluster: ring 0 (one cell), ring 1 (six neighbours), ring 2 (outer)
+function clusterPic(cx, cy, R, lit) {
+  for (const h of HEX_CLUSTER) {
+    const [dx, dy] = hx(h, R);
+    const on = lit && h.ring <= 1;
+    hexFill(cx + dx, cy + dy, R, on ? GOLD : CELL, on ? GOLD_EDGE : CELL_EDGE, on ? 4 : 2.5);
+  }
+}
+function num(x, y, txt, size, color = NUM) {
+  st.drawText(txt, x, y, { size, weight: 800, family: FONT, color, align: "center", baseline: "middle", role: "bubble" });
+}
+// "1" beside a straight line
+function picOneLine(cx, cy) {
+  num(cx - 104, cy + 2, "1", 132);
+  c.save(); c.strokeStyle = LINE; c.lineWidth = 16; c.lineCap = "round";
+  c.beginPath(); c.moveTo(cx - 34, cy + 6); c.lineTo(cx + 104, cy + 6); c.stroke(); c.restore();
+}
+// "1" beside a line, and "2" beside a circle
+function picOneTwoCircle(cx, cy) {
+  num(cx - 132, cy + 2, "1", 104);
+  c.save(); c.strokeStyle = LINE; c.lineWidth = 12; c.lineCap = "round";
+  c.beginPath(); c.moveTo(cx - 84, cy + 6); c.lineTo(cx - 26, cy + 6); c.stroke(); c.restore();
+  num(cx + 10, cy + 2, "2", 104);
+  c.save(); c.beginPath(); c.arc(cx + 82, cy + 4, 40, 0, TAU); c.fillStyle = GOLD; c.fill(); c.strokeStyle = GOLD_EDGE; c.lineWidth = 6; c.stroke(); c.restore();
+}
+// one hexagon (for the thought bubble)
+function picHex(cx, cy) {
+  hexFill(cx, cy + 2, 72, GOLD, GOLD_EDGE, 6);
+}
+// a hexagon lying flat on a pale plane
+function picHexFlat(cx, cy) {
+  c.save();
+  c.beginPath(); c.moveTo(cx - 124, cy + 50); c.lineTo(cx + 104, cy + 54); c.lineTo(cx + 132, cy - 46); c.lineTo(cx - 96, cy - 50); c.closePath();
+  c.fillStyle = "#EFE6D2"; c.fill(); c.strokeStyle = "#CDB896"; c.lineWidth = 4; c.lineJoin = "round"; c.stroke();
+  c.translate(cx + 4, cy + 2); c.scale(1, 0.64);
+  hexFill(0, 0, 62, GOLD, GOLD_EDGE, 6);
+  c.restore();
+}
+// one hexagon with a 120 degree corner, and three corners meeting at one point: 360 degrees
+function picAngles(cx, cy) {
+  const lx = cx - 92, ly = cy - 22, rx = cx + 88, ry = cy - 20;
+  hexFill(lx, ly, 40, CELL, CELL_EDGE, 4);
+  // mark the top-right corner and its angle
+  const ax = lx + Math.cos(Math.PI / 3) * 40, ay = ly + Math.sin(Math.PI / 3) * 40;
+  c.save();
+  c.strokeStyle = "#D2694A"; c.lineWidth = 8; c.lineCap = "round"; c.lineJoin = "round";
+  const b1x = lx + Math.cos(Math.PI * 2 / 3) * 40, b1y = ly + Math.sin(Math.PI * 2 / 3) * 40;
+  c.beginPath(); c.moveTo(ax + (lx - ax) * 0.42, ay + (ly - ay) * 0.42); c.lineTo(ax, ay); c.lineTo(b1x + (lx - b1x) * 0.42, b1y + (ly - b1y) * 0.42); c.stroke();
+  c.beginPath(); c.arc(ax, ay, 6, 0, TAU); c.fillStyle = "#D2694A"; c.fill();
+  c.restore();
+  // three hexagons meeting at one point
+  const R3 = 32;
+  for (const a of [-Math.PI / 2, Math.PI / 6, Math.PI * 5 / 6]) {
+    hexFill(rx + Math.cos(a) * Math.sqrt(3) * R3, ry + Math.sin(a) * Math.sqrt(3) * R3, R3, CELL, CELL_EDGE, 3.5);
+  }
+  c.save();
+  c.beginPath(); c.arc(rx, ry, 7, 0, TAU); c.fillStyle = "#D2694A"; c.fill();
+  c.strokeStyle = "#D2694A"; c.lineWidth = 5; c.strokeStyle = "#D2694A"; c.strokeStyle = "#D2694A"; c.beginPath(); c.arc(rx, ry, 19, 0.3, 0.3 + TAU * 0.86); c.stroke();
+  c.restore();
+  num(lx, cy + 70, "120°", 60, "#B25E10");
+  num(rx, cy + 70, "360°", 60, "#B25E10");
+}
+// a flat plane covered with hexagons, edge to edge, no gaps
+function picTiled(cx, cy) {
+  roundRect(cx - 122, cy - 84, 244, 168, 14, "#EFE6D2", "#CDB896", 3);
+  clusterPic(cx, cy, 20, false);
+}
+// balls packed in a hexagonal array, touching; the centre ball and its six neighbours lit as one hexagon
+function picAtoms(cx, cy) {
+  const R = 20, rb = Math.sqrt(3) * R / 2;
+  for (const h of HEX_CLUSTER) {
+    const [dx, dy] = hx(h, R);
+    const on = h.ring <= 1;
+    c.beginPath(); c.arc(cx + dx, cy + dy, rb, 0, TAU);
+    c.fillStyle = on ? GOLD : "#EFE2C4"; c.fill();
+    c.strokeStyle = on ? GOLD_EDGE : "#D3BD92"; c.lineWidth = 3; c.stroke();
+  }
+  c.beginPath(); c.arc(cx, cy, rb, 0, TAU);
+  c.fillStyle = GOLD; c.fill(); c.strokeStyle = GOLD_EDGE; c.lineWidth = 4; c.stroke();
+  hexPath(cx, cy, Math.sqrt(3) * R, Math.PI / 6);
+  c.save(); c.lineJoin = "round"; c.strokeStyle = "#C9781A"; c.lineWidth = 6; c.stroke(); c.restore();
+}
+// one ball with six balls around it, a hexagon drawn through the six centres
+function picSixAround(cx, cy) {
+  const R = 34, rb = Math.sqrt(3) * R / 2;
+  for (const h of [{ q: 0, r: 0, ring: 0 }]) {
+    c.beginPath(); c.arc(cx, cy, rb, 0, TAU); c.fillStyle = GOLD; c.fill(); c.strokeStyle = GOLD_EDGE; c.lineWidth = 4; c.stroke();
+  }
+  for (const h of HEX_CLUSTER) {
+    if (h.ring !== 1) continue;
+    const [dx, dy] = hx(h, R);
+    c.beginPath(); c.arc(cx + dx, cy + dy, rb, 0, TAU); c.fillStyle = GOLD; c.fill(); c.strokeStyle = GOLD_EDGE; c.lineWidth = 4; c.stroke();
+  }
+  hexPath(cx, cy, Math.sqrt(3) * R, Math.PI / 6);
+  c.save(); c.lineJoin = "round"; c.strokeStyle = "#B25E10"; c.lineWidth = 6; c.stroke(); c.restore();
+}
+// "1" beside a line and "2" beside a hexagon
+function picLineHex(cx, cy) {
+  num(cx - 132, cy + 2, "1", 104);
+  c.save(); c.strokeStyle = LINE; c.lineWidth = 12; c.lineCap = "round";
+  c.beginPath(); c.moveTo(cx - 86, cy + 6); c.lineTo(cx - 28, cy + 6); c.stroke(); c.restore();
+  num(cx + 8, cy + 2, "2", 104);
+  hexFill(cx + 84, cy + 4, 46, GOLD, GOLD_EDGE, 6);
+}
+function pic(cx, cy, mode) {
+  if (mode === "oneLine") picOneLine(cx, cy);
+  else if (mode === "oneTwoCircle") picOneTwoCircle(cx, cy);
+  else if (mode === "hex") picHex(cx, cy);
+  else if (mode === "hexFlat") picHexFlat(cx, cy);
+  else if (mode === "angles") picAngles(cx, cy);
+  else if (mode === "tiled") picTiled(cx, cy);
+  else if (mode === "atoms") picAtoms(cx, cy);
+  else if (mode === "sixAround") picSixAround(cx, cy);
+  else if (mode === "lineHex") picLineHex(cx, cy);
+  else picOneLine(cx, cy);
+}
+
+function drawBubbles(t) {
+  const { k1, k2, k3 } = camK(t);
+  const sB = 1 + 0.07 * k1 + 0.06 * k2 + 0.06 * k3;
+  const TEAL = "#1F8A80", CORAL = "#D2694A";
+  // ===== clip 1 (Figure A on the left: her bubbles on the left) =====
+  // line 5: "1" beside a line, "!" (speech, coral)
+  {
+    const a = smoothstep(at("a01") - 0.08, at("a01") + 0.08, t) * (1 - smoothstep(at("a02") - 0.12, at("a02") - 0.02, t));
+    if (a > 0.01) bubble(LB, "speech", a, sB, CORAL, (cx, cy) => pic(cx, cy, "oneLine"), (x, y) => badgeBang(x, y));
+  }
+  // line 6: "1" beside a line and "2" beside a circle, "!" (speech, coral)
+  {
+    const a = smoothstep(at("a02") - 0.08, at("a02") + 0.08, t) * (1 - smoothstep(at("n05") - 0.14, at("n05") - 0.02, t));
+    if (a > 0.01) bubble(LB, "speech", a, sB, CORAL, (cx, cy) => pic(cx, cy, "oneTwoCircle"), (x, y) => badgeBang(x, y));
+  }
+  // line 7: thought bubble: the hexagon, "?" turns into a red X ("no shape")
+  {
+    const a = smoothstep(at("n05") - 0.08, at("n05") + 0.08, t) * (1 - smoothstep(at("n05", "end"), at("n05", "end") + 0.18, t));
+    if (a > 0.01) bubble(LB, "thought", a, sB, CORAL, (cx, cy) => pic(cx, cy, "hex"), (x, y) => {
+      if (t < T_FLIP) badgeQ(x, y, CORAL, "#FFFFFF");
+      else badgeX(x, y, 0.7 + 0.3 * popScale((t - T_FLIP) / 0.28));
+    });
+  }
+  // ===== clip 2 (Figure B on the left, Figure A on the right; teal bubbles) =====
+  // line 9 (B): "1" beside a line; green check pops on "exception"
+  {
+    const a = smoothstep(at("b01") - 0.08, at("b01") + 0.08, t) * (1 - smoothstep(at("b02") - 0.12, at("b02") - 0.02, t));
+    if (a > 0.01) bubble(LB, "speech", a, sB, TEAL, (cx, cy) => pic(cx, cy, "oneLine"), (x, y) => {
+      if (t >= T_EXC - 0.04) badgeCheck(x, y, 0.65 + 0.35 * popScale((t - (T_EXC - 0.04)) / 0.30));
+    });
+  }
+  // lines 10-13 (B): one bubble, the picture swaps: hexagon on a plane -> angles -> tiled plane -> atoms
+  {
+    const a = smoothstep(at("b02") - 0.08, at("b02") + 0.08, t) * (1 - smoothstep(at("b05") - 0.12, at("b05") - 0.02, t));
+    if (a > 0.01) {
+      let mode = "hexFlat";
+      if (t >= at("b04") - 0.05) mode = "atoms";
+      else if (t >= at("n07") - 0.05) mode = "tiled";
+      else if (t >= at("b03") - 0.05) mode = "angles";
+      bubble(LB, "speech", a, sB, TEAL, (cx, cy) => pic(cx, cy, mode), null);
+    }
+  }
+  // line 14 (B, check): one ball with six around it, "?" — stays on screen through the atom zoom
+  {
+    const a = smoothstep(at("b05") - 0.08, at("b05") + 0.08, t) * (1 - smoothstep(at("a03") - 0.12, at("a03") - 0.02, t));
+    if (a > 0.01) bubble(LB, "speech", a, sB, TEAL, (cx, cy) => pic(cx, cy, "sixAround"), (x, y) => badgeQ(x, y, TEAL, "#FFFFFF"));
+  }
+  // line 15 (A, right): the same picture with a green check ("Yes. Six around one.")
+  {
+    const a = smoothstep(at("a03") - 0.08, at("a03") + 0.08, t) * (1 - smoothstep(at("n08") - 0.12, at("n08") - 0.02, t));
+    if (a > 0.01) bubble(RB, "speech", a, sB, TEAL, (cx, cy) => pic(cx, cy, "sixAround"), (x, y) => badgeCheck(x, y, 0.65 + 0.35 * popScale((t - (T_CHK1 - 0.06)) / 0.30)));
+  }
+  // line 16 (B): "1" beside a line and "2" beside a hexagon, green check; fades out at line 17
+  {
+    const a = smoothstep(at("n08") - 0.08, at("n08") + 0.08, t) * (1 - smoothstep(at("n09") - 0.06, at("n09") + 0.16, t));
+    if (a > 0.01) bubble(LB, "speech", a, sB, TEAL, (cx, cy) => pic(cx, cy, "lineHex"), (x, y) => badgeCheck(x, y, 0.65 + 0.35 * popScale((t - (T_CHK2 - 0.04)) / 0.30)));
+  }
+}
+
+function drawCaptions(t) {
+  const ln = activeLine(t);
+  if (!ln) return;
+  const sp = SPEAKER[ln.speaker];
+  const maxW = st.safe.w - 78;
+  let size = 42, rows = wrapWords(ln.text, maxW, size, 700);
+  if (rows.length > 2) { size = 36; rows = wrapWords(ln.text, maxW, size, 700); }
+  if (rows.length > 3) { size = 32; rows = wrapWords(ln.text, maxW, size, 700); }
+  const lh = size + 10, padY = 13;
+  c.save(); c.font = `700 ${size}px ${FONT}`;
+  const tw = Math.max(...rows.map((r) => c.measureText(r).width)); c.restore();
+  const w = Math.min(maxW + 64, tw + 64), h = rows.length * lh + padY * 2;
+  const cx = st.W / 2, top = st.safe.bottom + 12 - h;
+  roundRect(cx - w / 2, top, w, h, 22, "rgba(255,255,255,0.90)", null, 0);
+  rows.forEach((row, i) => {
+    st.drawText(row, cx, top + padY + lh * (i + 0.5), {
+      size, weight: 700, family: FONT, color: sp.css, align: "center", baseline: "middle", role: "caption",
+    });
+  });
+}
+
+renderer.setSize(st.W, st.H, false);
+camera.aspect = st.W / st.H; camera.updateProjectionMatrix();
+st.onResize(() => { renderer.setSize(st.W, st.H, false); camera.aspect = st.W / st.H; camera.updateProjectionMatrix(); });
+
+await Promise.all([
+  document.fonts.load('700 44px Inter'), document.fonts.load('800 44px Inter'), document.fonts.load('500 44px Inter'),
+]);
+
+st.start((t) => {
+  update3D(t);
+  renderer.render(scene, camera);
+  st.ctx.fillStyle = BG2D;
+  st.ctx.fillRect(0, 0, st.W, st.H);
+  st.ctx.drawImage(renderer.domElement, 0, 0);
+  const tt = frozenT !== null ? frozenT : t;
+  drawBubbles(tt);
+  drawBadges(tt);
+  const wf = whiteFlash(tt);
+  if (wf > 0.003) { c.save(); c.globalAlpha = wf; c.fillStyle = "#FFFFFF"; c.fillRect(0, 0, st.W, st.H); c.restore(); }
+  drawCaptions(tt); drawBrand();
+});
+
+// Hooks for the z-fighting check
+window.__ZFIGHT__ = {
+  freeze(t) { frozenT = t; camJitter = 0; st.seekTo(t); },
+  setJitter(dx) { camJitter = dx; st.seekTo(frozenT ?? 0); },
+  release() { frozenT = null; camJitter = 0; st.seekTo(0); },
+  mode: zfightMode,
+};
+// Hook for the clipping check
+window.__CLIP__ = {
+  freeze(t) { frozenT = t; camJitter = 0; st.seekTo(t); },
+  boxes() { const was = frozenT; update3D(frozenT ?? 0); const r = clipBoxes(); if (was === null) update3D(0); return r; },
+  release() { frozenT = null; camJitter = 0; st.seekTo(0); },
+};
+window.__TICKS__ = TICKS;
+</script>
+</body>
+</html>
