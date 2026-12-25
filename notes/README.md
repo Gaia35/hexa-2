@@ -6,3 +6,8 @@ Short design notes for the design agent. Few notes, plain words.
 - Notes here are about the design of the channel (colors, shapes, figures, bubbles, wave, pacing).
 - Rules that every agent must follow go in `rules/`. Pictures go in `style/`.
 - `to-be-bee-zoom-out.md`: a talk between Gaia and Buffy. The bee and the flower, "to be" (two and B), and the zoom out. One sample of the method for finding a know-2 idea.
+- `buffy-listening.md`: for Buffy only. How to listen to Gaia: the repeat pass, the echo back until "that's correct", and talking versus doing.
+
+## Header rule for every note
+
+- Under the title, put one short line that starts with "Read if:" and, if it helps, "Skip if:". Say in a few words who the note is for and when it matters. A reader can then skip it at a glance without reading the whole note. (Gaia, 2026-12-25 00:42)

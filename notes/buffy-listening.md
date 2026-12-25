@@ -1,5 +1,7 @@
 # How to listen to Gaia (note for Buffy)
 
+**Read if:** Gaia talks about a repeat, a correction, the echo process, or talking versus doing. **Skip if:** anything else. Not for the video agents.
+
 Kept because this talk (2026-12-24 23:47 to 2026-12-25 00:40) was solved once and is easy to lose.
 
 ## The repeat
