@@ -30,6 +30,8 @@
 - Check the objects and the words: a thing called broken stays broken; a thing called right stays right. The fix, the check and the last line must follow from what was said and seen, not from a new word slipped in at the end.
 - Check the characters: what each one knows, wants and says, and whether the action follows from it. A stops-at-1 figure and a knows-2 figure must act from their own side, as the rules describe.
 - Check that the story is Gaia's idea. If the landing line was never shown on screen, the script fails.
+- No new plot. The talk between Gaia and Buffy is the story. Show it with simple shapes and figures. Do not invent a new scene, a new problem or a new character to carry it. If the talk had a picture, use that picture.
+- Ask: is this what we were saying, drawn simply? If the viewer needs a new plot explained to get the point, the script is wrong.
 - If a beat fails this read, fix the story, or come back to Buffy before the build. Record the fix in the script.
 - Short 29 "The Check That Was Skipped" is the example of a miss: a repairman was asked to copy a broken leg, made a proper one, and the chair rocked. The reader must catch that kind of gap before any build.
 
