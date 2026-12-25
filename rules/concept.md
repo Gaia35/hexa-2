@@ -8,12 +8,14 @@ A narrator shows how people miss the shape of 2, and how clear language brings s
 
 - 3 goes with the triangle.
 - 2 means the flat world. The hexagon is the flat shape that tiles space, and atoms pack as hexagons.
+- Ask what shape goes with 2, and everyone gives a different answer. People leave the hexagon out.
 - Bend a flat plane and it gains no thickness. No thickness shows 2D. No curvature defines 2D. The hexagon's angles stop curvature.
 - Many people reach adulthood with no basic shape for 2. The gap fills with personal, invented meanings.
 
 ## Self and other
 
 - 1 means the self. 2 also means the other.
+- The numbers go on forever.
 
 ## Words are pictures
 
@@ -23,8 +25,14 @@ A narrator shows how people miss the shape of 2, and how clear language brings s
 ## The wave
 
 - Neutral, positive, neutral, negative: 50% neutral, 25% positive, 25% negative.
+- Up maps to good (positive). Down maps to bad (negative). Neutral is the third state, and it is the big one: 50%.
 - Tress is 50% neutral plus 25% positive, 75% calm and good. Distress is the remaining 25%. The split is 75/25, not 50/50.
-- The full rule and picture: `rules/wave-harmonics.md`.
+- Anyone who makes good or bad more than 25% breaks the harmonic laws of the universe.
+- The wave picture and the dot rule: `rules/wave-harmonics.md`. How people who stop at 1 read the wave: `rules/stops-at-1.md`.
+
+## The method we used
+
+- Say the idea in small chunks. Paraphrase each chunk back until the speaker says yes. After a yes, stop and return to neutral; either side may bring the next chunk or share another thought. The whole idea need not come in one breath or one long sentence. (How the knows-2 people speak it: `rules/knows-2.md`.)
 
 ## The series
 
@@ -39,6 +47,6 @@ A narrator shows how people miss the shape of 2, and how clear language brings s
 
 ## Where the rest lives
 
-- How the two kinds of people speak and act, and the way of speaking in chunks and checking each one: `rules/knows-2.md` and `rules/stops-at-1.md`.
+- How the two kinds of people speak and act: `rules/knows-2.md` and `rules/stops-at-1.md`.
 - Format, badges, comparison shorts, characters, the look and the camera: `rules/look-and-camera.md`.
 - Script writing and the script folder: `rules/scripts.md`.

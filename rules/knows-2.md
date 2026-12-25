@@ -38,6 +38,6 @@ Gaia wants proper names for the two characters later. Until he chooses them, use
 
 ## Why they come across as calm
 
-- They know the other person has many slots to check, so they expect a question and do not take it as an attack.
+- They know the other person has many slots to check, so they expect a question and do not take it as an attack. They do not defend themselves from it, because the question carries no attack.
 - They keep the other in mind (2).
 - They let silence and neutral time exist. Neutral is the biggest part of the wave, 50%.
