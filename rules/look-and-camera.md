@@ -11,7 +11,7 @@
 - Captions at the bottom, colored by speaker. One bubble at a time.
 - Speech and thought bubbles with pictures: the speaker shows what they mean, the listener pictures a variant and checks with a clear question, the speaker confirms or corrects, and the agreed picture gets a green check.
 - Length: 30 seconds, or 45 seconds if the pace flows better.
-- Both figures stay visible in every shot. A prop or frame never blocks a figure.
+- Both figures stay visible in every shot. A prop or frame never blocks a figure. (This applies when the video has figures; see "Style pictures and characters" below.)
 
 ## Comparison shorts
 
@@ -19,6 +19,12 @@
 - Badges: "STOPS AT ONE / SELF" for clip 1, "KNOWS 2" for clip 2.
 - In a "KNOWS 2" clip, both people know 2. Both give small chunks. Both can ask checking questions, in either direction. Listener replies are clear questions. A yes returns to neutral.
 - People who stop at 1 speak in commands (imperative). They push for actions to match their words. They treat disagreement as an argument or a fight.
+
+## Style pictures and characters (Gaia, 2026-12-25 10:10)
+
+- A picture in `style/` is style inspiration only: colours, light, materials, shape language. It is not the set. The video does not have to take place in the place shown in a reference picture, and does not copy its props, its layout or its set pieces.
+- If a video does not need characters, do not generate the figures again. No figures standing in a scene that only needs balls, shapes or objects. Add characters only when the story or the idea needs them.
+- When a video has figures, they stay visible in every shot, as the Format section says.
 
 ## Camera rule (Gaia, updated 2026-12-23 18:14)
 
