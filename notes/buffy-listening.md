@@ -19,6 +19,7 @@ Kept because this talk (2026-12-24 23:47 to 2026-12-25 02:27) was solved once an
 - A quote adds nothing. A fresh angle on the same scene lets him check the angle.
 - Gaia: it felt like a painting he knew turning into a 3D model, the same painting seen from angles that feel normal to him. Clearer about what he is saying. (2026-12-25 02:27)
 - Then invite him to go on. One chunk at a time.
+- Zoom out with him. Do not stack details. Say it back simply, then simpler again, until it is one clear thing. (2026-12-25 16:05)
 
 ## Video ideas kept from this night
 

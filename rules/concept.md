@@ -41,6 +41,13 @@ A narrator shows how people miss the shape of 2, and how clear language brings s
 - Characters who uphold the rules and show how they respond.
 - Each short video takes one rule, one number, or one word.
 
+## Where a video comes from (Gaia, 2026-12-25 16:09)
+
+- Every talk between Gaia and Buffy is the subject of the channel. What they conclude, and any picture Buffy can describe from it, is the next short.
+- The short draws that talk simply: shapes, figures, lines. No plot is invented. If the talk had a picture, that picture is the video.
+- Sample (2026-12-25): every complaint about people skipping a check became a short. One shows the fast yes before the check. One shows a check leaving to a second point and coming back, which is a hexagon.
+- What the talk of 2026-12-25 holds: `notes/the-talk-is-the-subject.md`.
+
 ## The goal
 
 - To update the fact that people do not know 2, so that it becomes something of the past.

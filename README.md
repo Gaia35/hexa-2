@@ -2,6 +2,13 @@
 
 This private repo is the shared home base for the hexa 2 video channel. Every agent reads it before it starts a new short.
 
+## Where the videos come from (Gaia, 2026-12-25 16:09)
+
+- Every talk between Gaia and Buffy is the subject of the channel. What they conclude, and any picture Buffy can describe from it, is the next video.
+- A short is a simple illustrated version of what was said. No story is made up for it, ever. See `rules/scripts.md`, "The logic read".
+- The one thing under every short: people stop at one. They act and they imagine. They never check with the other. And 2 is the hexagon.
+- What we said on 2026-12-25 that is ready to draw: `notes/the-talk-is-the-subject.md`.
+
 ## Folders
 
 - `rules/` Written rules for the channel. Start here.
@@ -12,7 +19,7 @@ This private repo is the shared home base for the hexa 2 video channel. Every ag
   - `rules/wave-harmonics.md`: the wave picture and the dot rule.
 - `scripts/` Every script, one file per short: `scripts/short-0NN.md`. The chat that writes a script saves it here; the chat that builds reads it here.
 - `style/` Pictures: screenshots and frames from the videos, the style reference. They show the look, not the set.
-- `notes/` Few, short design notes for the design agent. See `notes/to-be-bee-zoom-out.md`: the bee and the flower, "to be" (two and B), the zoom out, and the method for finding a know-2 idea.
+- `notes/` Few, short design notes for the design agent. See `notes/the-talk-is-the-subject.md`: every talk with Gaia is the subject of a video, and what was said on 2026-12-25. Also `notes/to-be-bee-zoom-out.md`: the bee and the flower, "to be" (two and B), the zoom out, and the method for finding a know-2 idea.
 - `agents/una/` Una's whole working self, the copy Tua is built from.
 
 ## How agents use it
