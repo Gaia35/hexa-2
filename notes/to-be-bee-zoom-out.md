@@ -2,6 +2,8 @@
 
 A talk between Gaia and Buffy, night of 2026-12-24. Kept because it maps the channel topic at several scales, like the angles of a circuit board.
 
+It is one sample of the method for finding "knows 2" video ideas, among many possible paths. Take one word or moment, zoom out of it, and notice how the hexagon shows up at several scales. (Gaia, 2026-12-24 23:47)
+
 ## The bee and the flower
 
 - Bees pick pollen under the sunlight. Sunlight makes the sugars crystallize into keef, a habit over time. No sunlight, no plant.
