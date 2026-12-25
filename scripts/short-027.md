@@ -1,111 +1,133 @@
-# Short 27 — The Third Number
+# Short 27: The Third Number
 
-**Short number**: 27 (library card: "Short 27: The Third Number (45 s)").
-**Length**: 45 seconds, 9:16, 1080x1920, 24 fps.
-**Format**: One clip. No comparison, no fade. Narrator only. The two figures stay calm and do not speak.
+**Short number**: 27 (library card: "Short 27: The Third Number").
+**Length**: 48 seconds, 9:16, 1080x1920, 24 fps.
+**Format**: One clip. No comparison, no fade. Narrator only. The two figures do not speak and have no bubbles.
 **Badges**: "KNOWS 2" for the whole video.
-**Figures**: unnamed. Figure A (teal) and Figure B (blue). Both take "her" in text.
-**Title**: "The Third Number" (alternate: "Two Things Plus Self").
-**Status**: Approved story, all-Narrator revision, for build.
+**Figures**: unnamed. Figure A (teal) and Figure B (blue). Both take "she" in text.
+**Title**: "The Third Number" (alternate: "At Two It Breaks").
+**Status**: Remake of Short 27, written on Gaia's notes of 2026-12-25. For build.
 
-This script is Gaia's idea and beats, in his order and his plain tone. Nothing is added.
+This remake follows Gaia's note: the first cut was information for its own sake. It did not show a context or the felt difficulty. This cut keeps the channel's fact and puts it inside one small morning, with two people and the same four steps.
 
 ## Picture line
 
-One pale room with a wide open window wall (no glass) onto a yard at the right. A plain pale table sits by the wall. Figure A (teal) sits at the left of the table; Figure B (blue) sits at the right, clutching a stack of three pale task cards to her chest. The top card shows a small house with a street line (the address task); the next card shows a small car; the third carries a plain small mark. By A's hand on the table lies a pale address card with the same house mark and one street line. Outside, in the same continuous view, a simple morning: a short row of flat pale step stones starts at the open wall and leads across the yard to a low rise; one pale car waits beside the stones, its door beside the third stone; far beyond the rise stands a pale mountain with the top of a temple barely uncovered. At the start the table is clear except for the pale address card by A's hand; the bowl of balls sits beside A. At line 3 A takes seven same-size cream-gold balls from the bowl and sets them on the table, one at the centre and six around it, and the six close into a hexagon. At line 4 a plain teal line shows through the six outer centres of the ring, closing into the hexagon, and a plain teal "2" stands beside it; both stay through line 6, then fade, leaving the seven balls on the table. Through the first half both figures stay at the table. At line 10 B carries her stack out to the car door; at line 13 A joins her at the stones, and the two walk on together up the rise, one stone at a time, while B's task cards close one by one. A prop never blocks a figure, and nothing stands between a figure and the camera. Zoom 1 and Zoom 2 keep both figures at the sides of the frame; Zoom 3 goes to the mountain, with the two figures small at the foot of the frame.
+One pale room with a back wall, an open front and a door in the right wall that opens to the yard. A pale table sits by the open wall, a bowl on its left end. Figure A (teal) stands at the left of the table with her arms full: a pale bag, a cup and keys held to her chest, and a long pale open list in her left hand. The list is a ribbon of four open rings. Figure B (blue) stands at the right of the table with a pale address card in her right hand (a small house mark and a street line, the address of where she is going) and a short pale list card of four open rings in her left hand. Outside the door lies a yard with a low pale open car to the right, facing right, and a far blue-gray mountain. A pale sun and a pale moon sit in the sky at the upper right. At the end, the left half of the table holds seven same-size cream-gold balls (one centre ball, then six around it in a hexagon, with a plain teal line through the six outer centres and a plain teal "2"); the right half holds three pale task cards and a plain teal "3". Both figures stay in frame in every shot: at the sides in the zooms on the table, and on the yard side in Zoom 2. Nothing stands between a figure and the camera, and no prop covers a figure.
 
 ## Beats
 
-The short is one clip, 0 to 45 seconds. "Line n" means line n in the line list below. The Narrator speaks every line. No speech bubbles appear in this short. Captions at the bottom carry the words in narrator ink. No green check and no red X appears in this short: no one gives a yes.
+The short is one clip, 0 to 48 seconds. "Line n" means line n in the line list. The Narrator speaks every line. No speech bubbles appear. Captions at the bottom carry the words in narrator ink. No green check and no red X appear: no one gives a yes. "Done" is shown by a ring on a list closing, never by a check.
 
-### Opening (wide, before Line 1)
+### The morning, and the two lists (wide; Zoom 1)
 
-The pale room with the table by the open wall. Figure A sits at the left of the table, calm, hands resting on the table. Figure B sits at the right, clutching the stack of task cards to her chest. The table is clear except for the pale address card, which lies on it by A's hand; the bowl of balls sits beside A. Through the open wall: the step stones, the car beside the stones, the low rise, and the far mountain with the temple top. Both are still. Brand "hexa 2" at the top, badge "KNOWS 2" in the top pill.
+- **Opening (wide, before Line 1):** the pale morning room. Figure A at the left of the table, arms full, her long open list hanging from her left hand, its four rings open. Figure B at the right of the table, the address card in her right hand, her short list in her left hand, its four rings open. Both are calm. Brand "hexa 2" at the top, badge "KNOWS 2" in the top pill.
+- **Line 1 (Narrator):** "One small morning. Two people. The same four steps." **Wide, then ZOOM 1 in at 1.20–1.90 s** (holds on the table and the two lists, both figures at the sides of the frame). **ZOOM 1 out 3.00–3.70 s, during the start of line 2. Wide.**
+- **Line 2 (Narrator):** "Out the door. Door locked. In the car. Car started." **Wide.** Both stay still. As the line names each of the four steps, that spot gives one short soft pale glow: the door edge, the door handle (the lock), the car side (the door), and the car's front (the key). These glows are only light on the places; they are not rings and they are not on the lists.
 
-- **Line 1 (Narrator):** "Two things at once makes three: this one, that one, and me. You always have to add yourself." **Wide, then ZOOM 1 in about 1.20–1.90 s** (Zoom 1 holds from 1.90 to 4.30 s, then moves out; the camera moves in on the table and B's cards, both figures stay in the frame at its sides). On "this one" B taps the top task card (the house and street line); on "that one" she taps the next card (the car); on "and me" she presses her free hand to her chest. **ZOOM 1 out about 4.30–5.00 s, ending before line 2 starts. Wide.**
-- **Line 2 (Narrator):** "Do not do two things at once." **Wide.** Both stay still and calm at the table; the clear table top sits between them, and B's stack rests in her arm.
-- **Line 3 (Narrator):** "Six sides. Seven particles. That is what two is, when atoms stack." **Wide.** A takes the seven same-size balls from the bowl beside her and sets them on the table: one at the centre, then six around it one by one until they touch and close into a hexagon. The ball ring stays on the table.
-- **Line 4 (Narrator):** "The hexagon is the shape of two." **Wide.** A plain teal line shows through the six outer centres of the ring, closing into the hexagon, and a plain teal "2" stands beside it. Both figures stay calm.
-- **Line 5 (Narrator):** "Three is even more complex. Two things plus self is the logic of three." **Wide.** Both stay still at the table; the seven-ball hexagon and the teal "2" stay. On "two things plus self" B's free hand rests on the stack in her arms.
-- **Line 6 (Narrator):** "People do not know two to begin with." **Wide.** Both stay calm; A's open hand rests on the table beside the seven-ball hexagon. The teal hexagon line and the "2" fade out by the end of the line, leaving the seven balls on the table.
-- **Line 7 (Narrator):** "The logic of three splits a day into fractions." **Wide.** Nothing on screen changes: B's three task cards stay in her arms, the seven-ball ring stays on the table.
-- **Line 8 (Narrator):** "Effort on fractions of many things is not better." **Wide.** Nothing moves: both stay still at the table.
-- **Line 9 (Narrator):** "A day of finished things big or small beats a day of pieces of many things." **Wide.** The seven-ball ring stays closed on the table; both figures stay calm.
-- **Line 10 (Narrator):** "Do not carry three into a simple morning." **Wide, then ZOOM 2 in about 29.35–30.05 s** (Zoom 2 holds from 30.05 to 33.55 s, then moves out; after the half point, the camera moves in on B at the car door and her leaning stack, with A at the table at the left side of the frame). On "Do not carry three" (at 28.57 s) B rises with her stack and walks out through the open wall; by 29.35 s, when Zoom 2 moves in, she is at the car door beside the third stone. Her stack leans, and the top task card slides off and lands on the stone beside her. A stays at the table, calm.
-- **Line 11 (Narrator):** "She asks for the address." **Zoom 2 holds.** B stands at the car door, one hand on the handle, and calls back over her shoulder toward the table. The leaning stack and the slid card stay as they are.
-- **Line 12 (Narrator):** "She gets the address on the way to the car." **Zoom 2 holds.** A lifts the pale address card from the table and holds it up. The card glides across the yard to B at the car door and is in B's free hand by the end of the line, while her other hand stays on the door handle and her eyes stay on the door. B is at the car door, not yet in the car; the address reaches her there, before she gets in. She gets the address on the way to the car. **ZOOM 2 out about 33.55–34.25 s, ending before line 13 starts. Wide.**
-- **Line 13 (Narrator):** "Self and other. One thing at a time." **Wide.** A rises from the table and walks out through the open wall along the stones. At the third stone B turns from the car door, gathers the slid task card, and steps in beside her. The two walk on together from there to the low rise, one stone at a time: each stone is met and left before the next one starts. From the third stone to the rise lie three more stones, and B has three cards left; the cards close one by one as they walk, one card on each stone, until the stack lies flat and shut at the rise.
-- **Line 14 (Narrator):** "Every finished step is a scratch on a temple buried in a mountain." **Wide, then ZOOM 3 in about 36.55–37.25 s** (Zoom 3 moves in after line 13 ends and as line 14 starts; it goes in and holds to the end. In the last third, on a later beat, the camera moves in on the mountain in the sky beyond the rise, with the top of the temple barely uncovered and the two figures small on the stones at the foot of the frame). A small pale scratch appears on the mountain's face with each card that closed; the finished steps are scratches on the temple buried in the mountain.
-- **Line 15 (Narrator):** "Their logic holds at one. At two it breaks." **Zoom 3 holds, and the short closes on the mountain.** Nothing on screen changes on line 15: the line does the work. Line 15 picks up lines 1 and 5: "their logic" is the rule of two things plus self (the address, the car, and me). At one thing the rule still adds up; at two it breaks, because two things plus self is three, and two already carries the hexagon. The mountain holds still with the temple top barely uncovered. Calm end hold on this steady frame (about 42.18 to 45.00 s): the mountain and the temple top, no caption.
+### The one who does all four at once (wide)
 
-Three zoom ins: Zoom 1 shortly after the start, Zoom 2 after the half point, Zoom 3 in the last third. Zoom 3 stays on the mountain to the end so the short closes on the temple image, as Gaia's ending asks; every other shot is a steady wide shot. If the real voice and cuts land well under 45 seconds (for example at 30 s), use the camera rule for that length: keep Zoom 1 and Zoom 2 and drop Zoom 3; the mountain and the temple top still show in the wide end hold.
+- **Line 3 (Narrator):** "One of them does all four at once. She starts the next before the first is done." **Wide.** A walks fast from the table to the door, arms full, already leaning toward the car while she passes the door. The door swings open as she passes; she does not stop, turn the lock or close it. She goes on to the car while the door still swings behind her, and stops at the car's side, her free elbow already lifting toward the car's key. The door stays open behind her. Her long list trails behind her and pulls straight back toward the house. The picture shows the overlap: the next step starts before the last one is finished.
+- **Line 4 (Narrator):** "Starting feels like progress. Each step still works." **Wide.** A stands at the car, arms full. The four soft glows run again, quickly, one after another: door, lock, car, key. Each small step works, but the four rings on A's long list stay open, and the list pulls at her arm.
+- **Line 5 (Narrator):** "But the open list keeps pulling. The success never lands." **Wide.** The long list pulls tight and straight back toward the open house door. A leans back against it. The first ring on her list starts to close, then falls open again. The other three stay open.
+- **Line 6 (Narrator):** "The done comes later. Hours. Days. Weeks." **Wide.** A stays at the car. In the sky the sun sets and the moon rises, the sun rises and sets again, the moon rises again, and the light dims a little for each night. On the last night, on "Weeks", the first ring on A's long list closes. Three rings stay open.
+
+### The one who has the address (wide; Zoom 2)
+
+- **Line 7 (Narrator):** "The other one has the address of where she is going. She can go now." **Wide.** B lifts the address card in her right hand so the house mark and street line show, then walks calmly to the door. Her four open rings go with her in her left hand.
+- **Line 8 (Narrator):** "She does one thing at a time. Out the door: done." **Wide.** At the door B tucks the address card together with her list card in her left hand, so her right hand is free. She steps out through the door that A left open, and stops just outside it, beside the handle. On "done", the first ring on B's list closes and glows softly. The door is still open; she is not done with it yet.
+- **Line 9 (Narrator):** "Door locked: done. In the car: done. Car started: done." **Wide, then ZOOM 2 in at 24.30–24.95 s, after the half point** (holds on B at the door and the car, A at the car at the left side of the frame, and moves out during line 10). With her free right hand B pulls the open door shut and turns the lock: the second ring closes. She walks to the car and steps in: the third ring closes. She puts her hand to the wheel and turns the key: the front lights glow and the fourth ring closes. A stays at the car side with her list pulled back toward the house, one ring closed and three open. **ZOOM 2 out 27.20–27.85 s. Wide.**
+- **Line 10 (Narrator):** "She lives every small success." **Wide.** B sits in the car, calm, her four closed rings glowing one after another in a slow gentle wave. A stands beside the car, her long list still pulled toward the house.
+
+### Why it matters (wide)
+
+- **Line 11 (Narrator):** "Two ways through one morning. Two ways to feel. Two ways to think. Two ways to live." **Wide.** A walks back from the car to the left of the table and B steps out of the car and walks back to the right of the table. By the end of the line both stand at the table again, as at the start: A with her long list (one ring closed, three open), B with her short list (four rings closed) and the address card.
+- **Line 12 (Narrator):** "That is why it matters." **Wide.** Both stand still, calm, at the two sides of the table.
+
+### The fact under it (wide; Zoom 3, holds to the end)
+
+- **Line 13 (Narrator):** "One is the self. Two is the other. The shape of two is the hexagon." **Wide, then ZOOM 3 in at 33.75–34.45 s** (the last third; the camera moves in on the table and holds to the end, with both figures at the sides of the frame). On the left of the table, on "One is the self", one cream-gold ball sits alone with a plain teal "1" beside it. On "Two is the other. The shape of two is the hexagon", six same-size balls arrive around it and close into a hexagon without a gap, a plain teal line closes through the six outer centres, the "1" fades and a plain teal "2" stands in its place.
+- **Line 14 (Narrator):** "A person who stops at one has no place for the other." **Zoom 3 holds.** On the right of the table, one plain pale task card lies flat, alone, with one small open ring.
+- **Line 15 (Narrator):** "So she splits the work: a second task, and a third, herself, on top of the first." **Zoom 3 holds.** "She" is the person who stops at one from line 14. On "a second task" a second pale task card slides out beside the first card. On "and a third, herself, on top of the first" a third pale card rises and stands on the first card; it carries a small pale disc (herself). A plain teal "3" appears beside the three cards.
+- **Line 16 (Narrator):** "That logic holds at one. At two it breaks." **Zoom 3 holds to the end.** Nothing on screen changes on line 16: the line does the work. "That logic" is the split just shown in line 15: two tasks plus herself as a third. The hexagon with its "2" stays on the left of the table, and the three cards with their "3" stay on the right. Calm end hold on this steady frame (45.82 to 48.00 s): the table, both figures at the sides, no caption.
+
+Three zoom ins: Zoom 1 shortly after the start, Zoom 2 after the half point, Zoom 3 in the last third. Zoom 3 holds to the end, so the short closes on the fact picture. Every other shot is a steady wide shot. If the real voice runs shorter, the cuts stay calm and the end hold grows on the fact picture; the zoom times move to match the real lines.
 
 ## Line list
 
 | # | Who | Badge | Line |
 | :--- | :--- | :--- | :--- |
-| 1 | Narrator | KNOWS 2 | Two things at once makes three: this one, that one, and me. You always have to add yourself. |
-| 2 | Narrator | KNOWS 2 | Do not do two things at once. |
-| 3 | Narrator | KNOWS 2 | Six sides. Seven particles. That is what two is, when atoms stack. |
-| 4 | Narrator | KNOWS 2 | The hexagon is the shape of two. |
-| 5 | Narrator | KNOWS 2 | Three is even more complex. Two things plus self is the logic of three. |
-| 6 | Narrator | KNOWS 2 | People do not know two to begin with. |
-| 7 | Narrator | KNOWS 2 | The logic of three splits a day into fractions. |
-| 8 | Narrator | KNOWS 2 | Effort on fractions of many things is not better. |
-| 9 | Narrator | KNOWS 2 | A day of finished things big or small beats a day of pieces of many things. |
-| 10 | Narrator | KNOWS 2 | Do not carry three into a simple morning. |
-| 11 | Narrator | KNOWS 2 | She asks for the address. |
-| 12 | Narrator | KNOWS 2 | She gets the address on the way to the car. |
-| 13 | Narrator | KNOWS 2 | Self and other. One thing at a time. |
-| 14 | Narrator | KNOWS 2 | Every finished step is a scratch on a temple buried in a mountain. |
-| 15 | Narrator | KNOWS 2 | Their logic holds at one. At two it breaks. |
+| 1 | Narrator | KNOWS 2 | One small morning. Two people. The same four steps. |
+| 2 | Narrator | KNOWS 2 | Out the door. Door locked. In the car. Car started. |
+| 3 | Narrator | KNOWS 2 | One of them does all four at once. She starts the next before the first is done. |
+| 4 | Narrator | KNOWS 2 | Starting feels like progress. Each step still works. |
+| 5 | Narrator | KNOWS 2 | But the open list keeps pulling. The success never lands. |
+| 6 | Narrator | KNOWS 2 | The done comes later. Hours. Days. Weeks. |
+| 7 | Narrator | KNOWS 2 | The other one has the address of where she is going. She can go now. |
+| 8 | Narrator | KNOWS 2 | She does one thing at a time. Out the door: done. |
+| 9 | Narrator | KNOWS 2 | Door locked: done. In the car: done. Car started: done. |
+| 10 | Narrator | KNOWS 2 | She lives every small success. |
+| 11 | Narrator | KNOWS 2 | Two ways through one morning. Two ways to feel. Two ways to think. Two ways to live. |
+| 12 | Narrator | KNOWS 2 | That is why it matters. |
+| 13 | Narrator | KNOWS 2 | One is the self. Two is the other. The shape of two is the hexagon. |
+| 14 | Narrator | KNOWS 2 | A person who stops at one has no place for the other. |
+| 15 | Narrator | KNOWS 2 | So she splits the work: a second task, and a third, herself, on top of the first. |
+| 16 | Narrator | KNOWS 2 | That logic holds at one. At two it breaks. |
 
-The video's first spoken line is line 1, exactly: "Two things at once makes three: this one, that one, and me. You always have to add yourself." Plain, no quotation marks. Lines do not change after Gaia's approval.
+The first spoken line is line 1, exactly: "One small morning. Two people. The same four steps." Plain, no quotation marks. All 16 lines are the Narrator's. Lines do not change after approval.
 
-## Planned timing (set from the real voice at build)
+## Timing (set from the real voice at build)
 
-| Line | Planned (s) | Shot |
+Real voice: Andrew at +8%, 16 lines, gaps 0.24–0.30 s. Total speech 0.25 to 45.82 s; calm end hold 45.82 to 48.00 s (2.18 s on the fact picture, no caption).
+
+| Line | Real (s) | Shot |
 | :--- | :--- | :--- |
-| — | 0.00–0.25 | wide: opening, both figures still at the table |
-| 1 | 0.25–4.72 | **Zoom 1 in** 1.20–1.90; B taps the address card, the car card, then her chest; **Zoom 1 out** 4.30–5.00 |
-| 2 | 4.88–6.33 | wide: "Do not do two things at once."; both still at the table |
-| 3 | 6.49–10.55 | wide: A sets seven balls from the bowl (arrivals 6.59–8.29); six close into a hexagon (chime 8.69) |
-| 4 | 10.71–12.36 | wide: teal hexagon line closes through the six outer centres (pop 10.69); plain teal "2" beside the ring |
-| 5 | 12.52–16.42 | wide: "Three is even more complex. Two things plus self is the logic of three."; B's hand rests on the stack |
-| 6 | 16.58–18.20 | wide: "People do not know two to begin with."; the teal hexagon line and "2" fade out (17.68–18.18) |
-| 7 | 18.36–20.96 | wide: "The logic of three splits a day into fractions." |
-| 8 | 21.12–23.90 | wide: "Effort on fractions of many things is not better." |
-| 9 | 24.06–28.41 | wide: "A day of finished things big or small beats a day of pieces of many things." |
-| 10 | 28.57–30.60 | wide, then **Zoom 2 in** 29.35–30.05; B walks to the car door (28.57–29.52), stack leans and the top card slides to the third stone (29.59–30.24) |
-| 11 | 30.76–32.25 | Zoom 2: "She asks for the address."; B at the car door |
-| 12 | 32.41–34.51 | Zoom 2: A lifts the address card (32.66); the card glides to B's free hand at the car door (32.66–34.33); **Zoom 2 out** 33.55–34.25 |
-| 13 | 34.67–36.48 | wide: A walks out along the stones (34.67–35.29); at the third stone B turns from the car door and gathers the slid card (34.97–35.25); both walk on to the rise (35.29–36.42), one stone at a time; the three cards close one by one (35.55–36.36) and the stack rests flat at the rise (36.46) |
-| 14 | 36.64–39.79 | wide, then **Zoom 3 in** 36.55–37.25; the mountain and the temple top; a scratch for each closed card (37.24, 38.14, 39.04) |
-| 15 | 39.95–42.18 | Zoom 3 holds to the end: "Their logic holds at one. At two it breaks."; calm end hold on the mountain 42.18–45.00 |
+| — | 0.00–0.25 | wide: opening, both figures at the table, two open lists |
+| 1 | 0.25–2.68 | **Zoom 1 in** 1.20–1.90; hold on table and two lists |
+| 2 | 2.92–5.28 | **Zoom 1 out** 3.00–3.70; wide; four soft glows at 2.98, 3.67, 4.23, 4.83 (door edge, handle, car side, car front) |
+| 3 | 5.52–9.27 | wide: A walks fast to the door (door opens 7.0–7.7), out, to the car (arrives 8.9); door stays open; next step starts early |
+| 4 | 9.51–12.15 | wide: four glows run again fast (10.43, 10.86, 11.29, 11.72); A's four rings stay open |
+| 5 | 12.39–14.94 | wide: list pulls tight; first ring starts to close at 13.1, falls open again by 13.8 |
+| 6 | 15.18–17.64 | wide: sun and moon turn over the line, light dims; first ring on A's list closes at 17.33, on "Weeks" |
+| 7 | 17.90–20.79 | wide: B lifts the address card at 18.0, walks to the door from 18.6 |
+| 8 | 21.03–23.16 | wide: B tucks the address card with her list (21.9), steps out and stops beside the handle; ring 1 closes at 22.94 on "done" |
+| 9 | 23.40–26.06 | wide, then **Zoom 2 in** 24.30–24.95; B closes the door 22.85–23.35, locks: ring 2 closes 23.99; walks to the car, steps in: ring 3 closes 24.94; hand to wheel, key: lights glow and ring 4 closes 25.84 |
+| 10 | 26.32–27.86 | Zoom 2 holds, then **out** 27.20–27.85; wide; B in the car, four rings glow in a slow wave; A beside the car |
+| 11 | 28.14–31.81 | wide: both walk back to the table (A 28.14–30.20, B out of the car 29.05, to the table 30.10–31.35); both at the two sides |
+| 12 | 32.07–33.05 | wide: both stand still at the table |
+| 13 | 33.33–36.28 | wide, then **Zoom 3 in** 33.75–34.45, holds to 48.00; ball alone with "1" at 33.45; six outer balls arrive 34.35–35.92; hexagon line and "2" at 36.10; "1" fades at 34.30 |
+| 14 | 36.54–38.95 | Zoom 3 holds: one task card alone on the right of the table (from 36.80) with one open ring |
+| 15 | 39.21–43.54 | Zoom 3 holds: second card slides out beside it at 40.22; third card (herself) rises and stands on the first at 41.82; teal "3" at 42.07 |
+| 16 | 43.84–45.82 | Zoom 3 holds: "That logic holds at one. At two it breaks." End hold 45.82–48.00 on the fact picture |
+
+Zoom ins: Zoom 1 1.20–1.90 s (out 3.00–3.70); Zoom 2 24.30–24.95 s (out 27.20–27.85), after the half point; Zoom 3 33.75–34.45 s, last third, holds to the end.
 
 ## Notes
 
-- **Voices**: Narrator only. Calm male voice, unhurried, holds the 50/25/25 wave (Andrew, −6%). Every line from `edge-tts`. Figure A and Figure B do not speak. At build the speed can go up a little if the real voice runs long; the lines stay word for word.
-- **Where the lines come from**: every line is the Narrator's, following Gaia's note that the narrator talks the whole time. Content, order and wording from the approved draft are kept. Only what the narrator must say differently changed: line 11 is "She asks for the address." (was Figure B's "What's the address?"). B's opening (line 1) and A's lines (3, 4, 13) are now Narrator lines in his voice, words kept. Nothing is added.
-- **One clip, all calm, badge "KNOWS 2"**: one clip, and the whole clip carries "KNOWS 2"; it is not a comparison. The two figures move through the beats and do not speak: B with the cards, out to the car, the stack leaning and the card sliding; A setting the balls and lifting the address card; both walking the stones; the cards closing; the mountain. No commands from the figures, no sharp pushes, no red X, no green check (no one gives a yes). The only "Do not" lines are the Narrator's: "Do not do two things at once." and "Do not carry three into a simple morning."
-- **"People do not know two to begin with" (line 6)**: this is not a result of doing two things at once. By default, people do not know two. None of the lines says that doing two things at once causes it.
-- **Fractions and finished things (lines 7–9)**: the logic of three splits a day into fractions; effort on fractions of many things is not better; a day of finished things big or small beats a day of pieces of many things. The scene carries the other way: B's three task cards stay open in her arms, then the cards close one by one on the stones and the finished steps leave scratches on the temple.
-- **What "three" and "their logic" mean (lines 10 and 15)**: "three" is the count from line 1: the address, the car, and herself. "Their logic" is the rule of two things plus self. At one thing the rule still adds up; at two it breaks, because two things plus self is three, and two already carries the hexagon.
-- **What "on the way to the car" means (line 12)**: B is at the car door, not yet in the car. The address reaches her there before she gets in.
-- **What stays true**: one place from start to end: the pale room, the table by the open wall, the yard, the stones, the car, the low rise and the far mountain in one continuous view. Both figures are in frame in every wide shot; Zoom 1 and Zoom 2 keep both figures at the sides; Zoom 3 is on the mountain with the two figures small at the foot. A held object rests in a hand or on the table; no prop or frame blocks a figure. The seven balls stay on the table after line 3; the teal hexagon line and the "2" stay through line 6, then fade; the stones stay still; the car does not move; the temple top stays barely uncovered.
-- **The task cards**: three cards. The top card has a small house and street line (the address task); the next card has a small car; the third carries a plain small mark. B clutches them to her chest from the start. At line 10 the stack leans and the top card slides to the stone. At line 13 B gathers the slid card, and the three cards close one by one as they walk the three stones from the third stone to the rise, one card on each stone, until the stack lies flat and shut at the rise.
-- **The address card**: a pale card with a small house mark and one street line, on the table by A's hand from the start. At line 12 A lifts it and holds it up; the card glides across the yard into B's free hand at the car door. This shows who gives the address (A, at the table) and that B gets it while she is already at the car door, before she gets in.
-- **The seven balls**: one at the centre and six around it, all the same size; the six close the ring with no gap and no overlap; the hexagon shows through the six outer centres. This is the same picture as Short 25. No atom zoom. Line 4 adds a plain teal hexagon line through the six outer centres and a plain teal "2" beside the ring; both fade out by the end of line 6.
-- **Bubbles**: none in this short. The Narrator speaks every line; captions at the bottom carry the words in narrator ink. The pictures sit in the scene: the three task cards, the seven-ball hexagon, the sliding card, the address card, the closing cards and the scratches on the mountain.
-- **Look**: pale room in soft daylight, pale blue and cool white, pale wood table with a wide open wall, a simple morning outside, pale blue sky, soft green yard, pale step stones, a distant blue-gray mountain with a pale temple top barely uncovered. Brand "hexa 2" at the top; captions at the bottom in narrator ink; badge "KNOWS 2" in the top pill. No beige.
-- **Sound**: calm minimal pad. No bubble pops (no bubbles). A soft step on each stone. Quiet card ticks as the cards close one by one. A tiny tick for the card slide; one soft pop for the teal hexagon line and the "2" (line 4). A soft chime on the closed hexagon (line 3) and a soft low chord when Zoom 3 reaches the mountain. No green-check chime, because there is no green check. 24 gentle events, all low. Master about −14 LUFS, true peak under −1 dBFS.
-- **Checks before render** (at build): clipping check (no unwanted clipping; a failed check stops the render), z-fighting check (balls, cards, table, bowl, teal line, "2" and window decals clear of each other; polygonOffset on flat decals), layout check (no text overlap, nothing out of frame, captions readable), audio check (about −14 LUFS, true peak under −1 dBFS, no clipping), stills from the final MP4. Library rule: one card, "Short 27: The Third Number (45 s)", no "v2" label; nothing uploaded anywhere.
-- **Not checked by ear**: voices are measured by level and stems only; Gaia checks the voice. Word-level timing inside a line (the card slide, the card closures, the scratches on the mountain) is set from line times at build.
+- **Voices**: Narrator only. Calm male voice, unhurried, holds the 50/25/25 wave (Andrew). All lines from `edge-tts`. Figure A and Figure B do not speak and have no bubbles. The speed can go up a little if the real voice runs long; the lines stay word for word.
+- **What the remake shows**: Gaia's core, in one small morning. (1) A person who does two or more things at once to be faster, chasing the feeling of being done, starts the next thing before the first is finished. Starting feels like progress. The small steps still work, but the success never lands, because the open list keeps pulling at her. The feeling of done comes only when one item finally closes, hours or days or weeks later. (2) A person who has the address of where she is going can go now. She does each thing and succeeds at it: out the door, door locked, in the car, car started. She lives each small success. (3) Two ways through one morning give two ways to feel, then two ways to think, then two ways to live every day. That is why it matters. (4) The fact under it: 1 is the self; 2 is the other, and the shape of 2 is the hexagon. A person who stops at 1 has no place for the other. So she splits the work into a second task and a third (herself on top of the first), so nothing closes. "That logic holds at one. At two it breaks." (5) The whole story stays in the small morning, with the open list pulling at A and B closing each step.
+- **The two lists**: each figure carries a list of the same four rings: out the door, door locked, in the car, car started. Figure A's list is a long open ribbon that pulls back toward the house; its rings stay open, and only the first ring closes, late (on "Weeks"). Figure B's list is a short card; its rings close one by one as she does the four steps. The four soft glows in lines 2 and 4 are only light on the four places (door edge, handle, car side, car front); they are not rings. No green check and no red X: a ring closing is a done step.
+- **The address card (line 7)**: a pale card with a small house mark and one street line, in B's right hand from the start; the street line is the address of where she is going. She lifts it on "The other one has the address of where she is going." It shows why she can go now: she already has the address. At line 8 she tucks it with her list card in her left hand, so her right hand is free for the door, the lock, the wheel and the key.
+- **What "that logic" means (line 16)**: the split shown in line 15: two tasks plus herself as a third. At one thing it still adds up. At two it breaks, because two things plus herself is three, and two already has its own shape (the hexagon). Line 16 picks up lines 13–15.
+- **The four steps and the door**: line 2 names the four steps. A does them all at once and leaves the door open behind her (the lock never closes for her). B does them one at a time: out, then she closes and locks the door, then in the car, then starts the car.
+- **What stays true**: one place from start to end: the pale room, the table by the open wall, the door in the right wall, the yard, the open car, the far mountain, and the sun and moon in the sky. Both figures are in frame in every shot. A held object rests in a hand or on the table; no prop or frame covers a figure. The seven balls, the hexagon line, the "1", "2" and "3", and the three cards stay on the table to the end after they appear.
+- **Look**: pale room in soft daylight, pale blue and cool white, pale wood table, open car, pale blue sky, soft green yard, distant blue-gray mountain. Brand "hexa 2" at the top; captions at the bottom in narrator ink; badge "KNOWS 2" in the top pill. No beige.
+- **Sound**: calm minimal pad. Soft ticks for the two lists' rings and the card moves; one soft chime when the first ring closes late on "Weeks"; soft steps on the yard; a soft low chord on Zoom 3. No green-check chime. About 18 gentle events, all low. Master about −14 LUFS, true peak under −1 dBFS.
+- **Checks before render** (at build): clipping check (no unwanted clipping; a failed check stops the render), z-fighting check (table, balls, cards, bowl, lists, car, door and flat decals clear of each other; polygonOffset on flat decals), layout check (no text overlap, nothing out of frame, captions readable), audio check (about −14 LUFS, true peak under −1 dBFS, no clipping), stills from the final MP4. Library rule: one card, "Short 27: The Third Number", no "v2" label; the old cut moves to "Previously made". Nothing uploaded anywhere.
+- **Not checked by ear**: voices are measured by level and stems only; Gaia checks the voice. Word-level timing inside a line (ring closures, card moves, glows) is set from the real word segments in the voice timeline at build.
 
 ## Fresh read (Unslop, context-free reader, 2026-12-25)
 
-One read of this all-Narrator revision: a reader with no channel background read only this file and scored it 8 / 10. Fixed after that read:
-1. **The table wording**: the table is clear except for the pale address card by A's hand (and the bowl beside A); line 2 says the clear table top, not the empty table top.
-2. **Line 13 timing**: the planned line is 3.55 s so the walk, the steps and the card closures have room; the timing table matches the beats.
+First read, on the first draft: 7 / 10. Every flag was fixed:
+1. **"Their logic" had no antecedent (line 16)**: changed to "That logic holds at one. At two it breaks.", and line 16 now names its source (the split in line 15) in the beats and notes.
+2. **Line 15 "she" and "on top" were unclear**: line 15 now says "So she splits the work: a second task, and a third, herself, on top of the first." Line 14 names "a person who stops at one" just before, and the beats say "she" is that person and "on top of the first" is on the first task.
+3. **Line 11 "Two lives" and "two ways to think" were compressed**: changed to "Two ways to feel. Two ways to think. Two ways to live." The beats tie these to the two people's morning.
+4. **Zoom 2 was in line 9 in the beats but in line 8 in the timing table**: the timing table is rebuilt from the real voice, so every zoom sits in its own line: Zoom 2 at 24.30–24.95 s inside line 9.
+5. **Zoom 3 and the end hold did not match the table**: Zoom 3 is now at 33.75–34.45 s inside line 13; line 16 ends at 45.82 and the end hold runs to 48.00.
+6. **Two kinds of ring on screen**: the blinking ring marks are removed. The four places only give a short soft pale glow (light, not rings). Only the two lists carry rings.
+7. **Line 3 claimed "all four at once" but the beat looked one-after-another**: the beat now shows A already leaning to the car while she passes the door, not turning the lock or closing the door, and lifting her elbow to the car key while the door still swings open. The door stays open behind her.
+8. **B's hands were over-full**: the beats and notes now say B tucks the address card with her list in her left hand at line 8, so her right hand is free for the door, the lock, the wheel and the key. The picture line says the address card is the address of where she is going.
+9. **"She can go now" had no clear address**: line 7 now says "the address of where she is going", and the picture line and notes say the street line is that address.
+10. **"She never lives the success" was odd on first hearing**: line 5 now says "The success never lands.", and line 10 keeps "She lives every small success."
+11. **"One is self. Two is the other." could be heard as people**: line 13 now says "One is the self. Two is the other. The shape of two is the hexagon.", with on-screen "1" and "2" at the same moment.
 
-The line list, beats, notes and timing table agree: 15 lines, all Narrator, no bubbles, 3 zoom ins, real voice time 45.00 s (lines run 0.25 to 42.18 s, end hold 42.18 to 45.00 s).
+The lines, beats, timing table and notes now agree: 16 lines, all Narrator, no bubbles, 3 zoom ins, 48.0 s (lines run 0.25 to 45.82 s, end hold 2.18 s).
