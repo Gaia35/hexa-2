@@ -23,9 +23,20 @@
 4. Line list: every line, who says it, and the badge.
 5. Notes: voices, sound, checks.
 
+## The logic read (knows 2) before the build (Gaia, 2026-12-25 16:00)
+
+- A script is not finished when the words are smooth. Then read it over slow with `rules/knows-2.md` and `rules/stops-at-1.md` open.
+- Go over the logic of what is said and what is shown. At every beat ask: does this even make sense?
+- Check the objects and the words: a thing called broken stays broken; a thing called right stays right. The fix, the check and the last line must follow from what was said and seen, not from a new word slipped in at the end.
+- Check the characters: what each one knows, wants and says, and whether the action follows from it. A stops-at-1 figure and a knows-2 figure must act from their own side, as the rules describe.
+- Check that the story is Gaia's idea. If the landing line was never shown on screen, the script fails.
+- If a beat fails this read, fix the story, or come back to Buffy before the build. Record the fix in the script.
+- Short 29 "The Check That Was Skipped" is the example of a miss: a repairman was asked to copy a broken leg, made a proper one, and the chair rocked. The reader must catch that kind of gap before any build.
+
 ## Before the script goes to the build
 
 - Read `rules/` and `style/` again.
+- Run the logic read above.
 - Run a fresh read: a context-free reader checks the script (Unslop). Fix every unclear point.
 - A script without a picture line is not ready.
 - For a short without Gaia's yes yet (a new idea, or a story that still needs his additions), send Buffy a short beat-by-beat summary and a title suggestion, and wait for his yes. After that yes, build straight away as the section above says.
