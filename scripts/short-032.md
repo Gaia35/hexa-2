@@ -155,7 +155,7 @@ The reader found no contradiction between sections: the caption texts, the shot 
 
 ## Build record (2026-12-27)
 
-- **Video**: `videos/short-032.mp4` — 26,874,984 bytes, 44.370 s, 1080x1920, 24 fps, H.264 High yuv420p (4,659 kb/s) + AAC 48 kHz stereo (197 kb/s), 4,845 kb/s total; sha256 `ffb3ba0b15e01fc763e93a529259374f6eae69d47cc5feeb94a68f87c0bf8ea3`.
+- **Video** (delivered and on the library): `videos/short-032.mp4` — 17,423,077 bytes, 44.370 s, 1080x1920, 24 fps, H.264 High yuv420p (2,948 kb/s) + AAC 48 kHz stereo (197 kb/s), 3,141 kb/s total; sha256 `2169cf10ed99a3c35544f3192de76f0e89c302fa5cbf28d5b244108007390bca`. It is the render master (26,874,984 bytes, sha256 `ffb3ba0b…`) re-encoded once at CRF 20 with the audio stream copied, because the site rejects any file over 25 MiB (26.9 MB > 25 MiB). Stills from both files were viewed; no visible loss.
 - **Poster**: `thumbs/short-032.webp` — 89,670 bytes, 960x1707, sha256 `35969deafd7b4771788e7f0577082ffa2080143ad9774243efa8781f2dc6986e` (frame at 8.5 s, shot 6: the worker's deadpan face, caption "two is a hexagon.").
 - **Cut count**: 23 shots, 22 cuts. Shot lengths 0.96–4.38 s, mean 1.93 s (the last shot holds 1.40 s after the last word).
 - **Loudness (final MP4, ebur128)**: −14.4 LUFS integrated; LRA 1.6 LU; true peak −1.4 dBFS. Mix WAV: peak −1.5 dBFS, 0 clipped samples. Audio review passed: voice −24.06 dB RMS, music bed −31.65 dB, voice 16.59 dB over music under voice, 24/24 lines voiced, longest gap 0.50 s; 30 sound events (22 whooshes on the cuts, 4 pops, 2 chimes, 1 tick, 1 extra whoosh).
