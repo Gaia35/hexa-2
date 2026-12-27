@@ -12,6 +12,7 @@ Short design notes for the design agent. Few notes, plain words.
 - `story-scaffold.md`: the while gate. "[Something happened] while [something else was happening]." The scaffold of a seed.
 - `story-dilemma.md`: the dilemma the address story shows: action before clarity, the count to three, the wave of not success.
 - `agent-shock.md`: how agents should see a belligerent or combative stops-at-1 character next to clear talk. Be shocked: this person cannot name a shape past 1.
+- `gaia-library-notes.md`: Gaia's own notes on Short 5 (like), Short 17 (dislike) and Short 18 (dislike), left on the library viewer. Read them before any new cut of those shorts.
 
 ## Header rule for every note
 
