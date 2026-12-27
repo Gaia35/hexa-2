@@ -9,7 +9,7 @@ The map is a set of points (notes, rules, scripts, files, ideas) and the lines b
 
 **Report it:** in every report, name the nodes and links the map gave you. Shape: `node "Knows 2" (notes/understanding-una.md) → "2 = the hexagon" → "Number, Shape (Short 28)" (scripts/short-028.md)`.
 
-**Upkeep:** after any repo change (script, note, rule, build, code), rebuild the map with `graphify update .` and say in your report if anything in it is missing or stale.
+**Upkeep:** after any repo change (script, note, rule, build, code), run `graphify update .`. It reads only the files that changed through its cache, so only the parts that need rebuilding are rebuilt. Never rebuild the whole map for a small change. Rebuild the whole map only when the map is stale or broken, and say in your report why it was needed. In your report, say what changed in the map and if anything in it is missing or stale.
 
 The map is a finding aid, not proof. Open the source file it cites.
 
@@ -29,6 +29,5 @@ From the repo root, with `graphify` installed (`uv tool install graphifyy`, Pyth
 
 ## Rebuild it
 
-- After any repo change: `graphify update .` (local, no key). It keeps the doc nodes but not new doc text. Check `git diff graphify-out/` and say what is missing or stale.
-- Doc changes: docs need a model. Set `GEMINI_API_KEY` and run `graphify extract .`, or ask the agent to redo the doc pass as on 2026-12-27.
-- Then name the communities if needed, run `graphify export html`, and re-add the phone Menu button.
+- After any repo change: `graphify update .` (local, no key). It reads only changed files through its cache, so only the parts that need rebuilding are rebuilt. It keeps the doc nodes but not new doc text. Check `git diff graphify-out/` and say what is missing or stale.
+- Full rebuild: only when the map is stale or broken, and say why it was needed. Docs need a model: set `GEMINI_API_KEY` and run `graphify extract .`, or ask the agent to redo the doc pass as on 2026-12-27. Then name the communities if needed, run `graphify export html`, and re-add the phone Menu button.
