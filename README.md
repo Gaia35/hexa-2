@@ -24,6 +24,8 @@ This private repo is the shared home base for the hexa 2 video channel. Every ag
 
 ## How agents use it
 
+The graph map is the first place to look: see `rules/graphify.md`.
+
 1. Before writing a script: read `rules/` and look at `style/` for the look only.
 2. Write the script from `rules/scripts.md`, with the picture line, and save it in `scripts/short-0NN.md`.
 3. One yes per short: when Gaia has already said yes to the idea, build straight away after the fresh read. Do not stop to ask him to approve the lines.

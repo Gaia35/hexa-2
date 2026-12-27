@@ -5,6 +5,8 @@ Skip if: you already know the file you need.
 
 The map is a set of points (notes, rules, scripts, files, ideas) and the lines between them.
 
+**Rule:** before writing any script, note or rule change, query the map first (`graphify query`, `path` or `explain`) to find the existing notes, rules and shorts on the topic. Rebuild with `graphify update .` after repo changes. A fresh `graphify export html` loses the phone styling, so add the phone Menu button back.
+
 - `graphify-out/` holds the map: `graph.html` (open in a browser), `graph.json` (what queries read), `GRAPH_REPORT.md` (hubs, communities, suggested questions) and `manifest.json`. Do not commit `cache/`.
 - Phone view: https://hexa-2-short-library-6xcc8r.freebuff.site/graph.html
 - Built 2026-12-27 without an API key: code by Graphify's local parser, docs read by helper agents, community names set by hand.
