@@ -1,14 +1,17 @@
 # Graph Report - hexa-2  (2026-12-27)
 
 ## Corpus Check
-- 51 files · ~66,909 words
-- Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 1 file(s) not represented in the graph (top: (none) 1)
+- cluster-only mode — file stats not available
 
 ## Summary
-- 458 nodes · 672 edges · 22 communities (21 shown, 1 thin omitted)
-- Extraction: 88% EXTRACTED · 12% INFERRED · 0% AMBIGUOUS · INFERRED: 84 edges (avg confidence: 0.82)
+- 531 nodes · 737 edges · 39 communities (37 shown, 2 thin omitted)
+- Extraction: 89% EXTRACTED · 11% INFERRED · 0% AMBIGUOUS · INFERRED: 84 edges (avg confidence: 0.82)
 - Token cost: 0 input · 0 output
+
+## Graph Freshness
+- Built from commit: `b518843c`
+- Run `git rev-parse HEAD` and compare to check if the graph is stale.
+- Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - Repo home base and rule index
@@ -33,6 +36,23 @@
 - People who know 2
 - Short 25: Why Six?
 - Buffy commands
+- Short 28: Zack remake (v2)
+- Scene checks: z-fight
+- Graph map sync workflow
+- Short 22: Zack restyle (v5)
+- Scene capture: frames
+- Short 16: Zack restyle
+- Short 33: Which Shape Goes With Two?
+- Agent kit: fresh chat setup
+- Gaia's library notes
+- Style reference: Una's look
+- Build turn: scene scaffold
+- Notes: what I understand (Una)
+- Workflow: script and build turns
+- Agent kit: agents/una README
+- Graph map (Graphify)
+- Wave harmonics
+- Library viewer notes
 
 ## God Nodes (most connected - your core abstractions)
 1. `Stops at 1: the self only` - 22 edges
@@ -47,54 +67,54 @@
 10. `speech_segments()` - 5 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `Wave of not success` --conceptually_related_to--> `Stops at 1: the self only`  [INFERRED]
-  notes/story-dilemma.md → rules/stops-at-1.md
-- `Got it, I know. (the fast yes)` --conceptually_related_to--> `Stops at 1: the self only`  [INFERRED]
-  scripts/short-029.md → rules/stops-at-1.md
 - `19-cell hexagon tiling and packed balls` --conceptually_related_to--> `2 = the hexagon`  [INFERRED]
   agents/una/short-template/scene/index.html → notes/the-talk-is-the-subject.md
-- `Number, Shape (Short 28)` --conceptually_related_to--> `2 = the hexagon`  [INFERRED]
-  scripts/short-028.md → notes/the-talk-is-the-subject.md
-- `2D means flat only` --conceptually_related_to--> `2 = the hexagon`  [INFERRED]
-  scripts/short-028.md → notes/the-talk-is-the-subject.md
+- `Honeycomb: seven flat hexagons, six sides` --conceptually_related_to--> `2 = the hexagon`  [INFERRED]
+  scripts/short-031.md → notes/the-talk-is-the-subject.md
+- `Two Is a Hexagon (Short 32)` --conceptually_related_to--> `2 = the hexagon`  [INFERRED]
+  scripts/short-032.md → notes/the-talk-is-the-subject.md
+- `Wave of not success` --conceptually_related_to--> `Stops at 1: the self only`  [INFERRED]
+  notes/story-dilemma.md → rules/stops-at-1.md
+- `The shock at a belligerent stops-at-1 character` --conceptually_related_to--> `Stops at 1: the self only`  [INFERRED]
+  notes/agent-shock.md → rules/stops-at-1.md
 
 ## Import Cycles
 - None detected.
 
 ## Hyperedges (group relationships)
-- **The two kinds of people: knows 2 and stops at 1** — rules_knows_2, rules_stops_at_1, rules_knows_2_knows_2_view, rules_stops_at_1_stops_at_1, rules_concept_self_and_other [INFERRED 0.85]
-- **The wave harmonics picture and shares** — rules_concept_wave, rules_concept_tress, rules_concept_distress, rules_wave_harmonics_dot_rule, rules_wave_harmonics_colour_code, style_wave_harmonics_svg [EXTRACTED 1.00]
 - **From talk to short: the logic read and fresh read** — rules_concept_video_from_talk, rules_scripts_talk_is_story, rules_scripts_logic_read, rules_scripts_fresh_read, rules_scripts_one_yes [EXTRACTED 1.00]
-- **Story seed method** — notes_story_seeds_story_seed, notes_story_scaffold_while_gate, notes_story_dilemma_action_before_clarity [INFERRED 0.85]
-- **Knows 2 and stops at 1 seen across notes and shorts** — rules_knows_2_knows_2, rules_stops_at_1_stops_at_1, notes_understanding_tua_two_views, notes_understanding_una_geometry_and_behavior, notes_agent_shock_the_shock [INFERRED 0.85]
+- **Una's working self kit** — agents_una_agents, agents_una_readme, agents_una_setup, agents_una_workflow, agents_una_skills_ponytail_skill, agents_una_short_template_scene_index [EXTRACTED 1.00]
+- **The wave harmonics picture and shares** — rules_concept_wave, rules_concept_tress, rules_concept_distress, rules_wave_harmonics_dot_rule, rules_wave_harmonics_colour_code, style_wave_harmonics_svg [EXTRACTED 1.00]
+- **The talk is the subject: the same story changes with how they talk** — scripts_short_022_the_honeycomb_question, scripts_short_026_two_things_at_once, scripts_short_027_the_third_number, notes_the_talk_is_the_subject_talk_is_the_subject [INFERRED 0.75]
 - **Comparison shorts: clip 1 stops at 1, clip 2 knows 2** — scripts_short_022_the_honeycomb_question, scripts_short_023_before_its_all_circles, scripts_short_024_one_board_short, scripts_short_026_two_things_at_once [INFERRED 0.85]
 - **The hexagon is the shape of 2, flatness and packed balls** — scripts_short_022_the_honeycomb_question, scripts_short_023_before_its_all_circles, scripts_short_025_why_six, scripts_short_026_hexagon_route, scripts_short_027_self_other_hexagon, rules_concept_2_is_hexagon [INFERRED 0.85]
-- **The talk is the subject: the same story changes with how they talk** — scripts_short_022_the_honeycomb_question, scripts_short_026_two_things_at_once, scripts_short_027_the_third_number, notes_the_talk_is_the_subject_talk_is_the_subject [INFERRED 0.75]
 - **Shorts 28-32 carry the channel ideas (hexagon, knows 2, stops at 1)** — scripts_short_028, scripts_short_029, scripts_short_030, scripts_short_031, scripts_short_032, rules_concept_2_is_hexagon, rules_knows_2_knows_2, rules_stops_at_1_stops_at_1 [INFERRED 0.85]
-- **Una's working self kit** — agents_una_agents, agents_una_readme, agents_una_setup, agents_una_workflow, agents_una_skills_ponytail_skill, agents_una_short_template_scene_index [EXTRACTED 1.00]
+- **Story seed method** — notes_story_seeds_story_seed, notes_story_scaffold_while_gate, notes_story_dilemma_action_before_clarity [INFERRED 0.85]
 - **The talk shorts: one shared picture, one check question** — scripts_short_029_the_check_that_was_skipped, scripts_short_030_the_return_path, scripts_short_031_the_fast_yes, scripts_short_032_two_is_a_hexagon [INFERRED 0.85]
+- **The two kinds of people: knows 2 and stops at 1** — rules_knows_2, rules_stops_at_1, rules_knows_2_knows_2_view, rules_stops_at_1_stops_at_1, rules_concept_self_and_other [INFERRED 0.85]
+- **Knows 2 and stops at 1 seen across notes and shorts** — rules_knows_2_knows_2, rules_stops_at_1_stops_at_1, notes_understanding_tua_two_views, notes_understanding_una_geometry_and_behavior, notes_agent_shock_the_shock [INFERRED 0.85]
 
-## Communities (22 total, 1 thin omitted)
+## Communities (39 total, 2 thin omitted)
 
 ### Community 0 - "Repo home base and rule index"
 Cohesion: 0.05
-Nodes (47): Folders, hexa 2 home base, How agents use it, Where the videos come from (Gaia, 2026-12-25 16:09), Who adds what, Distress (the remaining 25%), Harmonic laws of the universe, 2 is the hexagon (+39 more)
+Nodes (44): Short build template, Una's working self (copy kit for Tua), Script turn, Folders, hexa 2 home base, How agents use it, Where the videos come from (Gaia, 2026-12-25 16:09), Who adds what (+36 more)
 
 ### Community 1 - "Knows 2 vs stops at 1"
-Cohesion: 0.06
-Nodes (36): Talking versus doing, The two views in a scene, 1. What hexa 2 is doing, and why, 2. The two views, and what each one does to a scene, 3. The shorts, 4. What the rules are for, 5. Where my recent videos read clumsy to me, and what I would change, What I understand (+28 more)
+Cohesion: 0.08
+Nodes (29): Bubble pictures and badges, Talking versus doing, Action before clarity, The dilemma the address story shows, The knows-2 side, The two friends leaving the house, Wave of not success, Why it does not add up (+21 more)
 
 ### Community 2 - "Scene scaffold and check tools"
-Cohesion: 0.05
-Nodes (37): ENGINE, FA, FB, FIG, fixed, HERE, lineTimes, names (+29 more)
+Cohesion: 0.11
+Nodes (15): ENGINE, FA, FB, FIG, fixed, HERE, lineTimes, names (+7 more)
 
 ### Community 3 - "Design notes and listening"
-Cohesion: 0.07
-Nodes (28): The shock at a belligerent stops-at-1 character, The shock: how to see a belligerent or combative stops-at-1 character, How to listen to Gaia (note for Buffy), The echo, The echo (Buffy only), The repeat, Video ideas kept from this night, Header rule for every note (+20 more)
+Cohesion: 0.09
+Nodes (22): The shock at a belligerent stops-at-1 character, The shock: how to see a belligerent or combative stops-at-1 character, How to listen to Gaia (note for Buffy), The echo, The echo (Buffy only), The repeat, Video ideas kept from this night, Header rule for every note (+14 more)
 
 ### Community 4 - "Agent kit and ponytail rules"
-Cohesion: 0.06
-Nodes (30): Before you write, Channel rule: no character names, Channel rule: no character names, Ponytail: lazy senior dev mode, Ponytail, lazy senior dev mode, The smallest complete change, agents/una — Una's working self (copy kit for Tua), One line on what would be wrong to copy (+22 more)
+Cohesion: 0.17
+Nodes (10): Before you write, Channel rule: no character names, Channel rule: no character names, Ponytail: lazy senior dev mode, Ponytail, lazy senior dev mode, The smallest complete change, Before you write, Levels (+2 more)
 
 ### Community 5 - "The talk is the subject (shorts 31-32)"
 Cohesion: 0.06
@@ -105,20 +125,20 @@ Cohesion: 0.16
 Nodes (8): compress_pauses(), main(), speech_segments(), trim_silence(), wav_dur(), db(), load(), rms()
 
 ### Community 7 - "Look, camera and style"
-Cohesion: 0.10
-Nodes (20): Atom zoom (Gaia, 2026-12-23 18:58), Camera rule: 3 zoom ins for a 45 second video, Camera rule (Gaia, updated 2026-12-23 18:14), Checks before any final render, Comparison shorts, Format, hexa 2 look, camera and rules, Names rule (+12 more)
+Cohesion: 0.15
+Nodes (13): Atom zoom (Gaia, 2026-12-23 18:58), Camera rule (Gaia, updated 2026-12-23 18:14), Checks before any final render, Format, hexa 2 look, camera and rules, Names rule, Style pictures and characters (Gaia, 2026-12-25 10:10), Before the script goes to the build (+5 more)
 
 ### Community 8 - "Short 29 and the fast yes"
-Cohesion: 0.12
-Nodes (18): Bubble pictures and badges, Badges: KNOWS 2 over Figure A, STOPS AT ONE / SELF over Figure B, Beats, Got it, I know. (the fast yes), Fresh read (context-free read, 2026-12-25), Green check on the agreed picture, Line list, Notes (+10 more)
+Cohesion: 0.18
+Nodes (11): Beats, Fresh read (context-free read, 2026-12-25), Line list, Notes, Opening and the picture sent (wide; Zoom 1), Picture line, Real line times (from the voice files), Short 29: The Check That Was Skipped (+3 more)
 
 ### Community 9 - "Channel concept: shape of 2"
-Cohesion: 0.11
-Nodes (18): In one line, Self and other, The goal, The method we used, The missing shape: 2 and the hexagon, The series, The shape of 2: channel concept, The wave (+10 more)
+Cohesion: 0.12
+Nodes (16): In one line, The goal, The method we used, The missing shape: 2 and the hexagon, The series, The shape of 2: channel concept, The wave, Where a video comes from (Gaia, 2026-12-25 16:09) (+8 more)
 
 ### Community 10 - "Short 28: Number, Shape"
-Cohesion: 0.13
-Nodes (15): Beats, Beats, lines 1 to 17, Claims about the shape of 2, Fresh read (Unslop, context-free reader, 2026-12-25), Line list, Notes, Number, Shape (Short 28), 1 is a line, not quite a shape (+7 more)
+Cohesion: 0.09
+Nodes (23): 2 = the hexagon, Atom zoom: comb cells become packed balls, Open beehive with 19-cell comb, Hexagon angles: 120 degrees, three at a point make 360, Six same-size balls around one ball, Two Things at Once (story), Beats, Beats, lines 1 to 17 (+15 more)
 
 ### Community 11 - "Short 27: The Third Number"
 Cohesion: 0.17
@@ -137,8 +157,8 @@ Cohesion: 0.20
 Nodes (10): Beats, Clip 1 — Figure A stops at 1 (badge "STOPS AT ONE / SELF"), Clip 2 — Figure B knows 2 (badge "KNOWS 2"; Figure A still stops at 1), Fresh read (Unslop, context-free reader, 2026-12-25), Line list, Notes, Opening (wide, before Line 1), Picture line (+2 more)
 
 ### Community 15 - "Short 26: Two Things at Once"
-Cohesion: 0.20
-Nodes (10): Beats, Clip 1 — Figure B stops at 1 (badge "STOPS AT ONE / SELF"), Clip 2 — both know 2 (badge "KNOWS 2"), Fresh read (Unslop, context-free reader, 2026-12-25), Line list, Notes, Opening (wide, before Line 1), Picture line (+2 more)
+Cohesion: 0.10
+Nodes (20): 50/25/25 wave, Beats, Clip 1 — Figure B stops at 1 (badge "STOPS AT ONE / SELF"), Clip 2 — both know 2 (badge "KNOWS 2"), The count: 1 her, 2 the car, 3 the address, Fresh read (Unslop, context-free reader, 2026-12-25), Hexagon route closes in six sides, Line list (+12 more)
 
 ### Community 16 - "Short 30: The Return Path"
 Cohesion: 0.20
@@ -160,25 +180,89 @@ Nodes (5): How they see things (Gaia, 2026-12-24 16:01), How they speak and act,
 Cohesion: 0.40
 Nodes (5): Beats, Lines, Picture line, Short 25: Why Six?, Timing (planned, set from the real voice at build)
 
+### Community 22 - "Short 28: Zack remake (v2)"
+Cohesion: 0.12
+Nodes (16): Beats, Build record (2026-12-27, v2 remake), Fresh read (context-free reader), Length, Line list, Logic read (Buffy, "does this even make sense?" at every beat), Notes, Opening — number, then shape (three pairs) (+8 more)
+
+### Community 23 - "Scene checks: z-fight"
+Cohesion: 0.15
+Nodes (10): ENGINE, HERE, html, outDir, PY, report, resolved, ROOT (+2 more)
+
+### Community 24 - "Graph map sync workflow"
+Cohesion: 0.15
+Nodes (12): jobs, sync, name, on, workflow_dispatch, permissions, contents, name (+4 more)
+
+### Community 25 - "Short 22: Zack restyle (v5)"
+Cohesion: 0.17
+Nodes (11): Beats, Build record (2026-12-27, v5 restyle), Clip 1 — the dad stops at 1 (the child's question is a delay), Clip 2 — both know 2, Fresh read (context-free reader), Line list, Logic read (Buffy, "does this even make sense?" at every beat), Notes (+3 more)
+
+### Community 26 - "Scene capture: frames"
+Cohesion: 0.18
+Nodes (7): ENGINE, HERE, outDir, pageErrors, resolved, target, times
+
+### Community 27 - "Short 16: Zack restyle"
+Cohesion: 0.20
+Nodes (9): Beats (14 shots, 13 cuts; times are the real voice times in the final MP4), Build record (2026-12-27), Fresh read, Line list, Logic read (Buffy, "does this even make sense?" at every beat), Notes, Picture line, Real line times (from the voice files) (+1 more)
+
+### Community 28 - "Short 33: Which Shape Goes With Two?"
+Cohesion: 0.25
+Nodes (7): Beats, Fresh read (context-free reader), Line list, Logic read (knows 2 / stops at 1), before build, Notes, Picture line, Short 33 — Which Shape Goes With Two?
+
+### Community 29 - "Agent kit: fresh chat setup"
+Cohesion: 0.29
+Nodes (7): 1. Where each file goes, 2. Tools and versions, 3. Exact setup commands, 4. Copy my instruction files into the chat folder, 5. Scene fonts (Inter), 6. Per short, SETUP — make a fresh chat folder work like mine
+
+### Community 30 - "Gaia's library notes"
+Cohesion: 0.29
+Nodes (6): Gaia's library notes on five shorts, Short 14 — "The Bend" (like, no words), Short 17 — "One Late Merge" (dislike, no words), Short 18 — "Where Can You Get?" (dislike), Short 5 — "Tress and Distress" (like), Short 8 — "The Shape of 2, Fixed" (like)
+
+### Community 31 - "Style reference: Una's look"
+Cohesion: 0.29
+Nodes (7): Short 10, The Vacation, Short 1, Same Room, Same Box, Short 2, The Lamp and the Bed, Short 3, The Wave, Short 6, Turn Left at the Big Tree, Short 8, The Shape of 2, Fixed, Una's look: style reference
+
+### Community 32 - "Build turn: scene scaffold"
+Cohesion: 0.40
+Nodes (6): Setup steps for a fresh chat folder, index.html (short-template scene), 19-cell hexagon tiling and packed balls, Scene scaffold and check hooks, Camera: steady wide and three zoom ins, Build turn (voice, scene, checks, render, library)
+
+### Community 33 - "Notes: what I understand (Una)"
+Cohesion: 0.33
+Nodes (6): 1. What hexa 2 is doing, and why, 2. The two views, and what each one does to a scene, 3. The shorts, 4. What the rules are for, 5. Where my recent videos read clumsy to me, and what I would change, What I understand
+
+### Community 34 - "Workflow: script and build turns"
+Cohesion: 0.40
+Nodes (5): meant(), A. Script turn, B. Build turn (after Gaia says yes), C. Habits (every turn), WORKFLOW — what I do, in order
+
+### Community 35 - "Agent kit: agents/una README"
+Cohesion: 0.50
+Nodes (4): agents/una — Una's working self (copy kit for Tua), One line on what would be wrong to copy, What is here, What is not here, and why
+
+### Community 36 - "Graph map (Graphify)"
+Cohesion: 0.50
+Nodes (3): Graph map (Graphify), Query it, Rebuild it
+
+### Community 37 - "Wave harmonics"
+Cohesion: 0.50
+Nodes (4): How to use it, The dot rule, The picture, Wave harmonics: the wave picture and the dot rule
+
 ## Knowledge Gaps
-- **22 isolated node(s):** `LD_LIBRARY_PATH`, `CHROME_PATH`, `EXPLAINER_PYTHON`, `PATH`, `The shape of 2` (+17 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 240 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **1 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **22 isolated node(s):** `CHROME_PATH`, `EXPLAINER_PYTHON`, `LD_LIBRARY_PATH`, `PATH`, `Short build template` (+17 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 298 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **2 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Build turn (voice, scene, checks, render, library)` connect `Scene scaffold and check tools` to `Agent kit and ponytail rules`, `Voice and audio pipeline`?**
-  _High betweenness centrality (0.252) - this node is a cross-community bridge._
+- **Why does `Build turn (voice, scene, checks, render, library)` connect `Build turn: scene scaffold` to `Repo home base and rule index`, `Scene scaffold and check tools`, `Voice and audio pipeline`, `Scene checks: z-fight`, `Scene capture: frames`?**
+  _High betweenness centrality (0.187) - this node is a cross-community bridge._
 - **Are the 10 inferred relationships involving `Stops at 1: the self only` (e.g. with `The shock at a belligerent stops-at-1 character` and `Action before clarity`) actually correct?**
   _`Stops at 1: the self only` has 10 INFERRED edges - model-reasoned connections that need verification._
-- **What connects `LD_LIBRARY_PATH`, `CHROME_PATH`, `EXPLAINER_PYTHON` to the rest of the system?**
+- **What connects `CHROME_PATH`, `EXPLAINER_PYTHON`, `LD_LIBRARY_PATH` to the rest of the system?**
   _22 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Repo home base and rule index` be split into smaller, more focused modules?**
-  _Cohesion score 0.05023796932839767 - nodes in this community are weakly interconnected._
-- **Why does `2 = the hexagon` connect `Knows 2 vs stops at 1` to `Scene scaffold and check tools`, `Design notes and listening`, `Agent kit and ponytail rules`, `The talk is the subject (shorts 31-32)`, `Short 28: Number, Shape`?**
-  _High betweenness centrality (0.150) - this node is a cross-community bridge._
+  _Cohesion score 0.0525879917184265 - nodes in this community are weakly interconnected._
+- **Why does `2 = the hexagon` connect `Short 28: Number, Shape` to `Repo home base and rule index`, `Knows 2 vs stops at 1`, `Design notes and listening`, `The talk is the subject (shorts 31-32)`, `Short 26: Two Things at Once`, `Build turn: scene scaffold`?**
+  _High betweenness centrality (0.111) - this node is a cross-community bridge._
 - **Are the 10 inferred relationships involving `Knows 2` (e.g. with `Action before clarity` and `Story seed`) actually correct?**
   _`Knows 2` has 10 INFERRED edges - model-reasoned connections that need verification._
 - **Should `Knows 2 vs stops at 1` be split into smaller, more focused modules?**
-  _Cohesion score 0.0649895178197065 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.08258258258258258 - nodes in this community are weakly interconnected._
