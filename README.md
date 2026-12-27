@@ -1,6 +1,6 @@
 # hexa 2 home base
 
-This private repo is the shared home base for the hexa 2 video channel. Every agent reads it before it starts a new short.
+This private repo is the shared home base for the hexa 2 video channel. Every agent reads it before it starts a new short, and starts every task at the graph map.
 
 ## Where the videos come from (Gaia, 2026-12-25 16:09)
 
@@ -24,7 +24,7 @@ This private repo is the shared home base for the hexa 2 video channel. Every ag
 
 ## How agents use it
 
-The graph map is the first place to look: see `rules/graphify.md`.
+The graph map is the first step of thinking for every task — a script, a note, a rule change, a build or a question about an idea. Query it first, follow the links it shows, name the nodes and links in your report, and run `graphify update .` after any repo change. See `rules/graphify.md`.
 
 1. Before writing a script: read `rules/` and look at `style/` for the look only.
 2. Write the script from `rules/scripts.md`, with the picture line, and save it in `scripts/short-0NN.md`.

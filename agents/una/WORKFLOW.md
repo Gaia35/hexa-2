@@ -6,7 +6,7 @@ Before every command that uses node, python or ffmpeg: `source tools/env.sh`. Co
 
 ## A. Script turn
 
-1. **Read.** `rules/scripts.md`, `rules/look-and-camera.md`, `rules/knows-2.md`, `rules/stops-at-1.md`, `rules/concept.md`; `style/una.md`; `README.md`; the last two or three scripts in `scripts/` (format and to avoid reused lines); the previous short script for the same scene if it is a remake.
+1. **Read.** Query the map first (`graphify query`, `explain` or `path`; `rules/graphify.md`) and open the files its links show. Then `rules/scripts.md`, `rules/look-and-camera.md`, `rules/knows-2.md`, `rules/stops-at-1.md`, `rules/concept.md`; `style/una.md`; `README.md`; the last two or three scripts in `scripts/` (format and to avoid reused lines); the previous short script for the same scene if it is a remake.
 2. **Write** `scripts/short-0NN.md` in the fixed shape: header (title, number, length, badge for each clip, figures, status), picture line (where each figure and prop sits, both figures in frame), beats with zooms marked (3 in 45 s: early, after half, last third about 33–39 s), line list (one row per line: who, badge, text), planned timing table, notes (voices, "what stays true" geometry, bubble pictures and order, knows 2, sound, checks).
 3. **Fresh read (Unslop).** Spawn a context-free reader (`freebuff-projects-subagent`) told to read only the script file, with no channel background. It gives a score out of 10 and a list of unclear points. Fix every flag in the script, and record the fixes in a `## Fresh read` section at the end of the script.
 4. **Push** `scripts/short-0NN.md` to `Gaia35/hexa-2` `main` with the GitHub tool (`GITHUB_CREATE_OR_UPDATE_FILE_CONTENTS`, full content inline). Check that the remote sha equals the local `git hash-object` (note: the raw URL can serve an old copy for a while; trust the commit result and the content API).
@@ -77,6 +77,7 @@ Before every command that uses node, python or ffmpeg: `source tools/env.sh`. Co
 
 ## C. Habits (every turn)
 
+- Graph map first: before you think or write (any task), query the map (`graphify query`, `explain` or `path`) and open the files its links show. Name the nodes and links the map gave you in your reply. After any repo change, run `graphify update .` and say if the map is missing or stale.
 - Say what you will do in one sentence, then do it. Batch independent tool calls.
 - Report numbers, not adjectives. Bytes, seconds, LUFS, dBFS, counts, shas.
 - End every reply with one or two lines: what you skipped or did not check, and the risk.

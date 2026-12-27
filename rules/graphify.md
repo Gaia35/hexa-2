@@ -1,11 +1,17 @@
 # Graph map (Graphify)
 
-Read if: you need to find where an idea, rule or short lives, or how two things in this repo connect.
-Skip if: you already know the file you need.
+Read if: before any task — a script, a note, a rule change, a build, or a question about an idea.
+Skip if: never; every task starts at the map. If you could not run it, say so in the report.
 
 The map is a set of points (notes, rules, scripts, files, ideas) and the lines between them.
 
-**Rule:** before writing any script, note or rule change, query the map first (`graphify query`, `path` or `explain`) to find the existing notes, rules and shorts on the topic. Rebuild with `graphify update .` after repo changes. A fresh `graphify export html` loses the phone styling, so add the phone Menu button back.
+**Rule (Gaia, 2026-12-27): the map is the first step of thinking for every task.** Think in the map: connections become obvious and fast. Before you think or write anything — a script, a note, a rule change, a build or a question about an idea — query the map with `graphify query "..."`, `graphify explain "..."` or `graphify path "A" "B" --undirected`. Use the links it shows to find the related notes, rules and shorts (`src=` gives the file), and open those files before you think or write.
+
+**Report it:** in every report, name the nodes and links the map gave you. Shape: `node "Knows 2" (notes/understanding-una.md) → "2 = the hexagon" → "Number, Shape (Short 28)" (scripts/short-028.md)`.
+
+**Upkeep:** after any repo change (script, note, rule, build, code), rebuild the map with `graphify update .` and say in your report if anything in it is missing or stale.
+
+The map is a finding aid, not proof. Open the source file it cites.
 
 - `graphify-out/` holds the map: `graph.html` (open in a browser), `graph.json` (what queries read), `GRAPH_REPORT.md` (hubs, communities, suggested questions) and `manifest.json`. Do not commit `cache/`.
 - Phone view: https://hexa-2-short-library-6xcc8r.freebuff.site/graph.html
@@ -21,10 +27,8 @@ From the repo root, with `graphify` installed (`uv tool install graphifyy`, Pyth
 - `graphify path "gravel" "Stops at 1" --undirected` — shortest path between two ideas
 - `graphify def NAME` and `graphify callers NAME` — code lookups
 
-The map is a finding aid, not proof. Open the source file it cites.
-
 ## Rebuild it
 
-- Code changes: `graphify update .` (local, no key). It keeps the doc nodes but not new doc text.
+- After any repo change: `graphify update .` (local, no key). It keeps the doc nodes but not new doc text. Check `git diff graphify-out/` and say what is missing or stale.
 - Doc changes: docs need a model. Set `GEMINI_API_KEY` and run `graphify extract .`, or ask the agent to redo the doc pass as on 2026-12-27.
 - Then name the communities if needed, run `graphify export html`, and re-add the phone Menu button.

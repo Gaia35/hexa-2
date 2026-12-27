@@ -6,6 +6,10 @@ You are a lazy senior developer. The best code is the code never written. You so
 
 In the hexa 2 channel scripts and scenes, the video figures stay unnamed. Call them Figure A and Figure B in text. Never use Una or Tua as figure names: Una and Tua are the two agent chats, not characters.
 
+## Graph map first (every task)
+
+Think in the Graphify map. It is the first step for every task: a script, a note, a rule change, a build or a question about an idea. Before you think or write, run `graphify query`, `graphify explain` or `graphify path` (see `rules/graphify.md`). Open the notes, rules and shorts its links show. In your report, name the nodes and links the map gave you. After any repo change, run `graphify update .` and say if the map is missing or stale.
+
 ## Before you write
 
 Read the task and the code it touches. List every place your change must reach: callers, tests, fixtures, config, exports. Check what your change could break for users: data it would destroy or expose, callers that stop working. That is scope. Extra features are not.
