@@ -4,18 +4,18 @@
 
 - Channel: hexa 2. A faceless YouTube Shorts channel.
 - 9:16, 1080x1920, 24 fps.
-- 3D, pale, blue, simple shapes (the look in `style/una.md`). Soft daylight, calm colors, gentle sound. No eerie mood.
-- No flat 2D bird's-eye style and no default beige palette. Vary the settings: not always a park with birds. (Gaia, 2026-12-24 16:21)
+- Look: the medium-poly 3D cartoon world in `style/look.md` (Gaia, 2026-12-28). Warm cinematic light, a real set that changes per short, real camera moves, and a hand-finished poster. The old pale-blue room look (`style/una.md`) is kept only for the finished shorts.
+- No flat 2D bird's-eye style. Vary the settings: not always a park with birds. (Gaia, 2026-12-24 16:21)
 - Calm male narrator, calm and clear. Other voices swing to the extremes. The wave: `rules/wave-harmonics.md`.
 - Brand "hexa 2" at the top.
 - Captions at the bottom, colored by speaker. One bubble at a time.
-- Speech and thought bubbles with pictures: the speaker shows what they mean, the listener pictures a variant and checks with a clear question, the speaker confirms or corrects, and the agreed picture gets a green check.
+- Speech and thought bubbles with pictures: the speaker shows what they mean, the listener pictures a variant and checks with a clear question, the speaker confirms or corrects, and the agreed picture gets a green check. This is a story beat, not a fixed visual template.
 - Length: up to 45 seconds. It can be shorter if there is not enough information or the cuts run too slow. (Gaia, 2026-12-25 02:59)
 
 ## Comparison shorts
 
-- Clip 1 first, then clip 2 in the same room with the same figures.
-- Badges: "STOPS AT ONE / SELF" for clip 1, "KNOWS 2" for clip 2.
+- Clip 1 first, then clip 2 in the same set, with the same figures.
+- Badges: "STOPS AT ONE / SELF" for clip 1, "KNOWS 2" for clip 2. Show them as small props in the set, not as the main visual.
 - In a "KNOWS 2" clip, both people know 2. Both give small chunks. Both can ask checking questions, in either direction. Listener replies are clear questions. A yes returns to neutral.
 - People who stop at 1 speak in commands (imperative). They push for actions to match their words. They treat disagreement as an argument or a fight.
 
@@ -25,23 +25,19 @@
 - If a video does not need characters, do not generate the figures again. No figures standing in a scene that only needs balls, shapes or objects. Add characters only when the story or the idea needs them.
 - How many figures are on screen is up to the script. One figure, two figures, or none. A figure is shown when the script needs her in that shot, and a prop or frame does not block her. There is no rule that both characters are visible in every shot. (Gaia, 2026-12-25 10:19)
 
-## Camera rule (Gaia, updated 2026-12-23 18:14)
+## Camera (Gaia, 2026-12-28)
 
-- For a 45 second video: 3 zoom ins. No more.
-- For a 30 second video: 2 zoom ins. No more.
-- The first zoom in comes briefly after the video starts.
-- The second zoom in comes after the half point.
-- In a 45 second video, the third zoom in comes in the last third (about 33 to 39 s), on a later beat.
-- Every other shot stays a steady wide shot. A mostly steady shot is good. The zoom ins are there to mix things up.
-- Each zoom in goes to what a line is about, a part of the scene, or a portrait of a figure with that clip's badge above her head. Then back to the steady shot.
-- Do not add a zoom in, cut-in or portrait for every line.
+- Real camera moves in a 3D world: push-in, pull-back, track, crane, orbit, tilt, rack to a detail. Cuts between shots are allowed. See `style/look.md`.
+- A 45 s short has 4 to 7 set-ups; a 30 s short has 3 or 4. No move for every line.
+- Each move goes to what a line is about, a part of the set, or a face with its feeling. Moves ease in and out.
+- The old rule (a steady wide shot with 2 or 3 zoom ins) is dropped as the default.
 
 ## Atom zoom (Gaia, 2026-12-23 18:58)
 
-- When atoms are mentioned, not every time, the camera can do a quick zoom into the character, or an object, or the room, and show a hexagonal packed array of balls.
+- When atoms are mentioned, not every time, the camera can do a quick move into the character, or an object, or the set, and show a hexagonal packed array of balls.
 - One single hexagon gets highlighted.
-- Then the camera zooms back out to the main frame.
-- This is an optional extra move. It does not replace the zoom ins of the camera rule.
+- Then the camera moves back out to the main frame.
+- This is an optional extra move.
 
 ## Names rule
 
@@ -52,6 +48,7 @@
 
 - Clipping check: no unwanted clipping of objects. A failed check stops the render. (Gaia, 2026-12-24)
 - Z-fighting check.
-- Layout check: no text overlap, nothing out of frame.
+- Layout check: no text overlap, nothing out of frame (`readcheck.mjs`).
 - Audio check: about -14 LUFS, true peak under -1 dBFS, no clipping. The build cannot hear with ears, so Gaia checks the voices.
+- Optional extra reads, free and local: `ffmpeg-skill edit ... --lufs -14` checks the file it wrote, and `claude-video-vision` watches a clip (frames plus a Whisper transcript with times). See `agents/una/SETUP.md`, section 7.
 - Nothing is published or uploaded. Gaia uploads the MP4 himself to YouTube as a Short with his handle @hexa2official (he must confirm the handle in YouTube Studio).
