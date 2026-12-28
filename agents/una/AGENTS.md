@@ -14,6 +14,13 @@ Think in the Graphify map. It is the first step for every task: a script, a note
 
 Before a big job (a build, a long render, many fixes), read `rules/model-hours.md`. Guess how many model hours it will take. Compare the guess with the hours left and with the size of each step: file size, render time, fixes. If it is bigger than what is left, cut it into pieces and do one piece per turn, with a checkpoint for the next turn. Say the guess at the start of the turn. Use the light model for library syncs, patches, notes and file pulls; the balanced or heavy model for builds, renders and long fixes.
 
+## Skills and tools on this machine (from 2026-12-28)
+
+- Installed skills live in `<chat>/skills/` and are visible to Claude Code through `~/.claude/skills -> <chat>/skills`: `ponytail`, `ffmpeg-skill`, `yt-*` (11 YouTube skills), `canvas-design`, `theme-factory`, `brand-guidelines`, `algorithmic-art`, `taste-skill` (design-taste-frontend with subskills character and illustrate), `hyperframes`, `hyperframes-cli`, `hyperframes-registry`, `media-use`, `style-sampling`, `reverse-any-video`.
+- Tools: `ffmpeg-skill` (in `~/.local/bin`), `claude-video-vision` MCP server with local Whisper (`tools/whisper/` linked at `tools/bin/whisper-cli`, config `~/.claude-video-vision/config.json`), `npx hyperframes` (0.10.79), `tools/explainer-video` (133 styles).
+- The look for all new cuts is `style/look.md`. Poster and art direction use `canvas-design`, `theme-factory` and `taste-skill`.
+- Install steps and the smoke checks: `agents/una/SETUP.md`, section 7.
+
 ## Before you write
 
 Read the task and the code it touches. List every place your change must reach: callers, tests, fixtures, config, exports. Check what your change could break for users: data it would destroy or expose, callers that stop working. That is scope. Extra features are not.

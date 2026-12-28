@@ -9,7 +9,7 @@ The only new writing is this README, `SETUP.md` and `WORKFLOW.md`.
 
 | Path | What it is | Where it came from |
 | :--- | :--- | :--- |
-| `AGENTS.md` | My instruction file. The ponytail rules plus the channel rule: no figure names (Figure A and Figure B only). | `<chat>/AGENTS.md`, exact copy |
+| `AGENTS.md` | My instruction file. The ponytail rules plus the channel rule: no figure names (Figure A and Figure B only); model hours first; skills and tools on this machine. | `<chat>/AGENTS.md`, exact copy |
 | `skills/ponytail/SKILL.md`, `LICENSE` | The ponytail skill file (lazy senior dev mode, levels lite/full/ultra, MIT). | `<chat>/skills/ponytail/`, exact copy |
 | `tools/env.sh` | The environment I source before every build command. | `<chat>/tools/env.sh`, exact copy. Change the chat path (see `SETUP.md`) |
 | `short-template/build_voice3.py` | Voice build for the last built short (Short 23): TTS per line with `tts_align.py`, silence trim, pause compress, mix of `out/voice.wav`, and it writes `scene/timeline.json` and `scene/ticks.json`. | `archive/short-023-build.zip`, exact copy |
@@ -23,6 +23,8 @@ The only new writing is this README, `SETUP.md` and `WORKFLOW.md`.
 | `short-template/scene/zfight-check.mjs` | Z-fighting / flicker check: depth-table gaps >= 0.01, identical static frames, tiny camera nudge < 1.5% strong pixels. | same archive, exact copy |
 
 The voice engine, ffmpeg, Python venv and browser are not in this folder. They live in `<chat>/tools/` and are set up by `SETUP.md`.
+
+From 2026-12-28 the kit also needs the free, no-key skills and tools: `ffmpeg-skill`, `claude-video-vision` with local Whisper (whisper.cpp), `youtube-agent-skill`, the hyperframes core skills, `anthropics/skills` (canvas-design, theme-factory, brand-guidelines, algorithmic-art), `taste-skill` (art direction, character, illustrate) and the updated `explainer-video`. They live in `<chat>/skills/` and `<chat>/tools/`, not in this folder. Install steps and smoke checks are in `SETUP.md`, section 7. The look rules are in `style/look.md`.
 
 ## What is not here, and why
 

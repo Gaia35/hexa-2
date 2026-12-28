@@ -2,11 +2,13 @@
 
 Two kinds of turn: a **script turn** and a **build turn**. A script turn ends with a script for Gaia and a wait for her yes. A build turn starts only after Gaia's yes on the beats and lines.
 
+**New look first (Gaia, 2026-12-28):** for any new cut, `style/look.md` overrides the older scene notes in this file where they differ (no default room, no steady-wide-only camera with 2-3 zoom ins, badges are small props, the wave only when the script is about the wave). Finished shorts keep their old build.
+
 Before every command that uses node, python or ffmpeg: `source tools/env.sh`. Commands here have a 5-minute limit; a render runs in the background. Read and search files with the file tools (`read_files`, `code_search`, `glob`, `list_directory`), not with shell `cat`/`grep`/`find`.
 
 ## A. Script turn
 
-1. **Read.** Query the map first (`graphify query`, `explain` or `path`; `rules/graphify.md`) and open the files its links show. Then `rules/scripts.md`, `rules/look-and-camera.md`, `rules/knows-2.md`, `rules/stops-at-1.md`, `rules/concept.md`; `style/una.md`; `README.md`; the last two or three scripts in `scripts/` (format and to avoid reused lines); the previous short script for the same scene if it is a remake.
+1. **Read.** Query the map first (`graphify query`, `explain` or `path`; `rules/graphify.md`) and open the files its links show. Then `rules/scripts.md`, `rules/look-and-camera.md`, `style/look.md`, `rules/knows-2.md`, `rules/stops-at-1.md`, `rules/concept.md`; `README.md`; the last two or three scripts in `scripts/` (format and to avoid reused lines); the previous short script for the same scene if it is a remake.
 2. **Write** `scripts/short-0NN.md` in the fixed shape: header (title, number, length, badge for each clip, figures, status), picture line (where each figure and prop sits, both figures in frame), beats with zooms marked (3 in 45 s: early, after half, last third about 33–39 s), line list (one row per line: who, badge, text), planned timing table, notes (voices, "what stays true" geometry, bubble pictures and order, knows 2, sound, checks).
 3. **Fresh read (Unslop).** Spawn a context-free reader (`freebuff-projects-subagent`) told to read only the script file, with no channel background. It gives a score out of 10 and a list of unclear points. Fix every flag in the script, and record the fixes in a `## Fresh read` section at the end of the script.
 4. **Push** `scripts/short-0NN.md` to `Gaia35/hexa-2` `main` with the GitHub tool (`GITHUB_CREATE_OR_UPDATE_FILE_CONTENTS`, full content inline). Check that the remote sha equals the local `git hash-object` (note: the raw URL can serve an old copy for a while; trust the commit result and the content API).
