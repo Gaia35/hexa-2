@@ -78,6 +78,7 @@ Before every command that uses node, python or ffmpeg: `source tools/env.sh`. Co
 ## C. Habits (every turn)
 
 - Graph map first: before you think or write (any task), query the map (`graphify query`, `explain` or `path`) and open the files its links show. Name the nodes and links the map gave you in your reply. After any repo change, run `graphify update .` and say if the map is missing or stale.
+- Model hours: before a big job (build, long render, many fixes), read `rules/model-hours.md`. Guess the hours it will take, compare with the hours left and the size of each step, say the guess at the start of the turn, and if it is bigger than the hours left, cut it into pieces with a checkpoint for the next turn. Light model: syncs, patches, notes, file pulls. Balanced or heavy model: builds, renders, long fixes.
 - Say what you will do in one sentence, then do it. Batch independent tool calls.
 - Report numbers, not adjectives. Bytes, seconds, LUFS, dBFS, counts, shas.
 - End every reply with one or two lines: what you skipped or did not check, and the risk.

@@ -17,6 +17,7 @@ This private repo is the shared home base for the hexa 2 video channel. Every ag
   - `rules/scripts.md`: how a script is written, saved and checked before it goes to Gaia.
   - `rules/knows-2.md` and `rules/stops-at-1.md`: the two kinds of people: what 2 means to them, how they speak and act.
   - `rules/wave-harmonics.md`: the wave picture and the dot rule.
+  - `rules/model-hours.md`: guess the model hours before a big job, check the size of each step, and pick the right kind of model (light, balanced or heavy).
 - `scripts/` Every script, one file per short: `scripts/short-0NN.md`. The chat that writes a script saves it here; the chat that builds reads it here.
 - `style/` Pictures: screenshots and frames from the videos, the style reference. They show the look, not the set.
 - `notes/` Few, short design notes for the design agent. See `notes/the-talk-is-the-subject.md`: every talk with Gaia is the subject of a video, and what was said on 2026-12-25. Also `notes/to-be-bee-zoom-out.md`: the bee and the flower, "to be" (two and B), the zoom out, and the method for finding a know-2 idea.

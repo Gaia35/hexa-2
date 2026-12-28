@@ -10,6 +10,10 @@ In the hexa 2 channel scripts and scenes, the video figures stay unnamed. Call t
 
 Think in the Graphify map. It is the first step for every task: a script, a note, a rule change, a build or a question about an idea. Before you think or write, run `graphify query`, `graphify explain` or `graphify path` (see `rules/graphify.md`). Open the notes, rules and shorts its links show. In your report, name the nodes and links the map gave you. After any repo change, run `graphify update .` and say if the map is missing or stale.
 
+## Model hours first (every big job)
+
+Before a big job (a build, a long render, many fixes), read `rules/model-hours.md`. Guess how many model hours it will take. Compare the guess with the hours left and with the size of each step: file size, render time, fixes. If it is bigger than what is left, cut it into pieces and do one piece per turn, with a checkpoint for the next turn. Say the guess at the start of the turn. Use the light model for library syncs, patches, notes and file pulls; the balanced or heavy model for builds, renders and long fixes.
+
 ## Before you write
 
 Read the task and the code it touches. List every place your change must reach: callers, tests, fixtures, config, exports. Check what your change could break for users: data it would destroy or expose, callers that stop working. That is scope. Extra features are not.
