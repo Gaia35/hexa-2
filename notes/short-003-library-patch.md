@@ -7,7 +7,7 @@ Files to pull (from this chat's file site: https://hexa-2-short-files-xrtfsl.fre
 | Pull this URL | Save in the main library as | Bytes | sha256 |
 |---|---|---|---|
 | https://hexa-2-short-files-xrtfsl.freebuff.site/videos/short-003-v2.mp4 | `videos/short-003-v2.mp4` (new cut) | 5,027,412 | 0a1a64f9ca9e04eec94de25dbbe2e8c4efbd3b096f9b68081e895789330c70d6 |
-| https://hexa-2-short-files-xrtfsl.freebuff.site/thumbs/short-003-v2.webp | `thumbs/short-003-v2.webp` (new poster) | 35,542 | 430c89490a80b4e5daf07f78041517265cf422e25b16e6ee08506c862377eca39 |
+| https://hexa-2-short-files-xrtfsl.freebuff.site/thumbs/short-003-v2.webp | `thumbs/short-003-v2.webp` (new poster) | 35,542 | 430c89490a80b4e5daf07f78041517265cf422e25b16e6ee08506c77547a44b1 |
 
 Old cut: files stay where they are on the main library and are kept. Copies for a byte check only (do not overwrite unless a check fails):
 
