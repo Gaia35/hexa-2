@@ -56,4 +56,4 @@
 ## What stays
 
 - The subject and concept rules (`rules/concept.md`, `rules/knows-2.md`, `rules/stops-at-1.md`, `rules/wave-harmonics.md`).
-- The 45 second limit, readable captions, the checks (clipping, z-fight, layout, audio), the library, and Gaia's YouTube uploads. Finished videos stay as they are.
+- The 45 second limit, readable captions, the checks (clipping, z-fight, layout, audio), the library, and Gaia's YouTube uploads. The clipping and z-fight checks are hard rules, not style: they stay under this look. Finished videos stay as they are.
