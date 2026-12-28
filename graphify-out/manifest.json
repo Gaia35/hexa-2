@@ -392,5 +392,23 @@
     "seen": 1798418226.7315564,
     "ast_hash": "3a9e2fcc4cf90ad2a0b0be0b2bdd1844",
     "semantic_hash": ""
+  },
+  "notes/short-037-library-patch.md": {
+    "mtime": 1798420592.9799862,
+    "seen": 1798420669.173671,
+    "ast_hash": "d346ce6b11b6da8e5b16d8ffaf02dc43",
+    "semantic_hash": ""
+  },
+  "scripts/short-037.md": {
+    "mtime": 1798420592.987986,
+    "seen": 1798420669.1737528,
+    "ast_hash": "22762d16598d4eca4635a4e5164912ac",
+    "semantic_hash": ""
+  },
+  "scripts/short-039.md": {
+    "mtime": 1798420592.987986,
+    "seen": 1798420669.1737578,
+    "ast_hash": "d2414ca9593d623b04e3fda7b17a3f1e",
+    "semantic_hash": ""
   }
 }
