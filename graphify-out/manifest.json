@@ -322,9 +322,9 @@
     "semantic_hash": ""
   },
   "notes/library-viewer-notes.md": {
-    "mtime": 1798415763.58258,
-    "seen": 1798418226.7314694,
-    "ast_hash": "3959eaef53e13cc1607b4a09a469cd53",
+    "mtime": 1798421747.8930833,
+    "seen": 1798421754.6575181,
+    "ast_hash": "18a16646fc9791fe5acfff4d861b3dbd",
     "semantic_hash": ""
   },
   "rules/graphify.md": {
@@ -409,6 +409,12 @@
     "mtime": 1798420592.987986,
     "seen": 1798420669.1737578,
     "ast_hash": "d2414ca9593d623b04e3fda7b17a3f1e",
+    "semantic_hash": ""
+  },
+  "notes/short-002-library-patch.md": {
+    "mtime": 1798421747.8930833,
+    "seen": 1798421754.65752,
+    "ast_hash": "b38eb4aa2abfe2a04c044c171c333f04",
     "semantic_hash": ""
   }
 }
