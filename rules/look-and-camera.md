@@ -46,8 +46,10 @@
 
 ## Checks before any final render
 
+- These checks are hard rules, not style. They stay under every look. A note to ignore a style rule never removes them. (Gaia, 2026-12-28)
 - Clipping check: no unwanted clipping of objects. A failed check stops the render. (Gaia, 2026-12-24)
-- Z-fighting check.
+- Z-fighting check: no flicker where two surfaces share a depth. Keep a real gap between layers, and use polygonOffset on flat decals. A failed check stops the render. (Gaia, 2026-12-28)
+- Look at stills from the final MP4 at each set-up and check for z-fighting and clipping by eye too. The checks run before every render. No step is skipped to save time.
 - Layout check: no text overlap, nothing out of frame (`readcheck.mjs`).
 - Audio check: about -14 LUFS, true peak under -1 dBFS, no clipping. The build cannot hear with ears, so Gaia checks the voices.
 - Optional extra reads, free and local: `ffmpeg-skill edit ... --lufs -14` checks the file it wrote, and `claude-video-vision` watches a clip (frames plus a Whisper transcript with times). See `agents/una/SETUP.md`, section 7.
