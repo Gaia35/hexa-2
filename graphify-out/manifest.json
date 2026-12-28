@@ -322,9 +322,9 @@
     "semantic_hash": ""
   },
   "notes/library-viewer-notes.md": {
-    "mtime": 1798405437.4408703,
-    "seen": 1798405637.6634555,
-    "ast_hash": "8fe4f523ab9ed7f273e5b0f924982c8f",
+    "mtime": 1798415763.58258,
+    "seen": 1798418226.7314694,
+    "ast_hash": "3959eaef53e13cc1607b4a09a469cd53",
     "semantic_hash": ""
   },
   "rules/graphify.md": {
@@ -358,15 +358,39 @@
     "semantic_hash": ""
   },
   "scripts/short-034.md": {
-    "mtime": 1798414721.9516184,
-    "seen": 1798414920.8437173,
+    "mtime": 1798414994.0835152,
+    "seen": 1798418226.7315502,
     "ast_hash": "0a4716d2d4c37ce400630d58bde82c9a",
     "semantic_hash": ""
   },
   "scripts/short-035.md": {
-    "mtime": 1798414721.858709,
-    "seen": 1798414920.84372,
+    "mtime": 1798414994.0835152,
+    "seen": 1798418226.7315524,
     "ast_hash": "4186f65d9f735d34f3e4ee4acd63ea54",
+    "semantic_hash": ""
+  },
+  "notes/short-034-library-patch.md": {
+    "mtime": 1798417884.7287583,
+    "seen": 1798418226.7314725,
+    "ast_hash": "41af96a7d9416410e07edb47b9be1470",
+    "semantic_hash": ""
+  },
+  "notes/short-036-library-patch.md": {
+    "mtime": 1798417884.7287583,
+    "seen": 1798418226.7314749,
+    "ast_hash": "e875c8cbaf4f36497006ddb03daa2b8b",
+    "semantic_hash": ""
+  },
+  "scripts/short-036.md": {
+    "mtime": 1798415942.843595,
+    "seen": 1798418226.7315543,
+    "ast_hash": "187b17d687893057fcffc5d11b450e6a",
+    "semantic_hash": ""
+  },
+  "scripts/short-038.md": {
+    "mtime": 1798418223.8847868,
+    "seen": 1798418226.7315564,
+    "ast_hash": "3a9e2fcc4cf90ad2a0b0be0b2bdd1844",
     "semantic_hash": ""
   }
 }
