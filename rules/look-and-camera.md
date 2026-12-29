@@ -32,6 +32,10 @@
 - Each move goes to what a line is about, a part of the set, or a face with its feeling. Moves ease in and out.
 - The old rule (a steady wide shot with 2 or 3 zoom ins) is dropped as the default.
 
+## Optimizations (Gaia, 2026-12-29)
+
+- Every 3D scene uses these to stay fast: camera culling and backface culling, frustum culling (skip objects the camera cannot see), occlusion culling (skip objects hidden behind nearer objects), LODs (simpler shapes at a distance) and chunk loading (draw the world in parts). (Gaia, 2026-12-29)
+
 ## Atom zoom (Gaia, 2026-12-23 18:58)
 
 - When atoms are mentioned, not every time, the camera can do a quick move into the character, or an object, or the set, and show a hexagonal packed array of balls.
